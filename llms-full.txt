@@ -152,7 +152,7 @@ Press Start
 # Coin-Op Games
 
 Orlandu's Arcade lives in two rooms: the garage arcade — four uprights, the pinball row, and the broadcast monitor racks — and the game room inside the house, where the candy cab and the cocktail hold court.
- In Memoriam Console Library Select your machine**10** machines · all on free play
+ In Memoriam Console Library Select your machine**10** machines · six cabinets, four pins
 
 [Photo: Nintendo Donkey Kong upright in blue plywood, marquee lit]
 
@@ -2387,7 +2387,7 @@ The Dynamo showcase cabinet at Orlandu's Arcade — rebuilt power supply, repair
 
 # Big Blue
 
-The big American cabinet at the end of the row — a Dynamo showcase cab in Capcom colors, rebuilt from the power supply up, running Marvel vs. Capcom on free play.
+The big American cabinet at the end of the row — a Dynamo showcase cab in Capcom colors, rebuilt from the power supply up, running Marvel vs. Capcom.
 
 Not every great arcade cabinet came out of Japan. Through the eighties and nineties, Dynamo built cabinets in Texas for the American market — big, square-shouldered, generously proportioned things designed to take a JAMMA board and a beating in equal measure. Operators loved them because they were serviceable and they lasted. Collectors love them now for the same reason, plus one more: a Dynamo is a canvas. Swap the board, swap the marquee, swap the art, and the cabinet becomes whatever you want it to be.
 
@@ -2414,6 +2414,7 @@ Everything that has been done to it since it arrived. It began life as a Street 
 - **Custom monitor shroud** — Plastic shroud made to fit by a local collector friend.
 - **Monitor glass replaced**
 - **Monitor serviced** — Gone over by @duffcon, 2024.
+- **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
 
 [Photo: Marvel vs. Capcom attract mode running on the Big Blue cabinet monitor]
 
@@ -2469,7 +2470,7 @@ A Dynamo is a big empty box with good bones, and everything that makes it work i
 
 - **Cabinet**: **Dynamo** — American showcase upright, JAMMA.
 - **Board**: **Darksoft CPS-2 multi** — In a Jasen's Customs case — the full CPS-2 library, Q-Sound audio, no suicide battery.
-- **Status**: **Free play** — PSU rebuilt, Q-Sound amp repaired, side art installed.
+- **Status**: **Coin play** — Hidden credit button on the coin door. PSU rebuilt, Q-Sound amp repaired, side art installed.
 
 More photos of Big Blue in the gallery → (https://www.orlandu.com/gallery.html#tag=big-blue)
 
@@ -2481,7 +2482,7 @@ A 1992 Dynamo Gen 1 showcase cabinet — the big American cab Dynamo built in Te
 
 ### What board runs in it?
 
-A Darksoft CPS-2 multi in a Jasen's Customs case, not a single-game board — the whole CPS-2 library from a menu with no suicide battery to fear. Marvel vs. Capcom: Clash of Super Heroes is usually on screen; Street Fighter Alpha, Vampire Savior and Progear are a reboot away. Free play, no coins.
+A Darksoft CPS-2 multi in a Jasen's Customs case, not a single-game board — the whole CPS-2 library from a menu with no suicide battery to fear. Marvel vs. Capcom: Clash of Super Heroes is usually on screen; Street Fighter Alpha, Vampire Savior and Progear are a reboot away. Coin play, with a hidden credit button on the coin door.
 
 ### What is Q-Sound?
 
@@ -2545,7 +2546,7 @@ Which is what makes this one's journey the best part. It wasn't found stateside,
 
 [Photo: Close-up of the Mini Cute screen showing the Street Fighter II Hyper Fighting title with FREE PLAY below it]
 
-***Free play, always** — Hyper Fighting on the tube, no coin required*
+***On the tube** — Hyper Fighting's title screen*
 
 Why pink? Because if you're going to own a machine whose entire design brief was "make children smile in 1991," you don't order it in a sensible color. The pink is the point — maximum kitsch, zero apology. It's the only candy-style cabinet in a collection full of American plywood, and it makes every machine around it look like it's wearing a suit to a birthday party.
 
@@ -2647,6 +2648,8 @@ What is on and in the machine today, beyond the restoration itself.
 - **Original PlayChoice-10 conversion kit** — Installed on one side, with two spare boards.
 - **Two original black light guns** — With holsters, both original.
 - **Reproduction instruction cover panels** — A pair, fitted to complete the set.
+- **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
+- **Hidden credit button fitted** — So the table stays on coin play and nobody needs a quarter.
 
 ## Quick answers
 
@@ -3125,18 +3128,46 @@ Every slot on the high score board is initialed DK, and every run on it went to 
 
 There is a longer piece on exactly how and why the arcade version is harder — the level swaps, the enemy changes, and what Nintendo learned from it. Read that here → (https://www.orlandu.com/vs-smb.html)
 
+## Before it came home
+
+The cabinet where it was found. The finish, the side art and the T-molding are all original.
+
+[Photo: The VS. UniSystem cabinet before it came home, screen off, with a VS. Super Mario Bros. marquee]
+
+***Before it came home***
+
+[Photo: The original VS. UniSystem side art, the Nintendo name stepping across a pink grid]
+
+***The original side art***
+
+## Other games, same cabinet
+
+Changing the game is a board and a marquee. Two that have had a turn:
+
+[Photo: The VS. UniSystem running VS. Dr. Mario, with the Dr. Mario marquee lit]
+
+***VS. Dr. Mario***
+
+[Photo: The VS. UniSystem running VS. Castlevania, with the Castlevania marquee lit]
+
+***VS. Castlevania***
+
 ## Work log
 
-What has been done to it, and one thing worth knowing before anyone opens it up.
+Less has been done to this one than to any other machine here, and the finish, side art and T-molding are original. One thing is worth knowing before anyone opens it up.
 
 - **VS. Interchanger fitted** — A switcher by Tony Swann, so the cabinet runs VS. Super Mario Bros. and VS. Duck Hunt without swapping boards.
 - **Spare boards held** — Further VS. titles in storage, ready to rotate in.
 - **Control panel overlay replaced** — New CPO by ThisOldGame.
+- **Black light gun added** — Fully rebuilt by Tony Swann.
+- **New old stock VS. Super Mario Bros. marquee** — Cut and applied in-house.
+- **Monitor recapped** — In 2020.
 - **Service note: inverted voltage monitor** — Worth knowing before anyone puts a meter on it.
+- **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
 
 - **Cabinet**: **Nintendo** — Dedicated VS. UniSystem, single screen.
 - **Game**: **VS. Super Mario Bros.** — 1986. The harder arcade edition.
-- **Status**: **Free play** — High score board initialed DK, top to bottom.
+- **Status**: **Coin play** — Hidden credit button on the coin door. High score board initialed DK, top to bottom.
 
 ## Quick answers
 
@@ -3168,7 +3199,7 @@ The UniSystem sits in the cabinet row with Donkey Kong (https://www.orlandu.com/
 
 URL: https://www.orlandu.com/donkey-kong.html
 
-Nintendo's 1981 Donkey Kong arcade cabinet at Orlandu's Arcade — the blue plywood upright made in Japan, with its profile and work log, running on free play.
+Nintendo's 1981 Donkey Kong arcade cabinet at Orlandu's Arcade — the blue plywood upright made in Japan, with its profile and work log, still set to coin play.
 
 [Photo: Nintendo Donkey Kong upright cabinet in blue plywood, marquee lit]
 
@@ -3192,7 +3223,9 @@ Blue plywood. The machine that started Nintendo's arcade legend, and most collec
 
 Before Nintendo was a household name in America it was a Japanese company with a warehouse of unsold cabinets and one last idea. Donkey Kong was that idea: a carpenter, a barrel-throwing ape, and a girl on a girder. It rescued the company, it introduced the character who would carry it for the next forty years, and it did both by being a genuinely brilliant game rather than a lucky one.
 
-This one is blue plywood — the construction collectors look for. It sits between the VS. UniSystem (https://www.orlandu.com/vs-unisystem.html) and the Mario Bros. widebody, marquee lit, on free play. It also has a trick: a switcher fitted with an original Donkey Kong Jr. board, so the same cabinet plays both games. Nintendo's own sequel, in the cabinet it belongs in, without swapping anything.
+This one is blue plywood — the construction collectors look for. It sits between the VS. UniSystem (https://www.orlandu.com/vs-unisystem.html) and the Mario Bros. widebody, marquee lit, and still set to coin play: a hidden credit button on the coin door stands in for the quarter. It also has a trick: a switcher fitted with an original Donkey Kong Jr. board, so the same cabinet plays both games. Nintendo's own sequel, in the cabinet it belongs in, without swapping anything.
+
+Its history comes secondhand. The story that came with it is that it stood in a Southern California hotel lobby in the 1980s. Nothing on paper backs that up, so it stays a story.
 
 ## What it looks like running
 
@@ -3206,14 +3239,18 @@ Donkey Kong's monitor is mounted *vertically*, which is why the screen is taller
 
 ## Work log
 
-What has been done to it. Very little, by design — this one is close to how it left the factory.
+What has been done to it. Every entry is minor, by design — this one is still very original.
 
 - **Riddled TV switcher fitted** — Carrying an original Donkey Kong Jr. board, so the cabinet plays both games.
 - **Reproduction side art on one side** — The other side is original.
+- **Monitor fully recapped** — In 2019.
+- **Joystick rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with its original parts.
+- **New true flat T-molding** — From Chomping Quarters (https://www.chompingquarters.com/).
+- **Hidden credit button on the coin door** — An EasyCoinUp (https://www.easycoinup.com/), so the game stays on coin play and nobody needs a quarter.
 
 - **Cabinet**: **Nintendo** — Upright, blue plywood.
 - **Game**: **Donkey Kong** — 1981. Vertical monitor, single joystick, one button.
-- **Status**: **Free play** — In the cabinet row, marquee lit.
+- **Status**: **Coin play** — In the cabinet row, marquee lit, with a hidden credit button on the coin door.
 
 More photos of Donkey Kong in the gallery → (https://www.orlandu.com/gallery.html#tag=donkey-kong) · Mario before he was Super: the row as one story → (https://www.orlandu.com/mario-before-super.html)
 
@@ -3227,7 +3264,7 @@ Donkey Kong sits in the cabinet row alongside the VS. UniSystem, the Mario Bros.
 
 URL: https://www.orlandu.com/mario-bros.html
 
-Nintendo's 1983 Mario Bros. arcade cabinet at Orlandu's Arcade — the two-player widebody upright, with the machine's profile and work log, on free play.
+Nintendo's 1983 Mario Bros. arcade cabinet at Orlandu's Arcade — the two-player widebody upright, with the machine's profile and work log.
 
 [Photo: Nintendo Mario Bros. widebody arcade cabinet, marquee lit]
 
@@ -3237,7 +3274,7 @@ Nintendo's 1983 Mario Bros. arcade cabinet at Orlandu's Arcade — the two-playe
 
 # Mario Bros. Widebody
 
-Two players, one sewer, zero excuses. Nintendo’s widebody upright, on free play.
+Two players, one sewer, zero excuses. Nintendo’s widebody upright, still set to coin play.
 
 Mario Bros. is where Mario stopped being “Jumpman from the Donkey Kong game” and became Mario — a plumber, with a brother, in a sewer full of turtles. It is also one of the great two-player arcade games, and not because it is cooperative. It technically is. In practice, the fastest way to clear a level is to bump your brother into a Shellcreeper and take the coins yourself, and everyone who has ever played it knows this.
 
@@ -3255,16 +3292,36 @@ Unlike Donkey Kong beside it, Mario Bros. runs on a horizontal monitor — the a
 
 ***Lit and running** — four platforms, two plumbers, one POW block*
 
+## How it arrived
+
+The cabinet as it came in, before the work below.
+
+[Photo: The Mario Bros. cabinet as it arrived, seen from the front with the screen off, standing on a blue tarp]
+
+***As it arrived***
+
+[Photo: The orange side of the Mario Bros. cabinet as it arrived, with its original side art]
+
+***The original side art***
+
+[Photo: The Mario Bros. cabinet with its control panel removed and the game running on screen]
+
+***Panel out, still running***
+
 ## Work log
 
-A light touch — the cabinet was in good order and stayed that way.
+A light touch — every entry is minor, and apart from the side art this one is as original as it gets.
 
 - **Side art replaced** — New art by Darin Jacobs.
-- **Minor restoration to the original finish** — Cleaned up rather than refinished.
+- **Control panel replaced** — With a blank new old stock original from @djdns; the cabinet’s original joysticks went back in.
+- **Monitor recapped** — In 2020.
+- **New true flat T-molding** — From Chomping Quarters (https://www.chompingquarters.com/).
+- **Minor bondo work and touch-ups** — One corner, plus small touch-ups. The finish is original.
+- **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
 
 - **Cabinet**: **Nintendo widebody** — One control panel, built wide for two players.
 - **Game**: **Mario Bros.** — 1983. Horizontal monitor, two players simultaneous.
-- **Status**: **Free play** — In the cabinet row.
+- **Status**: **Coin play** — In the cabinet row, with a hidden credit button on the coin door.
 
 More photos of Mario Bros. in the gallery → (https://www.orlandu.com/gallery.html#tag=mario-bros) · Mario before he was Super: the row as one story → (https://www.orlandu.com/mario-before-super.html)
 
@@ -6576,7 +6633,7 @@ One more tell that you're on the arcade version: the Super Player's table. The N
 
 ***The house board** — all ten slots initialed DK, all ten runs to World 8-4, 2,743,550 on top*
 
-Every slot on this board is initialed DK, every run went the distance to World 8-4, and the top score stands at 2,743,550. On a version of Super Mario Bros. built specifically to stop that from happening. No visiting initials have cracked the list yet — the machine is on free play, so bring your A-game.
+Every slot on this board is initialed DK, every run went the distance to World 8-4, and the top score stands at 2,743,550. On a version of Super Mario Bros. built specifically to stop that from happening. No visiting initials have cracked the list yet — a credit is a button press away, so bring your A-game.
 
 Sources & further reading: Super Mario Wiki — VS. Super Mario Bros. (https://www.mariowiki.com/VS._Super_Mario_Bros.) · StrategyWiki (https://strategywiki.org/wiki/Vs._Super_Mario_Bros.) · Wikipedia — The Lost Levels (https://en.wikipedia.org/wiki/Super_Mario_Bros.:_The_Lost_Levels)
 
@@ -6799,7 +6856,7 @@ This site talks the way the hobby talks, which means it uses a lot of words with
 - **PlayChoice-10**: Nintendo's later arcade system that held up to ten NES games on swappable cards and sold *time* rather than lives — a quarter bought a countdown, and you could hop between games while it ran.
 - **Interchanger**: A switcher that lets one VS. cabinet hold two boards and choose between them without opening the door. The UniSystem (https://www.orlandu.com/vs-unisystem.html) runs one, so it plays both VS. Super Mario Bros. and VS. Duck Hunt.
 - **Attract mode**: What a machine plays to itself when nobody is: the demo loop, the high score table, the title screen — designed to pull a passer-by across the room.
-- **Free play**: The operator setting that removes the need for coins. Every machine here is on it, which is why the coin doors are decorative.
+- **Free play**: The operator setting that removes the need for coins. Only the pinball row is on it. The Nintendo cabinets and Big Blue stay on coin play, with a hidden credit button on the coin door.
 - **Shop-out**: Pinball's word for a full service: playfield stripped of every part, cleaned, rubbers and bulbs replaced, mechanisms rebuilt, reassembled. Not every machine needs one — one bought new from the factory never did.
 - **Playfield**: The wooden surface under the glass where the ball lives, with all its ramps, targets and toys. The single most expensive thing on a pinball machine to replace.
 - **Insert**: A colored plastic window set into a pinball playfield with a lamp under it. Each one marks a shot: lit means it is worth something, flashing means shoot it next. How to read them (https://www.orlandu.com/how-to-read-a-playfield.html).
@@ -7517,7 +7574,7 @@ Everything on this site is readable by an AI assistant, and now callable by one.
 ## Three ways in
 
 - **llms.txt** — a one-page index of the site for agents: https://www.orlandu.com/llms.txt (https://www.orlandu.com/llms.txt)
-- **llms-full.txt** — the whole site's text in one Markdown file, about 102,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
+- **llms-full.txt** — the whole site's text in one Markdown file, about 103,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
 - **The MCP server** — tools an agent can call: https://www.orlandu.com/api/mcp
 
 ## The MCP server
