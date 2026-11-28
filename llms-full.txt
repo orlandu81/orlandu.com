@@ -3159,7 +3159,7 @@ Less has been done to this one than to any other machine here, and the finish, s
 
 - **VS. Interchanger fitted** — A switcher by Tony Swann, so the cabinet runs VS. Super Mario Bros. and VS. Duck Hunt without swapping boards.
 - **Spare boards held** — Further VS. titles in storage, ready to rotate in.
-- **Control panel overlay replaced** — New CPO by ThisOldGame.
+- **Control panel overlay replaced** — New CPO by ThisOldGame (https://www.thisoldgame.com/).
 - **Black light gun added** — Fully rebuilt by Tony Swann.
 - **New old stock VS. Super Mario Bros. marquee** — Cut and applied in-house.
 - **Monitor recapped** — In 2020.
