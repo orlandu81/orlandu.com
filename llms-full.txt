@@ -2415,6 +2415,7 @@ Everything that has been done to it since it arrived. It began life as a Street 
 - **Monitor glass replaced**
 - **Monitor serviced** — Gone over by @duffcon, 2024.
 - **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
+- **Hidden credit button on the coin door** — An EasyCoinUp (https://www.easycoinup.com/), so the game stays on coin play and nobody needs a quarter.
 
 [Photo: Marvel vs. Capcom attract mode running on the Big Blue cabinet monitor]
 
@@ -3164,6 +3165,7 @@ Less has been done to this one than to any other machine here, and the finish, s
 - **Monitor recapped** — In 2020.
 - **Service note: inverted voltage monitor** — Worth knowing before anyone puts a meter on it.
 - **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
+- **Hidden credit button on the coin door** — An EasyCoinUp (https://www.easycoinup.com/), so the game stays on coin play and nobody needs a quarter.
 
 - **Cabinet**: **Nintendo** — Dedicated VS. UniSystem, single screen.
 - **Game**: **VS. Super Mario Bros.** — 1986. The harder arcade edition.
@@ -3313,11 +3315,12 @@ The cabinet as it came in, before the work below.
 A light touch — every entry is minor, and apart from the side art this one is as original as it gets.
 
 - **Side art replaced** — New art by Phoenix Arcade (https://www.phoenixarcade.com/).
-- **Control panel replaced** — With a blank new old stock original from @djdns; the cabinet’s original joysticks went back in.
+- **Control panel replaced** — With a new old stock original from @djdns, art on and otherwise bare: no wiring, joysticks or buttons. The cabinet’s original joysticks went back in.
 - **Monitor recapped** — In 2020.
 - **New true flat T-molding** — From Chomping Quarters (https://www.chompingquarters.com/).
 - **Minor bondo work and touch-ups** — One corner, plus small touch-ups. The finish is original.
 - **Joysticks rebuilt to factory spec** — Fully disassembled, cleaned and reassembled with their original parts.
+- **Hidden credit button on the coin door** — An EasyCoinUp (https://www.easycoinup.com/), so the game stays on coin play and nobody needs a quarter.
 
 - **Cabinet**: **Nintendo widebody** — One control panel, built wide for two players.
 - **Game**: **Mario Bros.** — 1983. Horizontal monitor, two players simultaneous.
