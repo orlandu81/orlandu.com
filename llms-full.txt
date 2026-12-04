@@ -95,6 +95,11 @@ The geometry grid, judging a tube with no hours counter, what to pay — and why
 ## Latest from the arcade
  New story
 
+### Saved Games: Overtime Arcade
+
+A new series about other collectors’ game rooms opens with Charlie’s: more than fifty machines across a basement, a garage and an office, and four hundred episodes of bringing them back. Read the story → (https://www.orlandu.com/saved-games-overtime-arcade.html)
+ New story
+
 ### The cart wall, ranked
 
 Nintendo Power charted America’s favorite NES games 63 times. Here is where all 52 PlayChoice-10 games came out, and the one that charted before its cartridge was on sale. Read the story → (https://www.orlandu.com/playchoice-10-ranked.html)
@@ -133,11 +138,6 @@ The BVM-20E1U is back from a full service with SavonPat, a former Sony technicia
 ### Ocarina of Time on Switch 2
 
 A review and a returning player’s guide to the remake — what’s identical to the N64 game, what moved, what’s new, and the gates that stall a veteran. Read the story → (https://www.orlandu.com/ocarina-of-time-switch-2.html)
- Pictured
-
-### The last three consoles, on camera
-
-The NES Front Loader, the Genesis Model 1 and the TurboGrafx-16 were the only cards without a photo. Now every console on the page has one, and the TurboGrafx has its own row in the mod table. See the full roster → (https://www.orlandu.com/consoles.html)
 
 ---
 
@@ -3592,14 +3592,19 @@ Read Before Playing
 # Stories
 
 The written side of the arcade — deep dives, restorations, and the history hiding inside the machines. New stories land here as they're written. The words they use without explaining are in the glossary (https://www.orlandu.com/glossary.html).
- Monitors & signalArcade & pinballConsoles & gamesOff the beat NewBy the Numbers
+ Saved GamesMonitors & signalArcade & pinballConsoles & gamesOff the beat
 
-### Ranked: Every PlayChoice-10 Game, and the One That Charted Early
+## Saved Games The stories behind collectors’ home arcades
 
-Nintendo Power printed a chart of America’s favorite NES games 63 times. Put the 52 PlayChoice-10 games against it and they fall into order, with Super Mario Bros. 3 on the list months before its cartridge was on sale.
+A series on other collectors’ game rooms. Each story gathers one room’s record from years of forum threads and video, and the owner checks it before it runs. About the series → (https://www.orlandu.com/saved-games.html)
+ NewSaved Games
+
+### Fifty Machines, Four Hundred Episodes and Counting
+
+Charlie has more than fifty machines and they do not fit in one room, so Overtime Arcade is spread across a basement, a garage, an office and a friend’s shop. The first story in a series about other collectors’ game rooms.
 
 Read the newest story →
- (https://www.orlandu.com/playchoice-10-ranked.html)
+ (https://www.orlandu.com/saved-games-overtime-arcade.html)
 
 ## Monitors & signal The Sony fleet and how a picture reaches it
  NewDid You Know?
@@ -3675,7 +3680,14 @@ Read Vol. 1 →
  (https://www.orlandu.com/trinitron-fleet-vol1.html)
 
 ## Arcade & pinball The cabinets and the tables
- NewDid You Know?
+ NewBy the Numbers
+
+### Ranked: Every PlayChoice-10 Game, and the One That Charted Early
+
+Nintendo Power printed a chart of America’s favorite NES games 63 times. Put the 52 PlayChoice-10 games against it and they fall into order, with Super Mario Bros. 3 on the list months before its cartridge was on sale.
+
+Read the story →
+ (https://www.orlandu.com/playchoice-10-ranked.html) Did You Know?
 
 ### The Arcade Machine That Sold You the NES
 
@@ -6068,6 +6080,158 @@ The cabinets pictured have since moved on to other collections; the Red Tent’s
 
 ---
 
+# Saved Games: Collectors' Home Arcade Stories
+
+URL: https://www.orlandu.com/saved-games.html
+
+A series on private collectors' game rooms. Each story turns years of forum threads and video into one read, checked by the owner and kept current.
+
+The Stories Behind Collectors’ Home Arcades
+
+# Saved Games
+
+Some of the best game rooms in this hobby belong to private collectors. The full story of each one is already out there, but it is spread across hundreds of forum pages, thousands of posts and hours of video, written and filmed over years. This series does the reading and turns each room into one story you can get through in a few minutes.
+
+## The rooms Newest first
+ Overtime Arcade
+
+### Fifty Machines, Four Hundred Episodes and Counting
+
+Charlie has more than fifty machines and they do not fit in one room, so Overtime Arcade is spread across a basement, a garage, an office and a friend’s shop. The ones that will never leave, a Joust that turned out to be the rare kind, and where the name comes from.
+
+Read the story →
+ (https://www.orlandu.com/saved-games-overtime-arcade.html)
+
+Published December 4, 2026. Frame from Overtime Arcade, used with permission.
+
+## Why write them down
+
+Each story covers a single collector’s room: how it started, what is in it, what they built or rescued, and what they are still chasing.
+
+Think of it as preservation. This hobby is good at saving the machines. The knowledge around them is harder to hold on to, because it is scattered. Where a cabinet was found, what it had been converted into, who put it back and how, and the arcade the owner was trying to get back to when he bought it: all of that is written down somewhere, in pieces, across a dozen threads and videos. These stories put one room’s record in one place, checked by the person who built it. That is the name: the games were saved a long time ago, and this saves the rest.
+
+## How these get made
+
+- **The room** It starts with a room that has been followed for a while, through the owner’s forum threads, site or channel.
+- **The reading** AI helps read through those threads and videos and put together a first draft. The draft is then reviewed and reworked until it reads right.
+- **The owner** The owner gets it before anyone else does. They correct it, add to it, send photos if they want to, and decide how they are named.
+- **The OK** Nothing goes up without the owner’s OK. If an owner says no, the story is shelved.
+- **The photos** Photos and video frames are the owner’s, used with permission and credited to them.
+
+## They change with the room
+
+A room keeps changing, so each story carries the date it was published and, once it has been revised, the date it was last updated. When an owner adds a machine, finishes a project or sells something, they say so and the story changes with the room.
+
+## Know a room that deserves one?
+
+Yours included. Say which room and where its story lives now, and it goes on the list.
+
+---
+
+# Overtime Arcade: A 50-Machine Home Arcade Tour
+
+URL: https://www.orlandu.com/saved-games-overtime-arcade.html
+
+Charlie films his home arcade on YouTube as Overtime Arcade: fifty-plus machines across a basement, a garage and an office, and the few he will never sell.
+
+Saved Games
+
+# Fifty Machines, Four Hundred Episodes and Counting
+
+Most home arcades can only be seen by invitation. Charlie’s can be seen by anyone, because he films it. Since October 2022 he has put more than four hundred videos on a YouTube channel called Overtime Arcade, most of them shot in a basement and a garage in northern Virginia, where he repairs old arcade machines and shows what went wrong along the way. For the two hundredth episode he walked the camera past every machine he owns. There were more than fifty.
+
+Published December 4, 2026
+
+[Photo: The Overtime Arcade basement: Centipede, Dig Dug, a Neo Geo and Donkey Kong under a neon Overtime sign]
+
+***Overtime Arcade** — part of the basement row, twenty-two machines deep. Frame from Overtime Arcade, used with permission.*
+
+## One arcade, four addresses
+
+The tour takes fifty-five minutes because Overtime Arcade does not fit in one room.
+
+- **The basement** Twenty-two machines: sixteen uprights, two cabarets, two cocktail tables and two pinball machines. This is the finished lineup.
+- **The garage** Twenty-eight more. By his own count about nine of them work. Another dozen are close. The rest are waiting their turn.
+- **The office** Two games in the break room at his job, including a head-to-head Tetris table that his coworkers have taken to.
+- **A friend’s arcade** Two more on loan to a shop in Virginia whose machines he also helps keep running.
+
+The basement is where you play. The garage is where Overtime Arcade the channel happens. The lineup has changed many times since the tour, he says, but none of the machines named here has left.
+
+## Why Overtime
+
+Asked where the name comes from, Charlie gave four reasons.
+
+- **It is spare-time work** He does this as a hobby, after the day job.
+- **The games are in overtime too** Every machine he revives is running well past the working life it was built for.
+- **Nobody had it** No one in the arcade world was using the name.
+- **It came with a logo and a theme song** Overtime let him parody the Bally Midway version of the BurgerTime logo, and open every episode with the “Overtime!” callout from NBA Jam.
+
+## The ones that stay
+
+Machines come and go, and on the tour he says plainly which ones are trade bait. A few are not.
+
+The first is a Centipede, the first game he ever bought. The second is a Donkey Kong Junior cocktail table that arrived dead, with no monitor and its power cord cut off. It was the first machine he brought all the way back. He describes the moment it lit up after decades as the feeling he has been chasing with every project since.
+
+The third is a Robotron that spent its working life in an arcade on the Jersey Shore and then more than twenty years in a warehouse. It was complete and never converted, he paid more for it than for anything else in the room, and he rebuilt everything inside it. Most days, he says, it is his favorite game.
+
+The restoration he is proudest of is a Ms. Pac-Man, for the way its stenciled paint turned out. The one that nearly beat him, in his words, was a Tempest in the small cabaret cabinet.
+
+## Cabinets with a passport
+
+What makes the lineup worth a slow look is how many of the machines are the unusual version of themselves.
+
+- **Joust** A small number of Joust cabinets left the factory with optical joysticks. His is one. He found out while restoring a control panel that had been cut up for another game: the joystick holes were round where they should have been narrow ovals.
+- **BurgerTime** Not the American cabinet. This one is the Japanese original from Data East.
+- **Bosconian** An Italian cabinet from Sidam, which held the European license, wearing a Sidam marquee he spent a long time tracking down.
+- **Frogger** Rescued from a college fraternity house, and finished with the side art from the Frogger episode of Seinfeld.
+- **Food Fight** Out in the garage, under the artwork of a golf game, is the smaller Irish-built version of Atari’s Food Fight cabinet.
+
+[Photo: The underside of a Joust control panel on a workbench, showing a round joystick hole and an inspection stamp]
+
+***Optical Joust** — the underside of the panel. The round joystick hole is the tell. Frame from Overtime Arcade, used with permission.*
+
+## What comes out of a warehouse
+
+Much of the garage arrived in bad shape, and he is specific about how bad. Several machines came from an abandoned building in West Virginia that he and three friends cleared out. Copper thieves had been there first. The wiring harnesses were gone and the picture tubes were smashed. One cabinet, a small Battlezone, came out complete.
+
+A Jungle King from a different pickup had been converted at some point into a four-player game. To make the wide control panel fit, someone had sawed notches into both sides of the cabinet. On the tour it is a wreck in a corner.
+
+That was the spring. By the fall, both had their own episodes. The Jungle King finale is among the most watched of his recent videos.
+
+Nearly every machine in the Overtime Arcade garage has the same line in its story: it had been converted into something else, and he is putting it back.
+
+The next one he wants is a sit-down Spy Hunter, as a restoration project. It is at the top of his wanted list.
+
+## Where his garage meets this arcade
+
+Charlie collects Nintendo cartridges as well as cabinets, and it shows.
+
+In the basement is a two-screen PlayChoice-10, loaded on tour day with Metroid. In the garage is a Nintendo VS. DualSystem table, the red, tent-shaped cabinet with a screen on each side. His has Golf on one side and Pinball on the other, a deep dent in one corner, and a monitor that needs help.
+
+There is a Red Tent here too (https://www.orlandu.com/red-tent.html), and a wall of PlayChoice-10 cartridges (https://www.orlandu.com/playchoice-10.html). He also has a black single-screen VS. cabinet that arrived running Super Mario Bros. He swapped the chips and made it Ice Climber, on the grounds that everyone has already played the other one.
+
+His newest finished project is a 1983 Mario Bros. in the wide Nintendo cabinet. There is a Mario Bros. here (https://www.orlandu.com/mario-bros.html) as well.
+
+[Photo: A red Nintendo VS. DualSystem table in a garage, with the caption from the Overtime Arcade tour video]
+
+***VS. DualSystem** — one screen per side, and a dent to take out. Frame from Overtime Arcade, used with permission.*
+
+## A room with members
+
+The channel has about nine thousand subscribers and more than a hundred paying members, and it has turned a one-man garage into a group project. Listen to the tour and count how many machines were picked up for him by a channel member. One whole cabinet, a 1970s driving game, was a Secret Santa gift from a member of his Discord.
+
+He pays it forward on camera. A couple of machines in the garage are already promised to friends, and he says so as he walks past them.
+
+In the middle of the tour he stops for a mock charity appeal on behalf of neglected arcade machines, asking for seven cents a day. It is very funny, and it is also an accurate description of what he does.
+
+He travels, too. In the fall of 2025 he filmed a walkthrough of a collector’s garage arcade in Southern California, three time zones from home.
+
+The channel’s own description sets the tone. It says he is no electronics expert, and that viewers can “learn from (and laugh at) all the mistakes he makes.” Four hundred episodes in, the mistakes are getting harder to find.
+
+**Saved Games** is a series of the stories behind collectors’ home arcades. Each story is put together from the owner’s own published record and their answers, with AI helping on the reading and the first draft, and the owner checks it before it runs. Frames and photographs credited to an owner are theirs, used with permission. A room keeps changing, so the date at the top moves when the story does. How these get made → (https://www.orlandu.com/saved-games.html#how)
+
+---
+
 # PlayChoice-10 Games Ranked by Nintendo Power
 
 URL: https://www.orlandu.com/playchoice-10-ranked.html
@@ -7576,7 +7740,7 @@ Everything on this site is readable by an AI assistant, and now callable by one.
 ## Three ways in
 
 - **llms.txt** — a one-page index of the site for agents: https://www.orlandu.com/llms.txt (https://www.orlandu.com/llms.txt)
-- **llms-full.txt** — the whole site's text in one Markdown file, about 103,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
+- **llms-full.txt** — the whole site's text in one Markdown file, about 105,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
 - **The MCP server** — tools an agent can call: https://www.orlandu.com/api/mcp
 
 ## The MCP server

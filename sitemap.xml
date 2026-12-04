@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/mcp.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/bkm-cards.html</loc>
@@ -324,7 +324,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/indiana-jones.html</loc>
@@ -389,6 +389,17 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/oldgames-demo-tube.webp</image:loc><image:title>The same pixel-art scene modeled on a tube: soft horizontal lines of light with dark gaps between them</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/oldgames-closeup-pixels.webp</image:loc><image:title>Close-up of the pixel-art scene as square pixels</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/oldgames-closeup-tube.webp</image:loc><image:title>Close-up of the same scene modeled on a tube, showing scan lines and the vertical stripes of an aperture grille</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.orlandu.com/saved-games.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.orlandu.com/saved-games-overtime-arcade.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/saved-games-overtime-basement.webp</image:loc><image:title>The Overtime Arcade basement: Centipede, Dig Dug, a Neo Geo and Donkey Kong under a neon Overtime sign (frame from Overtime Arcade, used with permission)</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/saved-games-overtime-joust-panel.webp</image:loc><image:title>The underside of an optical-joystick Joust control panel (frame from Overtime Arcade, used with permission)</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/saved-games-overtime-red-tent.webp</image:loc><image:title>A Nintendo VS. DualSystem table in the Overtime Arcade garage (frame from Overtime Arcade, used with permission)</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/playchoice-10-ranked.html</loc>
@@ -507,7 +518,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/stories.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/orlandu-100.html</loc>

@@ -97,6 +97,7 @@ for p in sorted(root.glob("*.html")):
     if p.name in ("bvm-20e1u-service.html", "playchoice-10-story.html", "playchoice-10-ranked.html"): profile = False
     ent = {"u": url, "t": h1t, "k": kind, "s": lede_t[:180], "h": " ".join(heads)[:1200], "b": body[:6000], "w": 10 if (profile or kind in ("Machine", "Monitors", "Coin-Op") or kind.startswith("Tool")) else -10 if (kind == "Registry" and p.name not in KIND) else 6}  # the 96 generated registry model pages rank below every real page (a model number must find its profile first; they still answer when nothing else has the model), so "pvm-20l5" still finds the profile first
     if p.name in ("bvm-20e1u-service.html",): ent["w"] = 4
+    if p.name.startswith("saved-games-"): ent["w"] = -4  # a story about SOMEONE ELSE'S room names dozens of machines; it must not outrank this collection's own hubs and profiles ("arcade cabinets" has to find games.html)
     if p.name == "playchoice-10-ranked.html": ent["w"] = -16  # same reason as the story below: it names all 52 games, so without this it outranks the cart wall for "<title> playchoice-10"
     if p.name == "playchoice-10-story.html": ent["w"] = -4  # additive: its H1 words ("Arcade", "You") substring-match two-letter query fragments, so it ranks under the cart wall for "<title> playchoice-10"
     if p.name in HINTS:
