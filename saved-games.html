@@ -156,6 +156,9 @@
   .orlist li{padding:.4rem 0 .4rem 1rem;color:var(--dim)}
   .orlist li b{font-family:var(--disp);font-weight:600;color:var(--ink);margin-right:.6rem;letter-spacing:.03em}
   #lightbox .cr{display:block;margin-top:.25rem;font-size:.78rem;opacity:.75}
+  .card.upnext{border-style:dashed}
+  .card.upnext .cthumb{filter:brightness(.6) saturate(.75)}
+  .card.upnext h3{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -177,8 +180,16 @@
         <p>Charlie has more than fifty machines and they do not fit in one room, so Overtime Arcade is spread across a basement, a garage, an office and a friend&rsquo;s shop. The ones that will never leave, a Joust that turned out to be the rare kind, and where the name comes from.</p>
         <p style="margin-top:.8rem;color:var(--cyan)">Read the story →</p>
       </a>
+      <div class="card upnext" id="up-next" data-until="2026-12-11">
+        <img class="cthumb" src="media/story-thumbs/story-saved-games-drop-in-quarters.webp" srcset="media/story-thumbs/story-saved-games-drop-in-quarters-800.webp 800w, media/story-thumbs/story-saved-games-drop-in-quarters.webp 1200w" sizes="(max-width:700px) 100vw, (max-width:1060px) 50vw, 400px" alt="" loading="lazy" decoding="async" width="1200" height="514">
+        <span class="badge live">Next &middot; Friday, December 11</span>
+        <h3>The Arcade That Was Built Twice</h3>
+        <p>A San Diego collector restored more than a hundred machines, sold nearly all of them and left the hobby for seven years. Then a water-damaged Robotron brought him back.</p>
+        <p style="margin-top:.8rem;color:var(--dim)">A new story every Friday morning.</p>
+      </div>
     </div>
-    <p class="note fine">Published December 4, 2026. Frame from Overtime Arcade, used with permission.</p>
+    <p class="note fine">Published December 4, 2026. Frame from Overtime Arcade, used with permission.<span class="upnext-credit"> Preview photo: Drop In Quarters.</span></p>
+    <script>(function(){var c=document.getElementById("up-next");if(!c)return;var d=new Date(c.getAttribute("data-until")+"T23:59:59-08:00");if(new Date()>d){c.remove();var k=document.querySelector(".upnext-credit");if(k)k.remove();}})();</script>
   </section>
 
   <section id="why">
