@@ -244,7 +244,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **Counts on the home page** are swept when a wall changes; the Stories step card says "More than twenty long reads"
   on purpose (an exact count went stale at thirteen).
 - **Facts David settled (don't re-raise):** TNA is 2017 with the Classic Edition package he installed; he runs the
-  latest code on every pin; the DK cabinet also plays DK Jr. and DK 3; the Superbrite has three F25T12 tubes; both
+  latest code on every pin; the DK cabinet also plays DK Jr. (he had Donkey Kong 3 taken out of the Mario story on 12-04; do not write that it plays DK 3); the Superbrite has three F25T12 tubes; both
   N64s and both NES units are RGB-modded (NESRGB); the Duo-R has RGB + region mods; the TurboGrafx-16 is stock and
   reaches RGB through an EDFX AV Adapter; the PS2 Slim is not modded; one switcher per room; the Mini Cute is fully
   original; LMD-9020 SD only, LMD-9030 HD over component, both 640×480; LMD-940W HDMI + SDI; BVM-A14F5U has the
