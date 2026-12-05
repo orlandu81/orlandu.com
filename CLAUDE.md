@@ -195,6 +195,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   are title-only; a caption that narrates what the photo shows gets removed.
 - **Site identity (11/21):** "a pretty collection and learn conceptually how things work" — NOT a how-to / fix-it
   site. Don't pitch repair how-tos.
+- **No `datePublished`** anywhere EXCEPT Saved Games stories (section 12), which also print their dates.
 - **Declined — don't propose again:** sourcing/channel content; failures/regrets editorial; composite-video
   screenshots on his monitors (RGB only); grayscale memoriam photos; a per-owner registry leaderboard; The Catalog
   (PDF book); AVIF (measured ~15 %); forum/Reddit/HN/outreach posting (organic only; a one-time editor tip to RetroRGB
@@ -221,8 +222,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   every fact names its source; launch prices stay OUT of Quick answers.
 - **monitors.html:** the four tube cards and the LMD card are cut-outs on the dark backdrop (`monitors-<slug>-dk`),
   also used on the five monitor profiles, the buying guide, timeline, gallery/filmstrip and his registry entries.
-  Recipe: `claude/monitors-dark-backdrop-2026-11-20.md`. Old `pvm-2950q` / `pvm-20l5` / `bvm-20e1u-lit` /
-  `bvm-a14f5u-lit` files are kept unreferenced for cached registry answers — delete after 12/1. **The fleet is
+  Recipe: `claude/monitors-dark-backdrop-2026-11-20.md`. The old `pvm-2950q` / `pvm-20l5` / `bvm-20e1u-lit` / `bvm-a14f5u-lit` files
+  were deleted 12-04 (the FIXUPS in lib/registry.js still map their URLs). **The fleet is
   THIRTEEN units across EIGHT models**; a count change is swept across index, monitors, stories,
   connect-console-to-pvm, pvm-vs-bvm and Trinitron Fleet Vol. 1. `#specs` is condensed from the magazine's `DATA`
   (change both); `#scale` SVGs come from `tools/build-fleet-scale.py`. Weights and dimensions are Sony's figures.
@@ -334,13 +335,13 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 
 ## 11. Stories, home page and other features
 
-- **stories.html** is grouped: featured card, `#monitors`, `#arcade`, `#consoles`, `#whole`, `#offbeat`, with a
-  `.chips` jump row. A new story goes FIRST in its section; the featured slot and three rolling New badges move with
-  it. A new story also owes: story thumb + OG card, home Latest card (nine text cards; the oldest drops) + marquee
+- **stories.html** is grouped: `#saved-games` (section 01, holds the wide featured card), `#monitors`, `#arcade`, `#consoles`, `#whole`, `#offbeat`, with a
+  `.chips` jump row. A new story goes FIRST in its section; the three rolling New badges move with it (exactly three on the
+  page; on 12-04 the Orlandu 50 was found still carrying a fourth). The featured card belongs to the newest Saved Games story. A new story also owes: story thumb + OG card, home Latest card (nine text cards; the oldest drops) + marquee
   line, sitemap block, llms.txt line, search weight/hints check, links from related pages, `build-archive.py`, and —
   as soon as it is live — IndexNow + Google Request Indexing. David posts story links on KLOV himself and likes a
   short text plus a screenshot of the top of the story.
-- **Live stories and their fixed points:** `playchoice-10-ranked.html` (FEATURED; scoring: 30 points for #1 down to 1,
+- **Live stories and their fixed points:** `playchoice-10-ranked.html` (scoring: 30 points for #1 down to 1,
   bi-monthly charts count twice; the table and SVG are hand-written from the dataset in
   `claude/nintendo-power-nes-charts-2026-11-26.md` — a matching change means re-scoring); `playchoice-10-story.html`
   (single-monitor PlayChoice existed as a cabinet AND a kit); `why-old-games-look-wrong.html` (a DRAWN demo from
@@ -352,7 +353,9 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   "How Big Is Too Big?" (`how-big-is-too-big.html`, the 10-minute cut; reading copy sent 11-27; his 11/21 ruling was "recut
   to 10 mins, then keep holding it") and "Only Ten Games Ever Topped Nintendo Power's NES Chart"
   (`nes-number-ones.html`; title is Claude's). On 11-27 he shipped everything else and kept both held. Release =
-  fetch the bundle, merge (main has moved one commit past the bundles' base), rerun the pre-push list, ask.
+  fetch the bundle, merge, rerun the pre-push list, ask. The bundles were re-cut on 12-04 (see the READ ME in
+  `_pending-deploy\`); a bundle that predates a Stories or home-ledger change will conflict in the generated files —
+  take main's copy of every generated file and rerun the generators rather than hand-merging them.
   Tabled story ideas (not declined): `claude/story-ideas-2026-11-20.md`.
 - **Home page:** registry band under the hero; ticker; filmstrip (from the gallery); Step Inside = twelve cards, two
   across on phones (thumb + title only), three across from 1061 px; the reading room rotates three older stories a
@@ -373,3 +376,28 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   `ARC\ORL-ARC-1`; David saw the mock and said ship). The panel photo is wider than its two neighbors.
 - **Sweep baseline:** `_qa\baseline-2026-11-20-*.zip` in the connected folder (65 pages × 390/768/1280/1920). Every
   page is ~25 px shorter than those shots since the footer lost a link, so compare regions, not page heights.
+
+## 12. Saved Games (the guest series; was "Rooms Worth the Drive" until 12-04)
+
+"Saved Games: The Stories Behind Collectors' Home Arcades." Each story is one collector's home arcade, drafted from
+the owner's own threads, site and videos and **checked by the owner before it runs**. Say "home arcade" or
+"collection" in series copy, not "game room" (David's wording; the story body is the owner-approved text — don't
+restyle it). Titles never talk down to an owner; no issue numbers on anything an owner sees.
+- **Nothing publishes without the owner's yes. A decline shelves the story for good.** Ask status lives in the
+  connected folder (`Rooms Worth the Drive\READ ME.txt`, one folder per arcade) and the Project docs
+  (`claude/saved-games-*.md`, `claude/rooms-worth-the-drive-*.md`). Photos and frames are the owner's, credited
+  ("used with permission") — the one standing exception to the every-photo-is-his rule; their ImageObjects name the
+  owner as creator and carry no photo-use license.
+- **Dates are an exception here:** a visible "Published <date>" line (and "Updated <date>" once revised), and
+  `datePublished` / `dateModified` on the story's Article node. Nowhere else on the site.
+- **Files:** series page `saved-games.html` (share card `og-saved-games.jpg`, a drawn title card); story
+  `saved-games-<slug>.html`; images `media/2026/saved-games-<slug>-*.webp` + thumbs 800/600/400; story thumb
+  `story-saved-games-<slug>`; OG card `og-saved-games-<slug>.jpg`.
+- **A new entry owes:** card first on the series page; the wide featured card in `#saved-games` on stories.html (the
+  previous one drops into a grid under it); home lead Latest card (oldest drops) + marquee slot; sitemap block with
+  image lines; llms.txt line; generators; widths; ask before pushing; then IndexNow + Bing URL Submission + Google
+  Request Indexing. David posts each new story in his KLOV thread himself (thread 569425); Claude never posts.
+- **Search weight:** `saved-games-*` story pages sit at −4 in `build-search-index.py` so a guest collection never
+  outranks his own hubs and profiles; `tools/search-battery.json` carries queries that hold that line.
+- The home registry band and Step card carry static default counts for crawlers (36 / 18 / 5 on 12-04); refresh them
+  from `/api/registry` `stats` whenever a push happens after the registry has grown.

@@ -26,7 +26,7 @@ A working museum of Sony professional video — thirteen units across eight mode
 
 ### Sony BVM & PVM Serial Census
 
-A survivor count of Sony’s professional monitors, kept by the people who own them — 29 monitors from 14 owners so far. Add yours and see where your serial falls in the run.
+A survivor count of Sony’s professional monitors, kept by the people who own them — 36 monitors from 18 owners so far. Add yours and see where your serial falls in the run.
  (https://www.orlandu.com/registry.html) The Consoles
 
 ### Nintendo · Sega · NEC · Sony
@@ -97,7 +97,7 @@ The geometry grid, judging a tube with no hours counter, what to pay — and why
 
 ### Saved Games: Overtime Arcade
 
-A new series about other collectors’ game rooms opens with Charlie’s: more than fifty machines across a basement, a garage and an office, and four hundred episodes of bringing them back. Read the story → (https://www.orlandu.com/saved-games-overtime-arcade.html)
+A new series about other collectors’ home arcades opens with Charlie’s: more than fifty machines across a basement, a garage and an office, and four hundred episodes of bringing them back. Read the story → (https://www.orlandu.com/saved-games-overtime-arcade.html)
  New story
 
 ### The cart wall, ranked
@@ -2545,7 +2545,7 @@ Which is what makes this one's journey the best part. It wasn't found stateside,
 
 ***CAPCOM down the side** — the side art is the whole reason to stand here*
 
-[Photo: Close-up of the Mini Cute screen showing the Street Fighter II Hyper Fighting title with FREE PLAY below it]
+[Photo: Close-up of the Mini Cute screen showing the Street Fighter II Hyper Fighting title]
 
 ***On the tube** — Hyper Fighting's title screen*
 
@@ -3596,12 +3596,12 @@ The written side of the arcade — deep dives, restorations, and the history hid
 
 ## Saved Games The stories behind collectors’ home arcades
 
-A series on other collectors’ game rooms. Each story gathers one room’s record from years of forum threads and video, and the owner checks it before it runs. About the series → (https://www.orlandu.com/saved-games.html)
+A series on other collectors’ home arcades. Each story gathers one collection’s record from years of forum threads and video, and the owner checks it before it runs. About the series → (https://www.orlandu.com/saved-games.html)
  NewSaved Games
 
 ### Fifty Machines, Four Hundred Episodes and Counting
 
-Charlie has more than fifty machines and they do not fit in one room, so Overtime Arcade is spread across a basement, a garage, an office and a friend’s shop. The first story in a series about other collectors’ game rooms.
+Charlie has more than fifty machines and they do not fit in one room, so Overtime Arcade is spread across a basement, a garage, an office and a friend’s shop. The first story in a series about other collectors’ home arcades.
 
 Read the newest story →
  (https://www.orlandu.com/saved-games-overtime-arcade.html)
@@ -3763,7 +3763,7 @@ See the timeline →
 More stories are on the way. The KLOV Arm Wrestling restoration thread (https://forums.arcade-museum.com/threads/orlandu%E2%80%99s-arcade-arm-wrestling-restoration-thread.447997/) holds you over in the meantime.
 
 ## Off the beat Not about the arcade at all
- NewMagazine · Issue Two
+ Magazine · Issue Two
 
 ### The Orlandu 50
 
@@ -5781,7 +5781,7 @@ How to cite: Orlandu’s Arcade (“Orlandu81”), *Sony PVM, BVM & LMD Model Nu
 
 URL: https://www.orlandu.com/bkm-cards.html
 
-Every Sony BKM option card for CRT-era BVM and PVM monitors: what each card does, which chassis it fits, installation rules and controllers, from Sony's own manuals.
+Every Sony BKM option card for CRT-era BVM and PVM monitors: what each card does, which chassis it fits, install rules and controllers, from Sony's manuals.
 
 Reference
 
@@ -6084,15 +6084,15 @@ The cabinets pictured have since moved on to other collections; the Red Tent’s
 
 URL: https://www.orlandu.com/saved-games.html
 
-A series on private collectors' game rooms. Each story turns years of forum threads and video into one read, checked by the owner and kept current.
+A series on private collectors' home arcades. Each story turns years of forum threads and video into one read, checked by the owner and kept current.
 
 The Stories Behind Collectors’ Home Arcades
 
 # Saved Games
 
-Some of the best game rooms in this hobby belong to private collectors. The full story of each one is already out there, but it is spread across hundreds of forum pages, thousands of posts and hours of video, written and filmed over years. This series does the reading and turns each room into one story you can get through in a few minutes.
+Some of the best arcades in this hobby are not open to the public. They are in collectors’ homes. The full story of each one is already out there, but it is spread across hundreds of forum pages, thousands of posts and hours of video, written and filmed over years. This series does the reading and turns each home arcade into one story you can get through in a few minutes.
 
-## The rooms Newest first
+## The home arcades Newest first
  Overtime Arcade
 
 ### Fifty Machines, Four Hundred Episodes and Counting
@@ -6106,25 +6106,25 @@ Published December 4, 2026. Frame from Overtime Arcade, used with permission.
 
 ## Why write them down
 
-Each story covers a single collector’s room: how it started, what is in it, what they built or rescued, and what they are still chasing.
+Each story covers a single collector’s arcade: how it started, what is in it, what they built or rescued, and what they are still chasing.
 
-Think of it as preservation. This hobby is good at saving the machines. The knowledge around them is harder to hold on to, because it is scattered. Where a cabinet was found, what it had been converted into, who put it back and how, and the arcade the owner was trying to get back to when he bought it: all of that is written down somewhere, in pieces, across a dozen threads and videos. These stories put one room’s record in one place, checked by the person who built it. That is the name: the games were saved a long time ago, and this saves the rest.
+Think of it as preservation. This hobby is good at saving the machines. The knowledge around them is harder to hold on to, because it is scattered. Where a cabinet was found, what it had been converted into, who put it back and how, and the arcade the owner was trying to get back to when he bought it: all of that is written down somewhere, in pieces, across a dozen threads and videos. These stories put one collection’s record in one place, checked by the person who built it. That is the name: the games were saved a long time ago, and this saves the rest.
 
 ## How these get made
 
-- **The room** It starts with a room that has been followed for a while, through the owner’s forum threads, site or channel.
+- **The pick** It starts with a home arcade that has been followed for a while, through the owner’s forum threads, site or channel.
 - **The reading** AI helps read through those threads and videos and put together a first draft. The draft is then reviewed and reworked until it reads right.
 - **The owner** The owner gets it before anyone else does. They correct it, add to it, send photos if they want to, and decide how they are named.
 - **The OK** Nothing goes up without the owner’s OK. If an owner says no, the story is shelved.
 - **The photos** Photos and video frames are the owner’s, used with permission and credited to them.
 
-## They change with the room
+## They are not frozen
 
-A room keeps changing, so each story carries the date it was published and, once it has been revised, the date it was last updated. When an owner adds a machine, finishes a project or sells something, they say so and the story changes with the room.
+A home arcade keeps changing, so each story carries the date it was published and, once it has been revised, the date it was last updated. When an owner adds a machine, finishes a project or sells something, they say so and the story changes with it.
 
-## Know a room that deserves one?
+## Know a home arcade that deserves one?
 
-Yours included. Say which room and where its story lives now, and it goes on the list.
+Yours included. Say whose it is and where its story lives now, and it goes on the list.
 
 ---
 
@@ -6228,7 +6228,7 @@ He travels, too. In the fall of 2025 he filmed a walkthrough of a collector’s 
 
 The channel’s own description sets the tone. It says he is no electronics expert, and that viewers can “learn from (and laugh at) all the mistakes he makes.” Four hundred episodes in, the mistakes are getting harder to find.
 
-**Saved Games** is a series of the stories behind collectors’ home arcades. Each story is put together from the owner’s own published record and their answers, with AI helping on the reading and the first draft, and the owner checks it before it runs. Frames and photographs credited to an owner are theirs, used with permission. A room keeps changing, so the date at the top moves when the story does. How these get made → (https://www.orlandu.com/saved-games.html#how)
+**Saved Games** is a series of the stories behind collectors’ home arcades. Each story is put together from the owner’s own published record and their answers, with AI helping on the reading and the first draft, and the owner checks it before it runs. Frames and photographs credited to an owner are theirs, used with permission. A home arcade keeps changing, so the date at the top moves when the story does. How these get made → (https://www.orlandu.com/saved-games.html#how)
 
 ---
 
@@ -7071,7 +7071,7 @@ This site talks the way the hobby talks, which means it uses a lot of words with
 - **TVL TV lines**: The resolution figure Sony quoted for its tubes: how many alternating vertical lines the screen can resolve across a width equal to its height. A production PVM runs around 600 to 800; a BVM, around 1000.
 - **SMPTE-C**: The broadcast color standard for phosphors in North America. A monitor built to it shows colors where the mastering engineer put them, which a store-bought set never promised.
 - **Geometry / convergence**: Whether straight lines are straight and evenly spaced across the screen, and whether the red, green and blue beams land on the same spot. The first things to check on any tube, and the expensive ones to fix.
-- **Degauss**: The coil around the tube that fires on power-up, and on demand from a DEGAUSS button, to clear stray magnetism from the shadow mask or grille: a loud thump, the picture blooms and the colors swing before it settles. If the corners of a screen have gone pink or green, it has usually been a while. A professional set locks the button out for a few seconds after each fire while the coil cools, which is why the one on the home page (https://www.orlandu.com/index.html) does too.
+- **Degauss**: The coil around the tube that fires on power-up, and on demand from a DEGAUSS button, to clear stray magnetism from the shadow mask or grille: a loud thump, the picture blooms and the colors swing before it settles. If the corners of a screen have gone pink or green, it has usually been a while. A professional set locks the button out for a few seconds after each fire while the coil cools, which is why the one on the home page (https://www.orlandu.com/) does too.
 - **Color bars SMPTE bars**: The broadcast test pattern: seven vertical bars at 75% level, white through blue in luminance order, with the small PLUGE and reverse-bar rows underneath on the full version. Feed them to a monitor and you can set brightness, contrast, chroma and phase by eye. The strip along the bottom of the home page is the top row.
 - **Burn-in**: The ghost of an image a tube displayed for too long, worn permanently into the phosphor. Arcade monitors that spent years in attract mode often carry it; the ones here that came out clean are remarked on for a reason.
 - **Zero scan / underscan**: Showing the entire picture inside the screen edge instead of pushing the outer few percent past it the way a television does. A professional monitor lets you choose.
@@ -7729,7 +7729,7 @@ Questions, offers, a lead on something from the hunt list, or a photo of a myste
 
 URL: https://www.orlandu.com/mcp.html
 
-An MCP server, llms.txt, a full-text file and open datasets let Claude, ChatGPT, Cursor or any agent search the site, read its pages and query Sony monitor specs.
+An MCP server, llms.txt, a full-text file and open datasets let Claude, ChatGPT or any agent search the site, read its pages and query Sony monitor specs.
 
 For AI Agents
 
