@@ -1043,3 +1043,38 @@ main.hub .card.sale>p:last-child{margin-top:auto!important;padding-top:.9rem}
 @media(min-width:761px) and (max-width:900px){header.site .navwrap{flex-wrap:nowrap;gap:.45rem;padding-left:.8rem;padding-right:.8rem}header.site .navlogo img{height:32px}nav.main{flex-wrap:nowrap;margin-left:auto}nav.main a,.collbtn{font-size:.58rem;padding:.42rem .34rem;letter-spacing:.03em}header.site .sbtn{margin-left:0}}
 /* A link inside a table cell was told apart from its neighbors by color alone (axe: 1.18:1). */
 table.spec:not(.models) td a{text-decoration:underline;text-decoration-color:var(--cyan-dim);text-underline-offset:.16em}
+
+/* ── The Stories menu (12-05): a small list under the nav word; hover or focus opens it, the word still links to the hub ── */
+.sdrop{display:flex;position:relative}
+nav.main .sdroplink{display:inline-flex;align-items:center;gap:.4rem;position:relative}
+nav.main .sdroplink::before{content:"";order:2;width:.38rem;height:.38rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.15rem) rotate(45deg);transition:transform .2s ease}
+header.site.storyopen nav.main .sdroplink::before{transform:translateY(.1rem) rotate(-135deg)}
+@media(min-width:761px){
+  nav.main .sdroplink{--nacc:#9effa0}
+  nav.main .sdroplink::after{content:"";position:absolute;left:.7rem;right:.7rem;bottom:.3rem;height:2px;border-radius:2px;background:var(--nacc);opacity:.4;pointer-events:none;transition:opacity .15s}
+  nav.main .sdroplink:hover::after,nav.main .sdroplink.here::after,header.site.storyopen nav.main .sdroplink::after{opacity:1}
+  nav.main .sdroplink:hover,header.site.storyopen nav.main .sdroplink{color:var(--nacc)}
+  header.site.compact nav.main .sdroplink::after{left:.5rem;right:.5rem;bottom:.22rem}
+  /* The accent colors are nth-of-type on nav.main>a. Stories left that list, so the five after it are restated. */
+  nav.main>a:nth-of-type(3){--nacc:#ff8a00}nav.main>a:nth-of-type(4){--nacc:#ffb0e0}nav.main>a:nth-of-type(5){--nacc:#5ee9ff}nav.main>a:nth-of-type(6){--nacc:#ffd400}nav.main>a:nth-of-type(7){--nacc:#ff2d00}
+  .storypanel{position:absolute;z-index:99;top:100%;left:0;min-width:16.5rem;margin-top:.55rem;padding:.45rem;display:flex;flex-direction:column;
+    background:var(--bg2);border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.55);
+    visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s}
+  .storypanel::before{content:"";position:absolute;left:0;right:0;top:-.6rem;height:.6rem}
+  header.site.storyopen .storypanel{visibility:visible;opacity:1;transform:none;transition:opacity .16s ease,transform .16s ease}
+  header.site nav.main .storypanel .smi{display:flex;flex-direction:column;gap:.1rem;padding:.55rem .75rem;border-radius:7px;font-family:var(--cond);font-weight:500;font-size:.95rem;letter-spacing:.1em;color:var(--ink);background:none}
+  header.site nav.main .storypanel .smi small{font-family:var(--body);font-size:.78rem;letter-spacing:0;text-transform:none;color:var(--dim);font-weight:400}
+  header.site nav.main .storypanel .smi:hover,header.site nav.main .storypanel .smi:focus-visible{background:var(--panel);color:#9effa0}
+  header.site nav.main .storypanel .smi.all{margin-top:.3rem;border-top:1px solid var(--line);border-radius:0 0 7px 7px;color:var(--cyan);font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){.storypanel,nav.main .sdroplink::before{transition:none}}
+/* Phone: no dropdown. The sections list inline under "Reading", after the Stories link. */
+@media(max-width:760px){
+  .sdrop,.storypanel{display:contents}
+  nav.main .sdroplink{grid-column:1/-1}
+  nav.main .sdroplink::before{display:none}
+  .storypanel .smi small,.storypanel .smi.all{display:none}
+  nav.main .storypanel .smi{font-family:var(--cond);font-weight:500;font-size:.88rem;letter-spacing:.1em;color:var(--dim)}
+}
+/* 901–930 px is the tightest stretch of the one-row header; the Stories chevron needs 13 px back there. */
+@media(min-width:901px) and (max-width:930px){nav.main a,.collbtn{padding-left:.42rem;padding-right:.42rem}}

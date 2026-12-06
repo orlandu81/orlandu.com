@@ -88,6 +88,25 @@
     const link = ([href, label]) =>
       (GROUPS[href] && !COLLECTION[href] ? '<span class="ng" aria-hidden="true">' + GROUPS[href] + '</span>' : '') +
       '<a href="' + href + '" class="' + (isHere(href) ? 'here' : '') + ((href === "/" || href === "about.html") ? ' full' : '') + '">' + label + '</a>';
+    // The Stories menu (12-05): a small list under the word. Saved Games goes to its series page, the rest to the
+    // hub's section anchors. The word itself is still a link to the hub.
+    const STORYSECS = [
+      ["saved-games.html", "Saved Games", "Other collectors\u2019 home arcades"],
+      ["stories.html#monitors", "Monitors &amp; signal", "The Sony fleet and the picture"],
+      ["stories.html#arcade", "Arcade &amp; pinball", "The cabinets and the tables"],
+      ["stories.html#consoles", "Consoles &amp; games", "The shelf and what runs on it"],
+      ["stories.html#offbeat", "Off the beat", "Not about the arcade at all"]
+    ];
+    const storyMenu = () =>
+      '<span class="ng" aria-hidden="true">' + GROUPS["stories.html"] + '</span>' +
+      '<div class="sdrop">' +
+        '<a href="stories.html" class="sdroplink' + (isHere("stories.html") ? ' here' : '') + '" aria-haspopup="true" aria-expanded="false" aria-controls="storypanel">Stories</a>' +
+        '<div class="storypanel" id="storypanel">' +
+          STORYSECS.map(([href, label, sub]) => '<a href="' + href + '" class="smi"><span>' + label + '</span><small>' + sub + '</small></a>').join("") +
+          '<a href="stories.html" class="smi all"><span>All stories \u2192</span></a>' +
+        '</div>' +
+      '</div>';
+    const navLink = item => item[0] === "stories.html" ? storyMenu() : link(item);
     const coll = NAV.filter(([href]) => COLLECTION[href]);
     const collHere = coll.some(([href]) => isHere(href));
     const tile = ([href, label]) =>
@@ -105,7 +124,7 @@
             '<div class="collpanel" id="collpanel"><span class="ng" aria-hidden="true">' + GROUPS["games.html"] + '</span>' +
               '<div class="collgrid">' + coll.map(tile).join("") + '</div></div>' +
           '</div>' +
-          NAV.slice(1).filter(([href]) => !COLLECTION[href]).map(link).join("") +
+          NAV.slice(1).filter(([href]) => !COLLECTION[href]).map(navLink).join("") +
         '</nav>' +
       '</div>';
     const burger = header.querySelector(".burger");
@@ -136,6 +155,25 @@
       collWrap.addEventListener("mouseenter", () => { if (!header.classList.contains("collopen")) hoverOpened = Date.now(); setColl(true); });
       collWrap.addEventListener("mouseleave", () => { collTimer = setTimeout(() => setColl(false), 180); });
     }
+    // The Stories menu opens on hover or keyboard focus (wide screens only; the phone menu lists the sections inline).
+    const sWrap = header.querySelector(".sdrop"), sLink = header.querySelector(".sdroplink");
+    let sTimer = 0;
+    const setStory = open => {
+      clearTimeout(sTimer);
+      if (open) setColl(false);
+      header.classList.toggle("storyopen", open);
+      sLink.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    if (window.matchMedia("(hover:hover) and (pointer:fine)").matches){
+      sWrap.addEventListener("mouseenter", () => setStory(true));
+      sWrap.addEventListener("mouseleave", () => { sTimer = setTimeout(() => setStory(false), 180); });
+      collWrap.addEventListener("mouseenter", () => setStory(false));
+    }
+    let sEsc = false;   // Escape returns focus to the word without reopening the list
+    sWrap.addEventListener("focusin", () => { if (sEsc){ sEsc = false; return; } if (window.innerWidth > 760) setStory(true); });
+    sWrap.addEventListener("focusout", e => { if (!sWrap.contains(e.relatedTarget)) setStory(false); });
+    sWrap.querySelectorAll(".smi").forEach(a => a.addEventListener("click", () => setStory(false)));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && header.classList.contains("storyopen")){ sEsc = document.activeElement !== sLink; setStory(false); sLink.focus(); } });
     document.addEventListener("keydown", e => {
       if (e.key === "Escape" && header.classList.contains("collopen")){ setColl(false); collBtn.focus(); }
     });

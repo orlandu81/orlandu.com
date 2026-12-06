@@ -170,6 +170,12 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   stays 0. Pages with `div.rt` get reading progress and a resume pill.
 - Small labels are Barlow Condensed; Orbitron keeps H1/H2/card titles/nav/buttons. The nav fits one row from 761 px —
   re-measure the header at every 10 px after adding a nav word. Footer = four literal columns in site.js.
+- **Stories menu (12-05):** the Stories nav word opens a small text list (`.sdrop` > `.sdroplink` + `.storypanel` > `.smi`,
+  from `STORYSECS` in site.js): Saved Games → its series page, the four hub sections → `stories.html#…`, All stories.
+  Hover or keyboard focus opens it; the word still links to the hub (a tap on a touch tablet goes straight there). Phone
+  menu lists the sections inline under "Reading". David chose the text list over a thumbnail panel. A new Stories section
+  = a `STORYSECS` row + the hub's chip. Stories is no longer a `nav.main>a`, so the accent `nth-of-type` list is restated
+  in that block; 901–930 px carries tighter nav padding to pay for the chevron (it wrapped at 901–915 without it).
 
 ## 5. Content and privacy rules David has set
 
