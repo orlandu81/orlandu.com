@@ -550,14 +550,6 @@
    "target": "indiana-jones"
   },
   {
-   "q": "cold boot",
-   "cat": "machines",
-   "target": [
-    "indiana-jones",
-    "projects"
-   ]
-  },
-  {
    "q": "rick and morty",
    "cat": "machines",
    "target": "rick-and-morty"

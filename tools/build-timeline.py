@@ -44,9 +44,9 @@ CONSOLES = [
 ]
 MONITORS = [
     ("PVM-2950Q", 1994, "media/thumbs/monitors-pvm-2950q-dk.webp", "pvm-2950q.html"),
-    ("BVM-20E1U", 1995, "media/thumbs/monitors-bvm-20e1u-dk.webp", "bvm-20e1u.html"),
+    ("BVM-20E1U", 1996, "media/thumbs/monitors-bvm-20e1u-dk.webp", "bvm-20e1u.html"),
     ("PVM-20L5", 2002, "media/thumbs/monitors-pvm-20l5-dk.webp", "pvm-20l5.html"),
-    ("BVM-A14F5U", 2003, "media/thumbs/monitors-bvm-a14f5u-dk.webp", "bvm-a14f5u.html"),
+    ("BVM-A14F5U", 2006, "media/thumbs/monitors-bvm-a14f5u-dk.webp", "bvm-a14f5u.html"),
     ("LMD wall", 2005, "media/thumbs/monitors-lmd-wall-dk.webp", "lmd-wall.html"),
 ]
 # Console on-sale dates: (month, day [0 = month only], label on the tile, date as written in the table, source).
