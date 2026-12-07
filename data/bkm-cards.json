@@ -233,7 +233,7 @@
    "model": "BKM-10R",
    "family": "Controllers and accessories",
    "sony_name": "Monitor control unit",
-   "function": "Rack-width remote; RS-422 over a DE-9 cable, powered by the monitor; controls one monitor or a daisy chain. The one on the BVM-20E1U here.",
+   "function": "Rack-width remote; RS-485 over a D-sub 9-pin cable, powered by the monitor; controls one monitor or a daisy chain. The one on the BVM-20E1U here.",
    "fits": "BVM-E/F and BVM-D; not BVM-A",
    "sources": "ConsoleMods wiki, BVM-20E1U; ConsoleMods wiki, BKM-68X and BKM-10R; crtdatabase.com, Sony BKM controllers"
   },

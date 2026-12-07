@@ -90,6 +90,11 @@
       "permanent": true
     },
     {
+      "source": "/media/pvm-20l5-checklist.pdf",
+      "destination": "/media/pvm-20l5-checklist-v2.pdf",
+      "permanent": true
+    },
+    {
       "source": "/library.html",
       "destination": "/consoles.html",
       "permanent": true
