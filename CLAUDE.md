@@ -68,6 +68,9 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   `/data/*` + llms/feed files, redirects (`/index.html → /`, `/library.html → /consoles.html`,
   `/signal-chain.html → /connect-console-to-pvm.html`, old AMS-100 PDFs → `-rev3`). DNS is GoDaddy; check with
   `https://dns.google/resolve?name=www.orlandu.com&type=CNAME&cd=0`, never infer the host from repo files.
+- **HSTS preload (12-08):** `vercel.json` sends `Strict-Transport-Security: max-age=63072000; includeSubDomains; preload`
+  on every path. Every `*.orlandu.com` subdomain must serve HTTPS; don't shorten or remove the header (removal from
+  the browsers' preload list takes months).
 - **Internal links to the home page are `/`, never `index.html`.**
 - Analytics self-traffic opt-out: `?noanalytics=1` on any page sets `localStorage["orlandu-noanalytics"]="1"`. Open the
   first page in a new browser-pane profile that way.
