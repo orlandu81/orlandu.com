@@ -455,6 +455,10 @@ def model_page(m):
     about = e(m["notes"]) if m.get("notes") else ""
     basis = e(m.get("era_basis", ""))
     ld = {"@type": "Thing", "@id": SITE + f"registry-{slug}.html#model", "name": f"Sony {model}", "description": m.get("notes", ""), "alternateName": variants}
+    # 12-08 search pass: the indexable model pages each had one inbound link (the model list). They now name each other.
+    sibs = [x for x in cat["models"] if indexable(x) and x["slug"] != slug] if indexable(m) else []
+    siblings = ('    <p class="note">Other model pages with Sony serial lists, the arcade\'s own unit or several owners\' entries: '
+                + " &middot; ".join(f'<a href="registry-{x["slug"]}.html">{e(x["model"])}</a>' for x in sibs) + '.</p>\n') if sibs else ""
     body = f"""<body data-registry="model" data-model="{slug}">
 <header class="site" data-page="registry"></header>
 
@@ -506,7 +510,7 @@ def model_page(m):
 {spec_section(m)}{sony_section(m)}  <section id="about">
     <h2 class="sec">About this model</h2>
     <p>{('<b>Catalog notes:</b> ' + about + '. ') if about else ''}<b>Era:</b> {e(m['era'])}, {CONF[m['era_confidence']]}{(' (' + basis + ')') if basis else ''}. {"Sony never published production totals; the bulletin ceilings above are the nearest thing, and the registry is the count." if m.get("sony_serials") else "Sony never published production figures for any of these; the registry is the count."}</p>
-  </section>
+{siblings}  </section>
 {related(line)}</main>
 """
     kw = {} if indexable(m) else {"robots": NOINDEX}
