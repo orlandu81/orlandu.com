@@ -15,6 +15,10 @@ import re, html, json, pathlib
 
 root = pathlib.Path(__file__).resolve().parent.parent
 EXCLUDE = {"404.html", "ebay-callback.html", "tesla-callback.html"}
+# Body text indexed per page is capped at 6,000 characters. signage.html needs more: its sign write-ups run ~5,000 characters
+# and the topper and instruction-card titles come AFTER them, so the default cap cut every wall title out of the index
+# (2026-12-09: "contra topper" stopped finding the page). Raise a page here when its walls sit below long copy.
+BODY_CAP = {"signage.html": 12000}
 HEADINGS_ONLY = {"ams-100-monograph.html", "trinitron-fleet-vol1.html", "orlandu-100.html", "orlandu-50-games.html"}
 # Search-only hints (2026-10-30): the words people type for a page that the page itself never uses in a heading.
 # Scored like headings, never shown; tools/eval-search.mjs is the check — keep only hints that move a battery query.
@@ -95,7 +99,7 @@ for p in sorted(root.glob("*.html")):
     # A story ABOUT a machine must not outrank that machine's profile for the bare model number ("bvm 20e1u" has to
     # find bvm-20e1u.html first): such stories are listed here and rank at card weight (4), below the profile (10).
     if p.name in ("bvm-20e1u-service.html", "playchoice-10-story.html", "playchoice-10-ranked.html"): profile = False
-    ent = {"u": url, "t": h1t, "k": kind, "s": lede_t[:180], "h": " ".join(heads)[:1200], "b": body[:6000], "w": 10 if (profile or kind in ("Machine", "Monitors", "Coin-Op") or kind.startswith("Tool")) else -10 if (kind == "Registry" and p.name not in KIND) else 6}  # the 96 generated registry model pages rank below every real page (a model number must find its profile first; they still answer when nothing else has the model), so "pvm-20l5" still finds the profile first
+    ent = {"u": url, "t": h1t, "k": kind, "s": lede_t[:180], "h": " ".join(heads)[:1200], "b": body[:BODY_CAP.get(p.name, 6000)], "w": 10 if (profile or kind in ("Machine", "Monitors", "Coin-Op") or kind.startswith("Tool")) else -10 if (kind == "Registry" and p.name not in KIND) else 6}  # the 96 generated registry model pages rank below every real page (a model number must find its profile first; they still answer when nothing else has the model), so "pvm-20l5" still finds the profile first
     if p.name in ("bvm-20e1u-service.html",): ent["w"] = 4
     if p.name.startswith("saved-games-"): ent["w"] = -4  # a story about SOMEONE ELSE'S room names dozens of machines; it must not outrank this collection's own hubs and profiles ("arcade cabinets" has to find games.html)
     if p.name == "playchoice-10-ranked.html": ent["w"] = -16  # same reason as the story below: it names all 52 games, so without this it outranks the cart wall for "<title> playchoice-10"
