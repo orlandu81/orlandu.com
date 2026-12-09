@@ -378,6 +378,10 @@ PROFILES = {"pvm-20l5": "pvm-20l5.html", "pvm-2950q": "pvm-2950q.html", "bvm-20e
 # sitemap block.
 # 10-30: promoted once each had two owner entries (29 entries registry-wide that day).
 INDEX_EXTRA = {"bvm-d14h1u", "pvm-1354q", "pvm-14m2u", "pvm-8041q"}
+# 12-08 (David, "2A"): promoted the 16 chassis whose page carries a full spec table (TV lines, dimensions, weight,
+# catalog notes) — the pages a model-number search wants. Search Console was showing the model LIST for those searches.
+INDEX_EXTRA |= {"bvm-d32e1wu", "bvm-d24e1wu", "bvm-a20f1u", "pvm-1954q", "pvm-20l4", "pvm-20m2mdu", "pvm-20m2u", "pvm-20m4u",
+                "pvm-20s1wu", "pvm-1344q", "pvm-14l5", "pvm-14m2mdu", "pvm-14m4u", "pvm-14n5u", "pvm-9l3", "pvm-8045q"}
 def indexable(m):
     return bool(m.get("sony_serials")) or m["slug"] in PROFILES or m["slug"] in INDEX_EXTRA
 NOINDEX = "noindex,follow"
@@ -455,9 +459,10 @@ def model_page(m):
     about = e(m["notes"]) if m.get("notes") else ""
     basis = e(m.get("era_basis", ""))
     ld = {"@type": "Thing", "@id": SITE + f"registry-{slug}.html#model", "name": f"Sony {model}", "description": m.get("notes", ""), "alternateName": variants}
-    # 12-08 search pass: the indexable model pages each had one inbound link (the model list). They now name each other.
-    sibs = [x for x in cat["models"] if indexable(x) and x["slug"] != slug] if indexable(m) else []
-    siblings = ('    <p class="note">Other model pages with Sony serial lists, the arcade\'s own unit or several owners\' entries: '
+    # 12-08 search pass: the indexable model pages each had one inbound link (the model list). Each now names the
+    # other indexable pages in its own line (BVM or PVM).
+    sibs = [x for x in cat["models"] if indexable(x) and x["slug"] != slug and x["line"] == line] if indexable(m) else []
+    siblings = (f'    <p class="note">Other {line} model pages with the fullest records: '
                 + " &middot; ".join(f'<a href="registry-{x["slug"]}.html">{e(x["model"])}</a>' for x in sibs) + '.</p>\n') if sibs else ""
     body = f"""<body data-registry="model" data-model="{slug}">
 <header class="site" data-page="registry"></header>

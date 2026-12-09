@@ -37,7 +37,7 @@ node tools/eval-search.mjs           # 958 queries, both search paths; top-1 ≥
   references and an empty `<footer class="site">`, so **stamp and re-render the footer AFTER generating**. The footer
   is pre-rendered into every page for crawlers; site.js overwrites it with the identical string. Never hand-edit it.
 - `update-lastmod.py` and `build-feed.py` need full history (`git fetch --unshallow`). Both date by the Pacific day.
-  update-lastmod ignores head-only edits. `media/pvm-20l5-checklist.pdf` is in the sitemap WITHOUT a lastmod on purpose.
+  update-lastmod ignores head-only edits. `media/pvm-20l5-checklist-v2.pdf` is in the sitemap WITHOUT a lastmod on purpose.
 - Then check locally with Playwright: no console errors, no sideways scroll at **320, 360, 390 and 1280**. Write
   auto-fill minimums as `minmax(min(Npx,100%),1fr)`.
 
@@ -310,8 +310,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   + signed delete link; optional photo, handle, country/state. Other owners' prices and sellers are welcome; his own
   entries carry neither. Records strips show monitors, never owners; he CUT Priciest, Where they came from, Farthest
   from the factory and Lowest/Highest serial — don't bring them back. Only BVMs have hours. A build year outside the
-  catalog era is a nudge, never a gate (after 2010 is refused); an owner-confirmed plate WIDENS the era. The registry
-  keeps its researched eras even where the fleet table says otherwise (his call).
+  catalog era is a nudge, never a gate (after 2010 is refused); an owner-confirmed plate WIDENS the era. Since 12-06 the fleet
+  table, profiles, timeline and model-number page carry the registry's eras (his call: "Registry eras everywhere").
 - **Files:** `data/registry-models.json` is the catalog (96 chassis). `tools/build-registry-pages.py` GENERATES
   registry.html, registry-models.html, registry-submit.html (`form.rfm`, never `.cform`) and 96 model pages — edit the
   builder, never the pages. `api/registry.js`, `api/registry-submit.js`, `api/registry-admin.js`, shared
@@ -322,8 +322,9 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   — David does not run SQL or click through admin consoles. A blurred photo goes into Blob under a NEW name.
 - **Owner photos** are checked for readable serials when an entry arrives. Full sweep 11-27: 36 entries, 28 owner
   photos, nothing readable; entries 18, 19, 30, 31 and 32 are blurred copies and entry 35's owner masked his own.
-- **Indexing:** 13 model pages are indexable (six with Sony serial ceilings, his own, and `INDEX_EXTRA`); the rest are
-  `noindex,follow`. To promote: add the slug to `INDEX_EXTRA`, rerun, add the sitemap block, request indexing.
+- **Indexing:** 29 model pages are indexable (six with Sony serial ceilings, his own, and `INDEX_EXTRA`, which since
+  12-08 includes the 16 chassis with a full spec table); the rest are `noindex,follow`. Each indexable page links the
+  other indexable pages in its line (BVM or PVM) under "About this model". To promote: add the slug to `INDEX_EXTRA`, rerun, add the sitemap block, request indexing.
 - Home: `a.regband` + a Step card with live counts; monitors.html cards end "N in the registry →".
 - Testing without Neon: PGlite harness in `claude/registry-2026-10-23.md`.
 
@@ -373,8 +374,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   across on phones (thumb + title only), three across from 1061 px; the reading room rotates three older stories a
   week from the `archive-pool` markers; Latest ledger = lead card + eight.
 - **Search-engine leave-alone lists** and what is owed on the next monthly pass (the 10th) live in the project notes
-  on SEO and `claude/seo-check-2026-11-27.md`. Owed 12/10: a "What is a PVM? What is a BVM?" section on pvm-vs-bvm,
-  the playfield-story link on ghostbusters, repointing two signal-chain links (pvm-vs-bvm, nes-top-loader).
+  on SEO and `claude/search-pass-2026-12-08.md` (the December pass ran 12-08; nothing is owed from it). Leave alone until
+  the January pass: pvm-vs-bvm, ghostbusters, nes-top-loader, mini-cute (title changed 12-08) and the registry model pages.
 - **Contact form:** `api/contact.js` relays through Resend to orlandusarcade@gmail.com; `form.cform` on
   about.html#write and wanted.html#have-one; honeypot `site`; the mailto stays as the fallback.
 - **Gallery:** tags + `TAG_LABELS`, deep links `gallery.html#tag=<slug>`, Attract Mode slideshow (`#play`).
