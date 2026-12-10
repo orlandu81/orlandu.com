@@ -8,10 +8,20 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://www.orlandu.com/saved-games-drop-in-quarters.html",
+   "url": "https://www.orlandu.com/saved-games-drop-in-quarters.html",
+   "title": "Saved Games: Drop In Quarters",
+   "summary": "A San Diego collector restored more than a hundred machines, sold nearly all of them and left the hobby for seven years. A water-damaged Robotron brought him back, and the arcade was built a second time. Read the story →",
+   "tags": [
+    "New story"
+   ],
+   "date_published": "2026-12-11T17:00:00Z"
+  },
+  {
    "id": "https://www.orlandu.com/saved-games-overtime-arcade.html",
    "url": "https://www.orlandu.com/saved-games-overtime-arcade.html",
    "title": "Saved Games: Overtime Arcade",
-   "summary": "A new series about other collectors’ home arcades opens with Charlie’s: more than fifty machines across a basement, a garage and an office, and four hundred episodes of bringing them back. Read the story →",
+   "summary": "The series about other collectors’ home arcades opened with Charlie’s: more than fifty machines across a basement, a garage and an office, and four hundred episodes of bringing them back. Read the story →",
    "tags": [
     "New story"
    ],
@@ -90,10 +100,10 @@
   {
    "id": "https://www.orlandu.com/ocarina-of-time-switch-2.html",
    "url": "https://www.orlandu.com/ocarina-of-time-switch-2.html",
-   "title": "Ocarina of Time on Switch 2",
-   "summary": "A review and a returning player’s guide to the remake — what’s identical to the N64 game, what moved, what’s new, and the gates that stall a veteran. Read the story →",
+   "title": "Ocarina of Time on Switch 2: A Review and Returning Player's Guide",
+   "summary": "If you played the N64 original you can walk the remake from memory and be right nine times out of ten. This is the tenth time: what the remake adds and leaves out, what moved, what's new, the rebalanced economy, and the gates that stall a veteran — from one full playthrough, launch day to credits.",
    "tags": [
-    "New story"
+    "Story"
    ],
    "date_published": "2026-11-08T17:00:00Z"
   },

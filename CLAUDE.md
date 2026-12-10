@@ -30,7 +30,7 @@ python3 tools/stamp-assets.py        # ?v=<hash> on every style.css / site.js / 
 python3 tools/update-lastmod.py      # sitemap <lastmod> = the Pacific day each page's <main> last changed
 python3 tools/build-static-footer.py # after any footer/NAV change in site.js, and after build-registry-pages
 node tools/test-mcp.mjs              # must print "0 failed"
-node tools/eval-search.mjs           # 958 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
+node tools/eval-search.mjs           # 979 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
 ```
 
 - Generators that write pages (registry builder, timeline, the magazine `build_page.py` scripts) emit bare asset
@@ -397,7 +397,7 @@ the owner's own threads, site and videos and **checked by the owner before it ru
 "collection" in series copy, not "game room" (David's wording; the story body is the owner-approved text — don't
 restyle it). Titles never talk down to an owner; no issue numbers on anything an owner sees.
 - **Nothing publishes without the owner's yes. A decline shelves the story for good.** Ask status lives in the
-  connected folder (`Rooms Worth the Drive\READ ME.txt`, one folder per arcade) and the Project docs
+  connected folder (`Saved Games\READ ME.txt`, one folder per arcade) and the Project docs
   (`claude/saved-games-*.md`, `claude/rooms-worth-the-drive-*.md`). Photos and frames are the owner's, credited
   ("used with permission") — the one standing exception to the every-photo-is-his rule; their ImageObjects name the
   owner as creator and carry no photo-use license.
@@ -410,6 +410,11 @@ restyle it). Titles never talk down to an owner; no issue numbers on anything an
   previous one drops into a grid under it); home lead Latest card (oldest drops) + marquee slot; sitemap block with
   image lines; llms.txt line; generators; widths; ask before pushing; then IndexNow + Bing URL Submission + Google
   Request Indexing. David posts each new story in his KLOV thread himself (thread 569425); Claude never posts.
+- **Teaser:** the series page carries a dashed `div.card.upnext#up-next[data-until]` for next Friday's story (blurred
+  `teaser-saved-games-<slug>` thumb; the sharp thumb is not in the repo until the story runs) and the newest story ends
+  with a `p.note#up-next` line; both remove themselves after the date. At each release: real card in, next teaser in,
+  the previous story loses its line, the hook for the new teaser comes out of the "Also on the way" line. Name only an
+  owner who is cleared and has been told the date. No teaser on the home page.
 - **Search weight:** `saved-games-*` story pages sit at −4 in `build-search-index.py` so a guest collection never
   outranks his own hubs and profiles; `tools/search-battery.json` carries queries that hold that line.
 - The home registry band and Step card carry static default counts for crawlers (36 / 18 / 5 on 12-04); refresh them

@@ -6159,7 +6159,8 @@
    "cat": "saved games",
    "target": [
     "saved-games",
-    "saved-games-overtime-arcade"
+    "saved-games-overtime-arcade",
+    "saved-games-drop-in-quarters"
    ]
   },
   {
@@ -6167,7 +6168,8 @@
    "cat": "saved games",
    "target": [
     "saved-games",
-    "saved-games-overtime-arcade"
+    "saved-games-overtime-arcade",
+    "saved-games-drop-in-quarters"
    ]
   },
   {
@@ -6176,6 +6178,7 @@
    "target": [
     "saved-games",
     "saved-games-overtime-arcade",
+    "saved-games-drop-in-quarters",
     "stories"
    ]
   },
@@ -6185,6 +6188,7 @@
    "target": [
     "saved-games",
     "saved-games-overtime-arcade",
+    "saved-games-drop-in-quarters",
     "stories"
    ]
   },
@@ -6194,6 +6198,7 @@
    "target": [
     "saved-games",
     "saved-games-overtime-arcade",
+    "saved-games-drop-in-quarters",
     "stories"
    ]
   },
@@ -6232,7 +6237,9 @@
    "q": "robotron",
    "cat": "saved games",
    "target": [
-    "saved-games-overtime-arcade"
+    "saved-games-overtime-arcade",
+    "saved-games-drop-in-quarters",
+    "saved-games"
    ]
   },
   {
@@ -6254,6 +6261,43 @@
    "cat": "saved games",
    "target": [
     "saved-games-overtime-arcade"
+   ]
+  },
+  {
+   "q": "drop in quarters",
+   "cat": "saved games",
+   "target": [
+    "saved-games-drop-in-quarters",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "drop in quarters san diego",
+   "cat": "saved games",
+   "target": [
+    "saved-games-drop-in-quarters",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "williams bubbles",
+   "cat": "saved games",
+   "target": [
+    "saved-games-drop-in-quarters"
+   ]
+  },
+  {
+   "q": "warlords cocktail",
+   "cat": "saved games",
+   "target": [
+    "saved-games-drop-in-quarters"
+   ]
+  },
+  {
+   "q": "deco cassette",
+   "cat": "saved games",
+   "target": [
+    "saved-games-drop-in-quarters"
    ]
   },
   {
