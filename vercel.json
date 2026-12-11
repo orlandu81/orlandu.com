@@ -103,5 +103,11 @@
       "destination": "/consoles.html",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/registry/e/:slug/:id",
+      "destination": "/api/registry-entry?slug=:slug&id=:id"
+    }
   ]
 }

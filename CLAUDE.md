@@ -325,6 +325,15 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **Indexing:** 29 model pages are indexable (six with Sony serial ceilings, his own, and `INDEX_EXTRA`, which since
   12-08 includes the 16 chassis with a full spec table); the rest are `noindex,follow`. Each indexable page links the
   other indexable pages in its line (BVM or PVM) under "About this model". To promote: add the slug to `INDEX_EXTRA`, rerun, add the sitemap block, request indexing.
+- **Share address (12-10):** `/registry/e/<slug>/<id>` → `api/registry-entry.js` (vercel.json rewrite). "Copy link" and
+  "Share" hand this out, because the `#e<id>` on an entry's real address never reaches a preview fetcher. A person gets a
+  302 to the card (no database call, and the visit keeps its Facebook/KLOV referrer in Analytics); a preview fetcher,
+  told by its user-agent, gets that entry's own title, facts and photo (`?preview=1` shows that page to anyone). Never
+  cache it at the edge, never add a canonical or `og:url` pointing at the model page (Facebook would follow it back to
+  the generic card), and keep it noindex and out of the sitemap. His own four entries use WebP site photos, so each has
+  a 1200×630 JPEG `media/og/og-registry-entry-<slug>.jpg` (whole photo, backdrop extended, never cropped) listed in
+  `OWN` in the function: a new photo on one of his entries owes a new JPEG and a line there. The feed, the export and
+  the on-card "Entry #N" link keep the real `#e<id>` address.
 - Home: `a.regband` + a Step card with live counts; monitors.html cards end "N in the registry →".
 - Testing without Neon: PGlite harness in `claude/registry-2026-10-23.md`.
 

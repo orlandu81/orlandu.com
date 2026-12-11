@@ -38,7 +38,9 @@
   const thumbOf = u => { u = String(u || ""); const m = u.match(/^(https?:\/\/[^/]+\/)?media\/2026\/([^?]+)(\?.*)?$/); if (m) return (m[1] || "") + "media/thumbs/" + m[2] + (m[3] || ""); return /vercel-storage\.com\/registry\//.test(u) ? u.replace(/\.[a-z0-9]+$/i, "") + "-t.jpg" : u; };
   // Every entry has an address (2026-10-28): the model page plus #e<id>, or the hub for a model not in the catalog.
   const linkFor = e => (e.model_slug && !String(e.model_slug).startsWith("other-") ? pageFor(e) : "registry.html") + "#e" + e.id;
-  const absLink = e => new URL(linkFor(e), location.href).href;
+  // What "Copy link" and "Share" hand out (2026-12-10): the share address, /registry/e/<slug>/<id>. A pasted link then
+  // previews with that entry's own photo and facts (api/registry-entry.js) and a person who follows it lands on the card.
+  const absLink = e => new URL("/registry/e/" + encodeURIComponent(e.model_slug) + "/" + e.id, location.href).href;
 
   const ENTRIES = new Map(); // id → { e, cat } for every card rendered on this page (the image button needs the data)
   function card(e, cat, opts) {
