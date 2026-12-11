@@ -254,7 +254,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **guide-shelf.html:** 22 covers (title-only) + `#how-they-arrived`, cited by Nintendo Power volume.
 - **Machine paperwork** sits above the Work log on donkey-kong, red-tent, ghostbusters and indiana-jones (cut-outs on
   the backdrop, no invented body copy). Recipe: `claude/machine-paperwork-2026-11-23.md`.
-- **Counts on the home page** are swept when a wall changes; the Stories step card says "More than twenty long reads"
+- **Counts on the home page** are swept when a wall changes; the Stories step card is titled "Saved Games, Guides & Magazines" and leads with Saved Games (David, 12-11; the monograph is no longer named on it) and says "More than twenty reads"
   on purpose (an exact count went stale at thirteen).
 - **Facts David settled (don't re-raise):** TNA is 2017 with the Collector's Edition (CE) package he installed (Spooky's 2022 rerun of 250 is the Collector's Edition, never "Classic Edition"; corrected 12-10); he runs the
   latest code on every pin; the DK cabinet also plays DK Jr. (he had Donkey Kong 3 taken out of the Mario story on 12-04; do not write that it plays DK 3); the Superbrite has three F25T12 tubes; both
