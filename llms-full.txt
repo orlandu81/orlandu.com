@@ -3458,10 +3458,10 @@ Every other machine in this row is licensed — a film, a show, a franchise. TNA
 
 ## Work log
 
-Scott Danesi's design, brought up to the specification Spooky reserved for the Classic Edition.
+Scott Danesi's design, brought up to the specification Spooky reserved for the Collector's Edition.
 
 - **Full shop-out** — Stripped, cleaned and rebuilt.
-- **CE-equivalent upgrade package** — Brought up to Classic Edition specification.
+- **CE-equivalent upgrade package** — Brought up to Collector's Edition specification.
 - **IPS screen upgrade** — Better viewing angles than the original panel.
 - **LED lighting upgrades** — Throughout the playfield and cabinet.
 - **Full topper set** — Mushroom cloud, warning beacon and synthwave sunset.
