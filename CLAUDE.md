@@ -424,7 +424,8 @@ restyle it). Titles never talk down to an owner; no issue numbers on anything an
   with a `p.note#up-next` line; both remove themselves after the date. At each release: real card in, next teaser in,
   the previous story loses its line, the hook for the new teaser comes out of the "Also on the way" line. The newest
   story's card on the series page carries `class="newest"` (cyan border) and a `badge new` "New" ahead of its name badge
-  (David, 12-10); both move to the new card at each release. Name only an
+  (David, 12-10); both move to the new card at each release. The series page carries no photo credits, not even for the
+  teaser (David, 12-10: "i don't think it's necessary"); the credits live on each story page. Name only an
   owner who is cleared and has been told the date. No teaser on the home page.
 - **Search weight:** `saved-games-*` story pages sit at −4 in `build-search-index.py` so a guest collection never
   outranks his own hubs and profiles; `tools/search-battery.json` carries queries that hold that line.
