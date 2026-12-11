@@ -683,9 +683,11 @@
   var hs = Array.prototype.slice.call(main.querySelectorAll("h2[id]")).filter(function(h){ return !h.closest("nav, .machnav"); });
   if (hs.length < 3) return;
   var aside = document.createElement("aside");
-  aside.className = "toc"; aside.setAttribute("aria-label", "In this guide");
+  /* Saved Games pages are stories, not guides (David, 12-11) */
+  var tocLabel = /\/saved-games-/.test(location.pathname) ? "In this story" : "In this guide";
+  aside.className = "toc"; aside.setAttribute("aria-label", tocLabel);
   var inner = document.createElement("div"); inner.className = "tocin";
-  inner.innerHTML = '<div class="tl">In this guide</div>';
+  inner.innerHTML = '<div class="tl">' + tocLabel + '</div>';
   var ol = document.createElement("ol");
   var links = hs.map(function(h){
     var li = document.createElement("li"), a = document.createElement("a");

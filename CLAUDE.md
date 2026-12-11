@@ -170,7 +170,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   the games select block, `.regband` and the magazine back-pill outside a landmark, nine BKM-10R two-legend keys.
 - **Callouts:** two back-to-back thoughts share one `div.note`; sources and caveats are `p.note.fine`.
 - **Lightbox** clones `figcaption` innerHTML (markup in a caption needs a `#lightbox` style). Scroll-reveal threshold
-  stays 0. Pages with `div.rt` get reading progress and a resume pill.
+  stays 0. Pages with `div.rt` get reading progress and a resume pill. The contents rail on `main.reading` pages is labeled
+  "In this guide", except on `saved-games-*` pages, where site.js labels it "In this story" (David, 12-11: "It's not a guide").
 - Small labels are Barlow Condensed; Orbitron keeps H1/H2/card titles/nav/buttons. The nav fits one row from 761 px —
   re-measure the header at every 10 px after adding a nav word. Footer = four literal columns in site.js.
 - **Nav order (12-06):** Home · Collection · Stories · Projects · Gallery · For Sale · Wanted · Registry · About (David moved
