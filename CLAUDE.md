@@ -422,7 +422,9 @@ restyle it). Titles never talk down to an owner; no issue numbers on anything an
 - **Teaser:** the series page carries a dashed `div.card.upnext#up-next[data-until]` for next Friday's story (blurred
   `teaser-saved-games-<slug>` thumb; the sharp thumb is not in the repo until the story runs) and the newest story ends
   with a `p.note#up-next` line; both remove themselves after the date. At each release: real card in, next teaser in,
-  the previous story loses its line, the hook for the new teaser comes out of the "Also on the way" line. Name only an
+  the previous story loses its line, the hook for the new teaser comes out of the "Also on the way" line. The newest
+  story's card on the series page carries `class="newest"` (cyan border) and a `badge new` "New" ahead of its name badge
+  (David, 12-10); both move to the new card at each release. Name only an
   owner who is cleared and has been told the date. No teaser on the home page.
 - **Search weight:** `saved-games-*` story pages sit at −4 in `build-search-index.py` so a guest collection never
   outranks his own hubs and profiles; `tools/search-battery.json` carries queries that hold that line.
