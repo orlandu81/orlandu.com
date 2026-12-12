@@ -322,7 +322,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **Data fixes ship as code:** FIXUPS in lib/registry.js (`photo_url`, `built`, `cond`, `hours`, serial prefix swaps)
   — David does not run SQL or click through admin consoles. A blurred photo goes into Blob under a NEW name.
 - **Owner photos** are checked for readable serials when an entry arrives. Full sweep 11-27: 36 entries, 28 owner
-  photos, nothing readable; entries 18, 19, 30, 31 and 32 are blurred copies and entry 35's owner masked his own.
+  photos, nothing readable; entries 18, 19, 30, 31, 32 and 40 (12-12) are blurred copies and entry 35's owner masked his own.
 - **Indexing:** 29 model pages are indexable (six with Sony serial ceilings, his own, and `INDEX_EXTRA`, which since
   12-08 includes the 16 chassis with a full spec table); the rest are `noindex,follow`. Each indexable page links the
   other indexable pages in its line (BVM or PVM) under "About this model". To promote: add the slug to `INDEX_EXTRA`, rerun, add the sitemap block, request indexing.
@@ -430,5 +430,5 @@ restyle it). Titles never talk down to an owner; no issue numbers on anything an
   owner who is cleared and has been told the date. No teaser on the home page.
 - **Search weight:** `saved-games-*` story pages sit at −4 in `build-search-index.py` so a guest collection never
   outranks his own hubs and profiles; `tools/search-battery.json` carries queries that hold that line.
-- The home registry band and Step card carry static default counts for crawlers (36 / 18 / 5 on 12-04); refresh them
+- The home registry band and Step card carry static default counts for crawlers (40 / 19 / 5 on 12-12); refresh them
   from `/api/registry` `stats` whenever a push happens after the registry has grown.
