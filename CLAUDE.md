@@ -5,7 +5,7 @@
 > push on "now". This applies to one-line and docs-only commits too, unless his request already said "push now". If he
 > says hold, leave the commit local, save a bundle in `_pending-deploy\`, and say plainly what is held.
 
-Static site for Orlandu's Arcade: a garage arcade + game room, ~10 machines, 13 Sony professional monitors,
+Static site for Orlandu's Arcade: a garage arcade + game room, ~10 machines, 15 Sony professional monitors,
 ~25 consoles. Owner: David (GitHub `orlandu81`). No build step — plain HTML/CSS/JS served from the repo root, plus
 Vercel functions under `api/`. Organized by topic, not by date. Rewritten 2026-11-27 (73 KB → about half); the
 round-by-round text it replaced is in git history, and the long recipes live in the Project docs named below
@@ -237,7 +237,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   also used on the five monitor profiles, the buying guide, timeline, gallery/filmstrip and his registry entries.
   Recipe: `claude/monitors-dark-backdrop-2026-11-20.md`. The old `pvm-2950q` / `pvm-20l5` / `bvm-20e1u-lit` / `bvm-a14f5u-lit` files
   were deleted 12-04 (the FIXUPS in lib/registry.js still map their URLs). **The fleet is
-  THIRTEEN units across EIGHT models**; a count change is swept across index, monitors, stories,
+  FIFTEEN units across EIGHT models** (two more LMD-9050s arrived 12-12: four 9050s, eleven LMDs; the two new ones are not wired in, so the amp copy says it feeds eight OF the 8.4-inch units); a count change is swept across index, monitors, stories,
   connect-console-to-pvm, pvm-vs-bvm and Trinitron Fleet Vol. 1. `#specs` is condensed from the magazine's `DATA`
   (change both); `#scale` SVGs come from `tools/build-fleet-scale.py`. Weights and dimensions are Sony's figures.
 - **playchoice-10.html:** 52 board tiles (title-only, alphabetical ignoring "The") + 10 conversions + anatomy. Slugs

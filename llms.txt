@@ -21,7 +21,7 @@
 - [Sony PVM-20L5](https://www.orlandu.com/pvm-20l5.html): the multiformat 20-inch PVM — profile, inputs, work log.
 - [Sony BVM-20E1U](https://www.orlandu.com/bvm-20e1u.html): the 1000-TVL 20-inch broadcast monitor — profile, cards, work log.
 - [Sony BVM-A14F5U](https://www.orlandu.com/bvm-a14f5u.html): the last-generation 14-inch BVM — profile, cards, work log.
-- [The LMD wall](https://www.orlandu.com/lmd-wall.html): the four LMD models and nine units behind the tubes.
+- [The LMD wall](https://www.orlandu.com/lmd-wall.html): the four LMD models and eleven units behind the tubes.
 - [The Consoles](https://www.orlandu.com/consoles.html): Nintendo, Sega, NEC and Sony hardware, nearly all of it RGB-ready.
 - [NES Top Loader](https://www.orlandu.com/nes-top-loader.html): the NES-101 with an NESRGB board — profile, signal path, work log.
 - [Nintendo 64](https://www.orlandu.com/nintendo-64.html): the RGB-modded N64 — profile, signal path, work log.
