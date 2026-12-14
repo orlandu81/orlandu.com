@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/mcp.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/bkm-cards.html</loc>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/big-blue.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-portrait.webp</image:loc><image:title>The Dynamo Big Blue cabinet head on, marquee lit, Marvel vs. Capcom on screen, granite control panel</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-screen.webp</image:loc><image:title>Marvel vs. Capcom attract mode running on the Big Blue cabinet monitor</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-marquee-v2.webp</image:loc><image:title>The Marvel vs. Capcom marquee lit, showing Captain America, Spider-Man, Chun-Li and Ryu, with the Q-Sound badge on the speaker panel below</image:title></image:image>
@@ -288,7 +288,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/games.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-portrait.webp</image:loc><image:title>Dynamo Big Blue arcade cabinet in blue with Capcom side art and a Marvel vs. Capcom marquee</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-portrait.webp</image:loc><image:title>Nintendo VS. UniSystem dedicated arcade cabinet with the VS. Super Mario Bros. marquee lit</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-portrait.webp</image:loc><image:title>Nintendo Donkey Kong upright in blue plywood, marquee lit</image:title></image:image>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/indiana-jones.html</loc>
@@ -349,7 +349,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/mini-cute.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mini-cute-crate.webp</image:loc><image:title>Hand-built plywood shipping crate standing in the garage with FRAGILE labels and hand-written dimensions</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mini-cute-crate-label.webp</image:loc><image:title>Crate side with FRAGILE sign, Norwegian Air Shuttle sticker, and a Cleared U.S. Customs at LAX sticker</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mini-cute-crate-open.webp</image:loc><image:title>Opened crate revealing the Mini Cute wrapped in cardboard and plastic film inside the plywood frame</image:title></image:image>
@@ -446,6 +446,12 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/bvm-20e1u-service-smb.webp</image:loc><image:title>Sony BVM-20E1U showing the Super Mario Bros. title screen, with an AMS-100 audio monitor speaker on top</image:title></image:image>
   </url>
   <url>
+    <loc>https://www.orlandu.com/big-blue-q-sound-mixer.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-audio-module.webp</image:loc><image:title>A black project box held open, showing a four-channel stereo mixer, a speaker-to-line converter board and RCA jacks through the walls</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-audio-installed.webp</image:loc><image:title>Inside the Big Blue cabinet from the back, the mixer box on the left wall and the Q-Sound amplifier low on the right</image:title></image:image>
+  </url>
+  <url>
     <loc>https://www.orlandu.com/pvm-2950q.html</loc>
     <lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/monitors-pvm-2950q-dk.webp</image:loc><image:title>Sony PVM-2950Q 29-inch Trinitron production monitor lit at night running Super Mario World</image:title></image:image>
@@ -489,7 +495,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/projects.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ams-3-heatsinks.webp</image:loc><image:title>Rear view of a Sony AMS-3 showing full-width heatsink fins running down both sides of the chassis</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ams-100-lineup.webp</image:loc><image:title>Seven Sony AMS-100 audio monitor speakers on arrival, stacked on a workbench, front panels facing out</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/bvm-20e1u-crosshatch.webp</image:loc><image:title>Sony BVM-20E1U broadcast monitor displaying a crosshatch calibration pattern with an AMS-100 speaker on top</image:title></image:image>
@@ -529,7 +535,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/stories.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/orlandu-100.html</loc>
