@@ -244,11 +244,13 @@ main.profile{--acc:#3fa9ff}
     <p style="margin-bottom:1.1rem">So one cabinet has three sources at two signal levels, and one amplifier with one pair of inputs. Without something in between, a plain CPS-1 game in a Q-Sound cabinet is silent.</p>
 
     <h2 class="sec">What is in the box</h2>
-    <p style="margin-bottom:1.1rem">The something in between came from <b>@maticarcade</b>, who built it into a black project box. Open, it reads clearly.</p>
+    <p style="margin-bottom:1.1rem">The something in between came from <b><a href="https://www.youtube.com/@maticarcade" target="_blank" rel="noopener">@maticarcade</a></b>, who built it into a black project box. Open, it reads clearly.</p>
 
     <p style="margin-bottom:1.1rem">The largest part is a four-channel stereo line mixer. Three of its inputs carry labels: CPS1.5, CPS2 and CPS1. The fourth is a spare with its knob turned down. Each channel has its own level control, so the three sources can be matched to each other once and left alone. The mixer adds together whatever arrives, which means nothing on the audio side has to be switched when the game changes.</p>
 
-    <p style="margin-bottom:1.1rem">The small green board is the clever part. Its screw terminal is marked L+, L&minus;, R&minus; and R+, and behind each channel sits a pair of resistors, 3.9&nbsp;k&Omega; and 430&nbsp;&Omega;. That is a voltage divider. It takes the speaker-level signal from the JAMMA connector and passes on about a tenth of it, which is line level. A four-wire lead leaves the box through a grommet to reach the JAMMA speaker pins, and the board&rsquo;s output goes to the channel labeled CPS1.</p>
+    <p style="margin-bottom:1.1rem">The small green board is the clever part. Its screw terminal is marked L+, L&minus;, R&minus; and R+, and behind each channel sits a pair of resistors, 3.9&nbsp;k&Omega; and 430&nbsp;&Omega;. That is a voltage divider. It takes the speaker-level signal from the JAMMA connector and passes on about a tenth of it, which is line level. Only its left output is cabled, into the channel labeled CPS1, because CPS-1 is mono natively.</p>
+
+    <p style="margin-bottom:1.1rem">The four-wire lead that leaves the box through a grommet ends in small Dupont connectors, which is what the RiddledTV switcher takes for audio. That detail matters more than it looks. Because the lead sits on the switcher and not on one board, any JAMMA board placed there gets amplified mono through the Q-Sound amplifier, not only Capcom&rsquo;s.</p>
 
     <p style="margin-bottom:1.1rem">Everything else is tidy plumbing: RCA jacks mounted through the walls of the box, so the two stereo sources plug in from outside and the mixed output, labeled OUT, leaves for the Q-Sound amplifier.</p>
 
@@ -267,7 +269,7 @@ main.profile{--acc:#3fa9ff}
       </div>
       <div class="card">
         <h3>Why is a CPS-1 game silent in a Q-Sound cabinet?</h3>
-        <p>A plain CPS-1 game sends amplified mono out the JAMMA connector, and a Q-Sound cabinet listens on RCA line inputs. The signal has to be brought down to line level and routed to the amplifier.</p>
+        <p>A plain CPS-1 game sends amplified mono out the JAMMA connector, and a Q-Sound cabinet listens on RCA line inputs. The signal has to be brought down to line level and routed to the amplifier. Here that happens at the switcher, so it works for any JAMMA board.</p>
       </div>
       <div class="card">
         <h3>What is CPS-1.5?</h3>
@@ -275,7 +277,7 @@ main.profile{--acc:#3fa9ff}
       </div>
       <div class="card">
         <h3>Who built the mixer box?</h3>
-        <p>@maticarcade. It holds a four-channel stereo mixer and a speaker-to-line converter board, with RCA jacks through the walls.</p>
+        <p><a href="https://www.youtube.com/@maticarcade" target="_blank" rel="noopener">@maticarcade</a>. It holds a four-channel stereo mixer and a speaker-to-line converter board, with RCA jacks through the walls.</p>
       </div>
     </div>
 

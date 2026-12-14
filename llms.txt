@@ -37,8 +37,8 @@
 
 ## Machines
 
-- [Big Blue](https://www.orlandu.com/big-blue.html): a Dynamo showcase cabinet running a Darksoft CPS-2 multi in a Jasen's Customs case.
-- [The Mini Cute](https://www.orlandu.com/mini-cute.html): Capcom's smallest candy cab, running CPS1 on a Darksoft multi.
+- [Big Blue](https://www.orlandu.com/big-blue.html): a Dynamo showcase cabinet running Darksoft CPS-2 and CPS-1.5 multis through one Q-Sound amp.
+- [The Mini Cute](https://www.orlandu.com/mini-cute.html): Capcom's smallest candy cab, running R-Type.
 - [The Red Tent](https://www.orlandu.com/red-tent.html): Nintendo's VS. DualSystem cocktail, and the restoration behind it.
 - [The X'Eye Comes Home](https://www.orlandu.com/jvc-xeye.html): JVC's Genesis + Sega CD combo, fully serviced — both boards recapped, new laser, FRAM saves — with the bench photos.
 - [Mario Before He Was Super](https://www.orlandu.com/mario-before-super.html): Mario's arcade years in three cabinets — the nameless carpenter of Donkey Kong (1981), the plumber and his brother in Mario Bros. (1983), and VS. Super Mario Bros. (1986).

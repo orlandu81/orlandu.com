@@ -216,7 +216,9 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   library); attract-mode clips on profiles; the big-blue-side-art reshoot; poster-style Step cards; home as a front
   page; a VS. board wall and a BKM card wall; restoration strips, "what feeds it" rows, a random-page link; stories
   "How a Trinitron Makes a Picture" and a degauss explainer; scheduled reminders about photos.
-- Big Blue runs a **Darksoft CPS-2 multi in a Jasen's Customs case**, not a Marvel vs. Capcom board. Plain unit
+- Big Blue runs a **Darksoft CPS-2 multi in a Jasen's Customs case**, not a Marvel vs. Capcom board, and since 12-13 a
+  **Darksoft CPS-1.5 multi** beside it on a RiddledTV two-way switcher (it came out of the Mini Cute, which now runs R-Type);
+  story `big-blue-q-sound-mixer.html`, mixer box by @maticarcade. Plain unit
   provenance ("sourced from Japan") stays; channel-flavored copy is out.
 
 ## 6. Collection pages
