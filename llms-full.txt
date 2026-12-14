@@ -3060,6 +3060,8 @@ The largest part is a four-channel stereo line mixer. Three of its inputs carry 
 
 The small green board is the clever part. Its screw terminal is marked L+, L−, R− and R+, and behind each channel sits a pair of resistors, 3.9 kΩ and 430 Ω. That is a voltage divider. It takes the speaker-level signal from the JAMMA connector and passes on about a tenth of it, which is line level. Only its left output is cabled, into the channel labeled CPS1, because CPS-1 is mono natively.
 
+One more part sits on that same route, and its builder calls it key: a ground loop isolator. It is a small transformer that passes the audio across while leaving no electrical connection between the two sides. A game board’s speaker output and a mixer’s line input do not share a ground they can agree on, and joining them directly invites hum. The isolator keeps the sound and drops the hum.
+
 The four-wire lead that leaves the box through a grommet ends in small Dupont connectors, which is what the RiddledTV switcher takes for audio. That detail matters more than it looks. Because the lead sits on the switcher and not on one board, any JAMMA board placed there gets amplified mono through the Q-Sound amplifier, not only Capcom’s.
 
 Everything else is tidy plumbing: RCA jacks mounted through the walls of the box, so the two stereo sources plug in from outside and the mixed output, labeled OUT, leaves for the Q-Sound amplifier.
@@ -3090,9 +3092,9 @@ The collectors’ name for the late CPS-1 games that carry Q-Sound hardware, suc
 
 ### Who built the mixer box?
 
-@maticarcade (https://www.youtube.com/@maticarcade). It holds a four-channel stereo mixer and a speaker-to-line converter board, with RCA jacks through the walls.
+@maticarcade (https://www.youtube.com/@maticarcade). It holds a four-channel stereo mixer, a speaker-to-line converter board and a ground loop isolator, with RCA jacks through the walls.
 
-The parts list and the cabinet’s history are the owner’s account. The description of the box is read from the photo of it open, not from its builder. On plain CPS-1 games sending sound over JAMMA only, and Q-Sound cabinets not being wired for it: Arcade-Projects, CPS1.x Multi Audio Merge Discussion (https://www.arcade-projects.com/threads/cps1-x-multi-audio-merge-discussion.29713/).
+The parts list and the cabinet’s history are the owner’s account. The description of the box is read from the photo of it open; its builder has read it and added the ground loop isolator on the CPS-1 route. On plain CPS-1 games sending sound over JAMMA only, and Q-Sound cabinets not being wired for it: Arcade-Projects, CPS1.x Multi Audio Merge Discussion (https://www.arcade-projects.com/threads/cps1-x-multi-audio-merge-discussion.29713/).
 
 ---
 
