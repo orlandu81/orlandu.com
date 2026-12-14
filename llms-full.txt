@@ -2417,7 +2417,7 @@ Not every great arcade cabinet came out of Japan. Through the eighties and ninet
 
 It started life as a Street Fighter II: Champion Edition cabinet, which is exactly the point — a Dynamo is built to be reconfigured, and this one has been. Today it is the biggest machine in the collection and the one people walk toward first. It wears Capcom blue with a gold Capcom decal on the flank, a granite-pattern control panel with two full six-button layouts, and a Marvel vs. Capcom marquee lit up over the top. It goes by Big Blue for reasons nobody has ever needed explained.
 
-That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there was no factory marquee to find. The artwork turned up online, its maker was tracked down and the image was bought from them directly, and @szabosarcades reverse-printed it on plexi.
+That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there was no factory marquee to find. The artwork turned up online, its maker was tracked down and the image was bought from them directly, and Szabo’s Arcades (https://www.szabosarcades.com) reverse-printed it on plexi.
 
 ## What it runs
 
@@ -2436,7 +2436,7 @@ Everything that has been done to it since it arrived.
 - **Darksoft CPS-2 multi fitted** — In a Jasen's Customs case, replacing the single-game board.
 - **Power supply recapped** — The OEM supply rebuilt and voltages trimmed to spec.
 - **Q-Sound amp repaired and rewired** — RCA jack reflow on the CPB-001A, then screw-terminal RCA connections and a Y adapter cable — small fix, big soundstage.
-- **Custom marquee** — Marvel vs. Capcom artwork bought from its maker and reverse-printed on plexi by @szabosarcades.
+- **Custom marquee** — Marvel vs. Capcom artwork bought from its maker and reverse-printed on plexi by Szabo’s Arcades (https://www.szabosarcades.com).
 - **Second board and audio mixer added** — A Darksoft CPS-1.5 multi on a two-way JAMMA switcher, with a mixer box by @maticarcade (https://www.youtube.com/@maticarcade) feeding all of it to the Q-Sound amp. The story → (https://www.orlandu.com/big-blue-q-sound-mixer.html)
 - **Microswitches replaced** — Cherry switches throughout both panels.
 - **Control panel overlay replaced** — Fresh CPO over the granite laminate.
