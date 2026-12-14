@@ -2417,6 +2417,8 @@ Not every great arcade cabinet came out of Japan. Through the eighties and ninet
 
 It started life as a Street Fighter II: Champion Edition cabinet, which is exactly the point — a Dynamo is built to be reconfigured, and this one has been. Today it is the biggest machine in the collection and the one people walk toward first. It wears Capcom blue with a gold Capcom decal on the flank, a granite-pattern control panel with two full six-button layouts, and a Marvel vs. Capcom marquee lit up over the top. It goes by Big Blue for reasons nobody has ever needed explained.
 
+That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there was no factory marquee to find. The artwork turned up online, its maker was tracked down and the image was bought from them directly, and @szabosarcades reverse-printed it on plexi.
+
 ## What it runs
 
 Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks, no coins required.
@@ -2434,6 +2436,7 @@ Everything that has been done to it since it arrived.
 - **Darksoft CPS-2 multi fitted** — In a Jasen's Customs case, replacing the single-game board.
 - **Power supply recapped** — The OEM supply rebuilt and voltages trimmed to spec.
 - **Q-Sound amp repaired and rewired** — RCA jack reflow on the CPB-001A, then screw-terminal RCA connections and a Y adapter cable — small fix, big soundstage.
+- **Custom marquee** — Marvel vs. Capcom artwork bought from its maker and reverse-printed on plexi by @szabosarcades.
 - **Second board and audio mixer added** — A Darksoft CPS-1.5 multi on a two-way JAMMA switcher, with a mixer box by @maticarcade (https://www.youtube.com/@maticarcade) feeding all of it to the Q-Sound amp. The story → (https://www.orlandu.com/big-blue-q-sound-mixer.html)
 - **Microswitches replaced** — Cherry switches throughout both panels.
 - **Control panel overlay replaced** — Fresh CPO over the granite laminate.
@@ -2450,7 +2453,7 @@ Everything that has been done to it since it arrived.
 
 [Photo: The Marvel vs. Capcom marquee lit, showing Captain America, Spider-Man, Chun-Li and Ryu, with the Q-Sound badge on the speaker panel below]
 
-***The marquee** — Capcom's four-up artwork, lit*
+***The marquee** — custom artwork, reverse-printed on plexi, lit*
 
 [Photo: The granite-pattern control panel from above: two joysticks, two six-button layouts, an instruction card and a Capcom badge]
 
@@ -2486,11 +2489,11 @@ Last came the cosmetics, and the longest wait. Correct Capcom-logo side art is n
 
 ## Inside the cabinet
 
-A Dynamo is a big empty box with good bones, and everything that makes it work is bolted to the walls of it. Open the back and the layout reads at a glance: monitor chassis up front, the board case low and central, the supply and the loom running down the side. It is a cabinet built to be worked on standing up, with a torch in one hand — which is exactly why operators kept them and why they are still worth restoring.
+A Dynamo is a big empty box with good bones, and everything that makes it work is bolted to the walls of it. Open the back and the layout reads at a glance: monitor chassis up front, the game boards and the audio mixer box down the left wall, the Q-Sound amplifier low on the right, the supply and the loom at the bottom. It is a cabinet built to be worked on standing up, with a torch in one hand — which is exactly why operators kept them and why they are still worth restoring.
 
-[Photo: The Big Blue cabinet with its back panel removed, showing the monitor chassis, the Capcom board case, the power supply and the wiring loom]
+[Photo: Inside the Big Blue cabinet from the back: the monitor chassis above, the mixer box on the left wall, the game boards beneath it and the Q-Sound amplifier low on the right]
 
-***From the back** — monitor chassis, the Darksoft multi in its Jasen's Customs case low and center, supply and loom down the side*
+***From the back** — monitor chassis above, the mixer box on the left wall, the game boards beneath it, the Q-Sound amp low on the right*
 
 [Photo: The interior of the Big Blue cabinet viewed through the coin door, showing the transformer, wiring harness and amplifier board]
 
@@ -2506,7 +2509,7 @@ More photos of Big Blue in the gallery → (https://www.orlandu.com/gallery.html
 
 ### What cabinet is Big Blue?
 
-A 1992 Dynamo Gen 1 showcase cabinet — the big American cab Dynamo built in Texas to take a JAMMA board and a beating. It started life as a Street Fighter II: Champion Edition machine and now wears Capcom blue, a gold Capcom decal, a granite control panel with two six-button layouts and a Marvel vs. Capcom marquee.
+A 1992 Dynamo Gen 1 showcase cabinet — the big American cab Dynamo built in Texas to take a JAMMA board and a beating. It started life as a Street Fighter II: Champion Edition machine and now wears Capcom blue, a gold Capcom decal, a granite control panel with two six-button layouts and a custom Marvel vs. Capcom marquee.
 
 ### What board runs in it?
 
