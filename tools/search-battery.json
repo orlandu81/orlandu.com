@@ -6160,7 +6160,8 @@
    "target": [
     "saved-games",
     "saved-games-overtime-arcade",
-    "saved-games-drop-in-quarters"
+    "saved-games-drop-in-quarters",
+    "saved-games-pinge"
    ]
   },
   {
@@ -6169,7 +6170,8 @@
    "target": [
     "saved-games",
     "saved-games-overtime-arcade",
-    "saved-games-drop-in-quarters"
+    "saved-games-drop-in-quarters",
+    "saved-games-pinge"
    ]
   },
   {
@@ -6179,6 +6181,7 @@
     "saved-games",
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
+    "saved-games-pinge",
     "stories"
    ]
   },
@@ -6189,6 +6192,7 @@
     "saved-games",
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
+    "saved-games-pinge",
     "stories"
    ]
   },
@@ -6199,6 +6203,7 @@
     "saved-games",
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
+    "saved-games-pinge",
     "stories"
    ]
   },
@@ -6335,6 +6340,59 @@
     "home",
     "about",
     "gallery"
+   ]
+  },
+  {
+   "q": "pinge",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "pinge sweden",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "sweden arcade collector",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "kong off",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge"
+   ]
+  },
+  {
+   "q": "solomon's key",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge"
+   ]
+  },
+  {
+   "q": "zionfarm",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge"
+   ]
+  },
+  {
+   "q": "original boards no emulators",
+   "cat": "saved games",
+   "target": [
+    "saved-games-pinge",
+    "saved-games"
    ]
   }
  ]

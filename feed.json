@@ -8,6 +8,16 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://www.orlandu.com/saved-games-pinge.html",
+   "url": "https://www.orlandu.com/saved-games-pinge.html",
+   "title": "Saved Games: Pinge",
+   "summary": "A collector in Sweden who imported a row of Nintendo cabinets, plays close to two hundred original boards live every week, and once built a crate for a cabinet going to someone he had never met. Read the story →",
+   "tags": [
+    "New story"
+   ],
+   "date_published": "2026-12-18T17:00:00Z"
+  },
+  {
    "id": "https://www.orlandu.com/big-blue-q-sound-mixer.html",
    "url": "https://www.orlandu.com/big-blue-q-sound-mixer.html",
    "title": "Two Capcom boards, one Q-Sound amp",
@@ -90,10 +100,10 @@
   {
    "id": "https://www.orlandu.com/how-to-read-a-playfield.html",
    "url": "https://www.orlandu.com/how-to-read-a-playfield.html",
-   "title": "How to read a playfield",
-   "summary": "A beginner’s guide to pinball, taught on the four tables in the row: the lanes, the shots, what a flashing light is telling you, and a five-minute method for any machine. Read the story →",
+   "title": "How to Read a Playfield",
+   "summary": "Most people play pinball by keeping the ball alive and hoping. Every machine is covered in instructions: the lanes at the bottom, the handful of shots, what a lit or flashing light means, the card nobody reads. A beginner’s guide taught on four tables built across twenty-seven years.",
    "tags": [
-    "New story"
+    "Story"
    ],
    "date_published": "2026-11-20T17:00:00Z"
   },

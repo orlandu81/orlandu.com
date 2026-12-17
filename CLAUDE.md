@@ -30,7 +30,7 @@ python3 tools/stamp-assets.py        # ?v=<hash> on every style.css / site.js / 
 python3 tools/update-lastmod.py      # sitemap <lastmod> = the Pacific day each page's <main> last changed
 python3 tools/build-static-footer.py # after any footer/NAV change in site.js, and after build-registry-pages
 node tools/test-mcp.mjs              # must print "0 failed"
-node tools/eval-search.mjs           # 979 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
+node tools/eval-search.mjs           # 986 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
 ```
 
 - Generators that write pages (registry builder, timeline, the magazine `build_page.py` scripts) emit bare asset
