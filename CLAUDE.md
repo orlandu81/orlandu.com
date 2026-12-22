@@ -21,6 +21,7 @@ python3 tools/build-registry-pages.py # only if data/registry-models.json or the
 python3 tools/build-timeline.py      # only if a timeline thumb/year/date changed; rewrites timeline.html
 python3 tools/build-machine-select.py # only if a machine profile's spec tiles/accent, a roster card or a portrait changed (games.html select block)
 python3 tools/build-gallery-static.py # after any assets/gallery-data.js edit (plain-HTML wall inside gallery.html)
+python3 tools/build-keep-reading.py  # after any Stories edit (the three cards that close every story; copied from the hub's cards)
 python3 tools/build-archive.py       # after any Stories or Latest-ledger edit (home reading-room rotation pool)
 python3 tools/build-llms-full.py     # llms-full.txt + data/pages.json; refreshes the word count on mcp.html/llms.txt
 python3 tools/build-search-index.py  # assets/search-index.js
@@ -159,6 +160,17 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   dead. It switched off the `n*` rules (11-20 → 11-27) and the phone two-across Step-inside rule (same dates; phones
   showed twelve full-width tiles). Put a column rule AFTER that block or give it more specificity
   (`.grid.c2.steps`). A photoless card can't share a row with photo cards.
+- **`.grid.fill` (12-21)** never ends on a hole: three across, and a last row of one or two is re-dealt as pairs by
+  `:nth-child` rules, so a changing count needs no class change. Used on stories.html, saved-games.html and projects.html.
+  `.storygrid` beside it turns story cards into rows on phones (photo left, title right, blurb hidden).
+- **Keep reading (12-21):** every story ends with `section#related.kr`, three photo cards written by
+  `tools/build-keep-reading.py` between its markers. Picks live in `NEXT` there; a new story owes an entry (Saved Games
+  stories pick each other automatically). It replaced the old seven-story previous/next loop. pvm-vs-bvm and mini-cute
+  are in its `WAIT` set until the January search pass: remove them there and rerun. Search, llms-full, the contents rail
+  and the sitemap dates skip the row.
+- Phones (12-21): spinning tops, guide shelf and In memoriam are two across at ≤560 px; the "#" copy-link beside
+  headings is hidden at ≤640 px; monitors.html#scale swaps to a two-row drawing (`svg.scale.ph`, same builder). The
+  signage walls stay one across (two across was offered 12-09 and not chosen).
 - `#contact` on about.html is five cards across from 1000 px; its h3s wrap (`overflow-wrap:anywhere`, and the email
   has a `<wbr>` before the @) — the address used to be cut off at 1280.
 - **Section ids:** `#wall` is taken by style.css. The sitewide search input is `id="q"`; the magazine filter is
@@ -384,7 +396,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   Tabled story ideas (not declined): `claude/story-ideas-2026-11-20.md`.
 - **Home page:** registry band under the hero; ticker; filmstrip (from the gallery); Step Inside = twelve cards, two
   across on phones (thumb + title only), three across from 1061 px; the reading room rotates three older stories a
-  week from the `archive-pool` markers; Latest ledger = lead card + eight.
+  week from the `archive-pool` markers; Latest ledger = lead card + eight; the newest three say "New story", the rest carry
+  their Stories-hub label (`badge plan`). Stories / Saved Games is the second Step Inside card (12-21).
 - **Search-engine leave-alone lists** and what is owed on the next monthly pass (the 10th) live in the project notes
   on SEO and `claude/search-pass-2026-12-08.md` (the December pass ran 12-08; nothing is owed from it). Leave alone until
   the January pass: pvm-vs-bvm, ghostbusters, nes-top-loader, mini-cute (title changed 12-08) and the registry model pages.

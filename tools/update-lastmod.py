@@ -23,6 +23,8 @@ def norm(text, path):
     if path.endswith(".js"): return hashlib.sha1(text.encode()).hexdigest()
     m = re.search(r"<main\b.*?</main>", text, re.S) or re.search(r"<body\b.*?</body>", text, re.S)
     body = m.group(0) if m else text
+    body = re.sub(r'<section id="related" class="kr">.*?</section>', "", body, flags=re.S)  # the "Keep reading" row is navigation
+    body = re.sub(r'<nav class="machnav".*?</nav>', "", body, flags=re.S)
     body = re.sub(r"\?v=[0-9a-z]+", "", body)
     body = re.sub(r"<[^>]+>", " ", body)
     return hashlib.sha1(re.sub(r"\s+", " ", body).strip().encode()).hexdigest()
@@ -47,6 +49,7 @@ def fix(m):
     loc, old = m.group(2), m.group(4)
     page = loc or "index.html"
     date = max([changed_on(page)] + [changed_on(x) for x in EXTRA.get(page, [])])
+    date = max(date, old)  # a change to the rule above never moves a page back in time
     if date != old: n += 1
     return f"{m.group(1)}{date}{m.group(5)}"
 sm2 = re.sub(r"(<loc>https://www\.orlandu\.com/([^<]*)</loc>\s*<lastmod>)((\d{4}-\d\d-\d\d))(</lastmod>)", fix, sm)

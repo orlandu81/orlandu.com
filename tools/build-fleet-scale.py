@@ -65,9 +65,41 @@ def side_svg():
     return f'<svg viewBox="0 0 {x} {H}" class="scale" role="img" aria-label="The eight Sony monitor models drawn to scale from the side"><line x1="0" y1="{floor}" x2="{x}" y2="{floor}" class="floor"/>{"".join(parts)}{"".join(labels)}</svg>'
 
 
+# Phones: the same drawings at one scale on two rows (tubes above, panels and the NES below), with labels a phone can show.
+PW, PG = 2300, 78
+def phone(kind):
+    """Reuse the desktop drawing: each model's own shapes, moved to its place in a two-row layout."""
+    rows = [MODELS[:4], MODELS[4:]]; out = []; y0 = 0
+    for r, row in enumerate(rows):
+        hs = max(d['h'] for d in row); floor = y0 + hs + 40
+        n = len(row) + (1 if r and kind == 'front' else 0)
+        slot = [(d['w'] if kind == 'front' else d['d']) for d in row] + ([255] if n > len(row) else [])
+        gap = (PW - sum(slot)) / n; x = gap / 2
+        for d, w in zip(row, slot):
+            out.append(f'<g transform="translate({f(x)} {f(floor - 600)})">{shape(d, kind)}</g>'); c = x + w / 2
+            l2 = f'{d["w"]} × {d["h"]} mm' if kind == 'front' else f'{d["d"]} mm deep'
+            out.append(f'<text x="{f(c)}" y="{floor+PG}" class="lm">{d["m"]}</text><text x="{f(c)}" y="{floor+PG*2-6}" class="ld">{l2}</text>')
+            if kind == 'front': out.append(f'<text x="{f(c)}" y="{floor+PG*3-12}" class="ld">{f(d["lb"])} lb</text>')
+            x += w + gap
+        if n > len(row):
+            out.append(f'<rect x="{f(x)}" y="{floor-89}" width="255" height="89" rx="4" class="ref"/><rect x="{f(x)}" y="{floor-40}" width="255" height="3" class="refline"/><text x="{f(x+127)}" y="{floor+PG}" class="lm ref">NES</text><text x="{f(x+127)}" y="{floor+PG*2-6}" class="ld">255 × 89 mm</text>')
+        out.insert(0, f'<line x1="0" y1="{floor}" x2="{PW}" y2="{floor}" class="floor"/>')
+        y0 = floor + PG * (3 if kind == 'front' else 2) + 20
+    what = 'front, with an NES for size' if kind == 'front' else 'side'
+    return f'<svg viewBox="0 0 {PW} {f(y0+10)}" class="scale ph" role="img" aria-label="The eight Sony monitor models drawn to scale from the {what}">{"".join(out)}</svg>'
+def shape(d, kind):
+    """One model's shapes with its left edge at x=0 and the floor at y=600, lifted from the desktop functions."""
+    global MODELS
+    keep, MODELS = MODELS, [d]
+    try: svg = front_svg() if kind == 'front' else side_svg()
+    finally: MODELS = keep
+    body = re.search(r'class="floor"/>(.*?)<text', svg, re.S).group(1)
+    body = re.split(r'<rect [^>]*class="ref"/>', body)[0]
+    return f'<g transform="translate(-40 0)">{body}</g>'
+
 p = root / 'monitors.html'
 s = p.read_text(encoding='utf-8')
-new = '<!-- fleet-scale:start -->\n    ' + front_svg() + '\n    ' + side_svg() + '\n    <!-- fleet-scale:end -->'
+new = '<!-- fleet-scale:start -->\n    ' + front_svg() + '\n    ' + side_svg() + '\n    ' + phone('front') + '\n    ' + phone('side') + '\n    <!-- fleet-scale:end -->'
 s2, n = re.subn(r'<!-- fleet-scale:start -->.*?<!-- fleet-scale:end -->', lambda m: new, s, flags=re.S)
 if n != 1: sys.exit('fleet-scale markers not found exactly once')
 p.write_text(s2, encoding='utf-8'); print('monitors.html: fleet-scale SVGs regenerated')

@@ -17,7 +17,12 @@ A private arcade and Sony professional monitor collection in Orange County, Cali
 ### Two Rooms of Cabinets & Pinball
 
 The garage arcade with four uprights and the pinball row, plus the inside game room with the candy cab and cocktail — six cabinets and four pins in all.
- (https://www.orlandu.com/games.html) The Monitor Fleet
+ (https://www.orlandu.com/games.html) Stories
+
+### Saved Games, Guides & Magazines
+
+More than twenty reads, led by Saved Games: the stories behind other collectors’ home arcades, each checked by its owner. Plus the PVM-20L5 buying guide, Trinitron Fleet, the Orlandu 100 and 50, and more.
+ (https://www.orlandu.com/stories.html) The Monitor Fleet
 
 ### Sony PVM · BVM · LMD
 
@@ -52,12 +57,7 @@ Mostly Nintendo’s official Player’s Guides, photographed cover by cover — 
 ### Sixty Foreverspin Tops
 
 One shape turned in thirty-five metals, from 6 g magnesium to 60 g tungsten, plus twenty-five mystery tops and limited editions — each photographed off its base.
- (https://www.orlandu.com/spinning-tops.html) Stories
-
-### Saved Games, Guides & Magazines
-
-More than twenty reads, led by Saved Games: the stories behind other collectors’ home arcades, each checked by its owner. Plus the PVM-20L5 buying guide, Trinitron Fleet, the Orlandu 100 and 50, and more.
- (https://www.orlandu.com/stories.html) Workbench
+ (https://www.orlandu.com/spinning-tops.html) Workbench
 
 ### Current & Completed Projects
 
@@ -108,32 +108,32 @@ Big Blue now holds two Darksoft multis, and a small mixer box built by a friend 
 ### Saved Games: Drop In Quarters
 
 A San Diego collector restored more than a hundred machines, sold nearly all of them and left the hobby for seven years. A water-damaged Robotron brought him back, and the arcade was built a second time. Read the story → (https://www.orlandu.com/saved-games-drop-in-quarters.html)
- New story
+ Saved Games
 
 ### Saved Games: Overtime Arcade
 
 The series about other collectors’ home arcades opened with Charlie’s: more than fifty machines across a basement, a garage and an office, and four hundred episodes of bringing them back. Read the story → (https://www.orlandu.com/saved-games-overtime-arcade.html)
- New story
+ By the Numbers
 
 ### The cart wall, ranked
 
 Nintendo Power charted America’s favorite NES games 63 times. Here is where all 52 PlayChoice-10 games came out, and the one that charted before its cartridge was on sale. Read the story → (https://www.orlandu.com/playchoice-10-ranked.html)
- New story
+ Did You Know?
 
 ### Why old games look wrong on a new TV
 
 The game was drawn for a screen that paints lines of light, not a grid of squares. What scan lines are, what a modern set does to 240 lines, and a picture you can drag between the two. Read the story → (https://www.orlandu.com/why-old-games-look-wrong.html)
- New story
+ Did You Know?
 
 ### The arcade machine that sold you the NES
 
 Ten games, one clock, and a second screen that taught you how to play: how the PlayChoice-10 worked, and what it was really for. Read the story → (https://www.orlandu.com/playchoice-10-story.html)
- New story
+ Field Guide
 
 ### What the plate tells you
 
 A model number gives a span of years, the plate on the back gives a month, and a BVM counts its own hours: how to read a Sony monitor’s age from the monitor itself. Read the story → (https://www.orlandu.com/reading-a-sony-plate.html)
- New story
+ Did You Know?
 
 ### Mario before he was Super
 
@@ -637,7 +637,7 @@ What has been done to it since it arrived.
 - **Era**: **1996–c.2001** — Native scan — the definitive large-format 240p display; razor scanline definition at 1000 TVL
 - **Status**: **Flagship** — The SD reference of the fleet, and the sole E/F-series chassis here.
 
-The open slots are the inputs. Which cards it takes, what each one does, and which ones are still being hunted is on the wanted list (https://www.orlandu.com/wanted.html#bkm); the bench notes are on Projects (https://www.orlandu.com/projects.html).
+The open slots are the inputs. Which cards it takes and what each one does is in the BKM card reference (https://www.orlandu.com/bkm-cards.html); the ones still being hunted are on the wanted list (https://www.orlandu.com/wanted.html#bkm).
 
 More photos in the gallery → (https://www.orlandu.com/gallery.html#tag=bvm-20e1u) · Every BVM-20E1U in the registry → (https://www.orlandu.com/registry-bvm-20e1u.html)
 
@@ -2481,7 +2481,7 @@ Every cabinet in this arcade gets worked on rather than just parked, and Big Blu
 
 Next was the audio. A CPB-001A Q-Sound amplifier had a failing RCA jack, and a reflow brought the soundstage back — a small repair with a disproportionate payoff, which is the most satisfying category of fix there is.
 
-Last came the cosmetics, and the longest wait. Correct Capcom-logo side art is not something you order on a Tuesday; the decal hunt took longer than the electrical work did. When it finally arrived and went on the cabinet, the machine stopped looking like a project and started looking like the centerpiece it is. The full bench log lives on the projects page → (https://www.orlandu.com/projects.html)
+Last came the cosmetics, and the longest wait. Correct Capcom-logo side art is not something you order on a Tuesday; the decal hunt took longer than the electrical work did. When it finally arrived and went on the cabinet, the machine stopped looking like a project and started looking like the centerpiece it is. The next chapter: two boards on one Q-Sound amp → (https://www.orlandu.com/big-blue-q-sound-mixer.html)
 
 [Photo: The Dynamo Big Blue seen from the front left, the yellow Capcom logo decal running down the side of the cabinet]
 
@@ -7194,19 +7194,7 @@ Everything here gets worked on, not just displayed. What is on the bench now, an
 
 ### BKM card hunt for the BVM-20E1U
 
-The primary E/F-series broadcast monitor has three open card slots waiting for the right input cards. See the wanted list (https://www.orlandu.com/wanted.html).
-
-[Photo: Seven Sony AMS-100 audio monitor speakers on arrival, stacked on a workbench, front panels facing out]
-
-***The AMS-100 stack** — Sony's rack-width audio monitors, mustered on the bench for inspection*
-
-[Photo: Sony BVM-20E1U broadcast monitor displaying a crosshatch calibration pattern with an AMS-100 speaker on top]
-
-***Calibration hours** — crosshatch up on the BVM-20E1U (https://www.orlandu.com/bvm-20e1u.html)*
-
-[Photo: The garage arcade mid-project: cabinets, pro monitors on the floor, decks overhead, and work in progress everywhere]
-
-***Project mode** — BVMs on the floor and parts everywhere, a rare sight: the arcade is always tidy, except for the glorious few days a big project takes over*
+The primary E/F-series broadcast monitor has four option slots and three of them are open. A BKM-21D decoder is fitted, and a BKM-24N and a BKM-20D are on the shelf ready to go in. Five cards are still out there: the BKM-22X, 25P, 26M, 27T and 28X. The wanted list (https://www.orlandu.com/wanted.html#bkm) · what each card does → (https://www.orlandu.com/bkm-cards.html)
 
 ## Completed
  Completed
@@ -7229,6 +7217,9 @@ Home from iFixRetro (@ifixretro (https://www.instagram.com/ifixretro/)): every c
 ### Sony AMS-3 — volume pots cleaned
 
 Two AMS-3s arrived untested, and they are monsters: 35 lbs apiece — a 14-inch PVM's worth of steel and heatsink for a *speaker* — and loud enough to hold their own in a room full of running CRTs. One has since moved on to another collector. The keeper had exactly one thing wrong with it, a scratchy volume pot, and a can of fader cleaner sorted it. See it next to an AMS-100 → (https://www.orlandu.com/ams-3-vs-ams-100.html)
+
+[Photo: The Big Blue switching power supply as removed, buried under years of dust]
+
  Completed
 
 ### Big Blue rebuild
@@ -7249,6 +7240,9 @@ The deep technical write-up is finished — history, internals, the module syste
 ### LMD fleet scan-mode setup
 
 The LMD squadron configured for zero scan (with the 940W on Normal), trading a little edge clipping for the full-frame look.
+
+[Photo: Sony BVM-20E1U broadcast monitor displaying a crosshatch calibration pattern with an AMS-100 speaker on top]
+
  Completed
 
 ### BVM-20E1U calibration
@@ -7266,9 +7260,9 @@ A PS2 slim running its library through FMCB/OPL from a MemCard Pro 2 — modern 
 
 ***All heatsink** — the back half of an AMS-3, which explains most of the 35 lbs*
 
-[Photo: The Big Blue switching power supply as removed, buried under years of dust]
+[Photo: The garage arcade mid-project: cabinets, pro monitors on the floor, decks overhead, and work in progress everywhere]
 
-***Where the PSU rebuild started** — dust packed solid before a single component came off. The full Big Blue story → (https://www.orlandu.com/big-blue.html)*
+***Project mode** — BVMs on the floor and parts everywhere, a rare sight: the arcade is always tidy, except for the glorious few days a big project takes over*
 
 ---
 
@@ -7418,7 +7412,7 @@ Player 2 Wanted
 
 # For Sale
 
-Duplicates and departures — some for sale on eBay, some open to a trade.
+Duplicates and departures. Most can be bought direct, without eBay’s fees in the price. A couple are for trade only.
 
 ## Available now
 
@@ -7605,7 +7599,7 @@ I have one →
 
 ## Sony BKM input cards for the BVM-20E1U (E/F-series)
 
-The primary broadcast monitor here, a BVM-20E1U (https://www.orlandu.com/bvm-20e1u.html), runs with three of its input slots open — and on a BVM, the slots are the inputs: each BKM board teaches the monitor another signal format, and the right cards finish the machine. These five are the ones still wanted. Cards from a decommissioned station or an old equipment drawer are exactly what this hunt looks like — the bench item (https://www.orlandu.com/projects.html) has the background. Not sure which card you have? The model number is printed on the card’s rear bracket, and the BVM operation manual (https://www.manualslib.com/manual/262577/Sony-Trinitron-Bvm-20f1u-Bvm-20f1e-Bvm-20e1u-Bvm-20e1e-Bvm-14f1u-Bvm-14f1e-Bvm-14e1u-Bvm-14e1e-Bvm-14f5u-Bvm-14f5e-Bvm-14e5.html) lists every adaptor that fits this chassis.
+The primary broadcast monitor here, a BVM-20E1U (https://www.orlandu.com/bvm-20e1u.html), runs with three of its input slots open — and on a BVM, the slots are the inputs: each BKM board teaches the monitor another signal format, and the right cards finish the machine. These five are the ones still wanted. Cards from a decommissioned station or an old equipment drawer are exactly what this hunt looks like, and the BKM card reference (https://www.orlandu.com/bkm-cards.html) says what each one does. Not sure which card you have? The model number is printed on the card’s rear bracket, and the BVM operation manual (https://www.manualslib.com/manual/262577/Sony-Trinitron-Bvm-20f1u-Bvm-20f1e-Bvm-20e1u-Bvm-20e1e-Bvm-14f1u-Bvm-14f1e-Bvm-14e1u-Bvm-14e1e-Bvm-14f5u-Bvm-14f5e-Bvm-14e5.html) lists every adaptor that fits this chassis.
  Wanted
 
 ### BKM-22X

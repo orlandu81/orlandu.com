@@ -216,6 +216,9 @@
         '</nav>' +
         '<div class="fine">© 2026 Orlandu’s Arcade™ · Orange County, CA<br>Photography © Orlandu’s Arcade. Game logos and characters are the property of their respective owners.</div>' +
       '</div>';
+    // The year follows the calendar; the literal above is only the floor.
+    var yr = new Date().getFullYear(), fine = footer.querySelector(".fine");
+    if (fine && yr > 2026) fine.firstChild.nodeValue = fine.firstChild.nodeValue.replace("2026", yr);
   }
 
   // ── Lightbox ─────────────────────────────────────────────
@@ -680,7 +683,7 @@
 (function(){
   var main = document.querySelector("main.reading");
   if (!main) return;
-  var hs = Array.prototype.slice.call(main.querySelectorAll("h2[id]")).filter(function(h){ return !h.closest("nav, .machnav"); });
+  var hs = Array.prototype.slice.call(main.querySelectorAll("h2[id]")).filter(function(h){ return !h.closest("nav, .machnav, .kr"); });
   if (hs.length < 3) return;
   var aside = document.createElement("aside");
   /* Saved Games pages are stories, not guides (David, 12-11) */

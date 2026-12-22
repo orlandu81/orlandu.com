@@ -18,7 +18,7 @@ SITE = "https://www.orlandu.com/"
 SKIP_PAGES = {"404.html", "ebay-callback.html", "tesla-callback.html"}
 REGISTRY_MODEL = re.compile(r"^registry-(?!models\.html$|submit\.html$).+\.html$")  # 96 generated model pages: the catalog JSON says it all
 SKIP_TAGS = {"script", "style", "noscript", "button", "form", "input", "select", "textarea", "svg", "template"}
-SKIP_CLASSES = {"machnav", "rt", "sr-only", "sharerow", "btn", "skip", "explore"}
+SKIP_CLASSES = {"machnav", "rt", "sr-only", "sharerow", "btn", "skip", "explore", "kr"}
 BLOCK = {"p", "div", "section", "article", "header", "footer", "aside", "figure", "figcaption", "ul", "ol", "li",
          "table", "thead", "tbody", "tr", "dl", "dt", "dd", "blockquote", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "main", "nav"}
 

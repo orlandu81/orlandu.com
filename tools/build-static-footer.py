@@ -26,6 +26,8 @@ footer_js = re.search(r"footer\.innerHTML =\s*(.*?);\n  \}", js, re.S).group(1)
 assert "NAV.slice(1)" not in footer_js, "footer builder maps NAV again — update this tool"
 parts = re.findall(r"'((?:[^'\\]|\\.)*)'", footer_js)
 static = "".join(parts).replace("\\'", "'")
+import datetime, zoneinfo
+static = static.replace("© 2026", f"© {datetime.datetime.now(zoneinfo.ZoneInfo('America/Los_Angeles')).year}", 1)  # site.js does the same in the browser
 for col in ("Collection", "Reading", "Tools &amp; reference", "The arcade"):
     assert f"<div><span>{col}</span>" in static, col
 assert "San Clemente" not in static
