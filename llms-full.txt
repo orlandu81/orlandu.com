@@ -724,7 +724,11 @@ Flip the wall on and the appeal is immediate — identical faces lighting in seq
 
 The 940W is the future-proofing move: ChromaTRU color in 10-bit, one BNC that auto-detects everything from SD through 3G, HDMI for anything made this decade, waveform and audio meters built in, and a tally lamp up top — a broadcast truck condensed into four and a half pounds. In a collection built around glass, this is the crew that keeps the show running.
 
-> Nine screens, one job: keep the signal honest before it reaches a tube.
+> Eleven screens, one job: keep the signal honest before it reaches a tube.
+
+[Photo: A Sony 8.4-inch LMD monitor on its stand showing the Metroid title screen, with the front-panel knobs and input buttons below]
+
+***One of the eleven** — an 8.4-inch LMD on its stand, RGB input lit. On screen: *Metroid*, 1986*
 
 ## Inputs, formats, and what it takes
 
@@ -2348,52 +2352,66 @@ Photos and video from Orlandu's Arcade — arcade cabinets, pinball, Sony PVM an
 
 The gallery is lit, in-room photography of the machines and monitors. Captions:
 
-- **The console shelf after dark**: Super Mario Bros. glowing on the big PVMs, the shelf lit like a museum case — NES to Dreamcast and the NEC corner. The consoles →
-- **The game room corner**: The fiber-optic Kay·Bee World of Nintendo sign over the game library, the Red Tent holding the corner
-- **VS. Super Mario Bros.**: The dedicated UniSystem in attract mode — the arcade version, which is not the one you remember. The story →
-- **Pinball row, lights out**: Ghostbusters, Rick and Morty, Indiana Jones, and Total Nuclear Annihilation glowing after hours — check the Most Ludicrous Chits champ on the R&M display. The pinball row →
-- **Mini Cute, main event**: The candy cab in an earlier setup: Marvel vs. Capcom on screen, KLH towers flanking, mini poster overhead. The full profile →
-- **Ghostbusters and the deck wall**: The Premium lit beside the deck wall. The full profile →
-- **Dr. Mario, insert coin**: The restored Red Tent back in service — toppers on the canopy, instruction card in the window. The restoration story →
-- **The racetrack**: NESM36F fiber optic — white letters inside the red oval that gives the sign its name. The signage wall →
-- **The LMD squadron**: Three of the LMD fleet running side by side, all set to zero scan. The fleet →
-- **The concession stand**: Glass-bottle Coke cooler under an Orlandu's Arcade topper — Mexican Coke, Pepsi, Fanta, and a lone Squirt for the brave
-- **Blacklight hours**: Rick and Morty and Indiana Jones glowing violet — check the displays: ORLANDU'S ARCADE, in-game. The pinball row →
-- **The handhelds wall**: Two Nomads up top, two Turbo Expresses with the DMG and the GBA SP in the middle, the two 3DS XLs below, all on acrylic. The consoles →
-- **Down the cabinet row**: The Mario Bros. widebody's side art square to the light. The full profile →
-- **Kay·Bee × World of Nintendo**: The co-branded fiber optic with both panels lit — mall-era retail glow, intact. The signage wall →
-- **PVM-2950Q**: The 29-inch presence in the game room, lit at night with Super Mario World on the tube. The fleet →
-- **The Red Tent, reborn**: Fresh paint, serviced monitors, polished chrome — forty years younger. The restoration story →
-- **VS. Super Mario Bros.**: The UniSystem doing what it does best, pixel-art invaders keeping watch overhead. The full profile →
-- **The shelf of accomplices**: Gundam, Rick and Morty, and a full Thundercats bench keeping watch over the library
-- **Down the garage arcade**: The long view — deck collection overhead, the cabinet row, pinball in the back, and pro monitors wherever they fit. Coin-Op Games →
-- **Ghostbusters Premium**: Zombie Yeti artwork lit like a nightclub, magna-slings waiting. The full profile →
-- **PVM-20L5**: Late-generation 20-inch multiformat, AMS-100 on top, Super Mario Sunshine on the tube. The buying guide →
-- **CAPCOM down the side**: The Mini Cute's full-height side art, Street Fighter II running. The full profile →
+- **Four Zeldas at once**: The original on the Red Tent, A Link to the Past and Ocarina of Time on the PVMs, and Tears of the Kingdom on the wall. The consoles →
+- **Orlandu’s Arcade, in game**: Indiana Jones with the house name on the display and the relics on top. The full profile →
 - **Mario Bros. widebody**: The orange stunner — two players, one sewer, zero excuses. The full profile →
-- **Big Blue, side on**: The Capcom-logo side art that took longer to track down than the electrical work took to do. The full profile →
+- **Down the rail**: Total Nuclear Annihilation lit purple. The full profile →
+- **The shelf of accomplices**: Gundam, Rick and Morty, and a full Thundercats bench keeping watch over the library
+- **Pinball row, lights out**: Ghostbusters, Rick and Morty, Indiana Jones, and Total Nuclear Annihilation glowing after hours — check the Most Ludicrous Chits champ on the R&M display. The pinball row →
+- **Back in Hyrule**: Ocarina of Time on the big screen, the Kay·Bee sign lit above it and the Red Tent below. The review →
+- **Sonic & Knuckles, broadcast grade**: The BVM pair on the workbench, AMS-100 audio monitors riding on top, both tubes showing the same frame. The story →
+- **The Nintendo row, lights up**: Mario Bros., Donkey Kong and VS. Super Mario Bros. under the house banner. The uprights →
+- **Red Tents, twin engines**: Two VS. DualSystem Red Tent cocktails, back when there were two — the one on the right is still here; its twin moved on to another garage. The restoration story →
+- **The end of the row**: Big Blue with its Marvel vs. Capcom marquee lit, the Nintendo uprights beyond it. The full profile →
+- **Ghostbusters and the deck wall**: The Premium lit beside the deck wall. The full profile →
+- **Down the garage arcade**: The long view — deck collection overhead, the cabinet row, pinball in the back, and pro monitors wherever they fit. Coin-Op Games →
+- **Indiana Jones, mid-row**: The Williams widebody between Rick and Morty and Total Nuclear Annihilation. The full profile →
+- **Donkey Kong**: Blue plywood — marquee lit in the garage row. The full profile →
+- **Channel select**: Ten NES titles on one board — on a PlayChoice the coins buy time, not lives. The Red Tent →
+- **Reactor lit**: Total Nuclear Annihilation mid-game — the tempo climbs with every reactor you clear. The full profile →
+- **The racetrack**: NESM36F fiber optic — white letters inside the red oval that gives the sign its name. The signage wall →
+- **The game room corner**: The fiber-optic Kay·Bee World of Nintendo sign over the game library, the Red Tent holding the corner
+- **The Mini Cute**: Capcom's pink candy cab holding court in the game room — Marvel vs. Capcom mini poster on the side, the Sega CD library and figure shelf keeping it company. The full profile →
+- **PVM-20L5**: Late-generation 20-inch multiformat, AMS-100 on top, Super Mario Sunshine on the tube. The buying guide →
+- **Big Blue, suited up**: Marvel vs. Capcom on the marquee and on the tube, CAPCOM badge on the panel — the rebuild that started with the power supply, finished. The full profile →
+- **The firehouse**: Headquarters, up close on the Ghostbusters playfield. The full profile →
+- **The handhelds wall**: Two Nomads up top, two Turbo Expresses with the DMG and the GBA SP in the middle, the two 3DS XLs below, all on acrylic. The consoles →
 - **The garage arcade after dark**: The whole room lit: the cabinet row down one wall, the pinball row down the other. Coin-Op Games →
 - **Duck Hunt, Zapper in hand**: The PlayChoice-10 side of the Red Tent mid-round, three toppers up on the canopy. The Red Tent →
-- **Who's the master?**: The fiber optic Kay·Bee / World of Nintendo sign lit up over the game room wall — Sho'nuff approves, Joy-Con and Wiimote racks standing by, the Red Tent below. The signage wall →
-- **Sonic & Knuckles, broadcast grade**: The BVM pair on the workbench, AMS-100 audio monitors riding on top, both tubes showing the same frame. The story →
-- **The console shelf by day**: Paper Mario on the smaller PVM, Super Mario World on the 29-inch, the shelf lit underneath. The consoles →
-- **Reactor lit**: Total Nuclear Annihilation mid-game — the tempo climbs with every reactor you clear. The full profile →
-- **Super Player's table**: VS. Super Mario Bros.' high score board — every slot initialed DK, every run to World 8-4, 2,743,550 on top. Why the arcade SMB is a different beast →
-- **The game room, one full turn**: A slow spin around the inside room — the framed PCB wall, Super Mario Bros. on the PVMs, the Sega CD library under the Kay·Bee World of Nintendo sign, and the Red Tent holding the corner
-- **Indiana Jones, mid-row**: The Williams widebody between Rick and Morty and Total Nuclear Annihilation. The full profile →
-- **BVM-A14F5U**: Two of three card slots filled, control panel and keypad flanking the tube. The fleet →
-- **Channel select**: Ten NES titles on one board — on a PlayChoice the coins buy time, not lives. The Red Tent →
+- **PVM-2950Q**: The 29-inch presence in the game room, lit at night with Super Mario World on the tube. The fleet →
+- **The board wall**: Arcade boards mounted on plywood, wrapped around the corner of the game room
 - **Magical Chase on the Mini Cute**: An earlier setup: the pink Capcom candy cab with the TurboGrafx-16 sign above it. The full profile →
-- **Big Blue, suited up**: Marvel vs. Capcom on the marquee and on the tube, CAPCOM badge on the panel — the rebuild that started with the power supply, finished. The full profile →
-- **Total Nuclear Annihilation, lights out**: Danesi's synthwave machine lit end to end. The full profile →
-- **Four uprights, lights out**: Mario Bros., Donkey Kong, the VS. UniSystem and Big Blue under the arcade sign. Coin-Op Games →
 - **Indiana Jones, all lit**: Widebody playfield — mine cart right, idol center, and Williams using every inch. The full profile →
-- **World of Nintendo Superbrite**: The fluorescent icon, front and back — the glowing face and the unlit logo side. The sign that made every kid's heart rate spike at the mall. The signage wall →
-- **The Mini Cute**: Capcom's pink candy cab holding court in the game room — Marvel vs. Capcom mini poster on the side, the Sega CD library and figure shelf keeping it company. The full profile →
-- **Red Tents, twin engines**: Two VS. DualSystem Red Tent cocktails, back when there were two — the one on the right is still here; its twin moved on to another garage. The restoration story →
-- **Donkey Kong**: Blue plywood — marquee lit in the garage row. The full profile →
-- **The game room**: Framed PCB wall, the console shelf, Super Mario Bros. on the PVMs, and the chair every game room needs. The game room →
+- **Four uprights, lights out**: Mario Bros., Donkey Kong, the VS. UniSystem and Big Blue under the arcade sign. Coin-Op Games →
+- **The console shelf by day**: Paper Mario on the smaller PVM, Super Mario World on the 29-inch, the shelf lit underneath. The consoles →
+- **VS. Super Mario Bros.**: The dedicated UniSystem in attract mode — the arcade version, which is not the one you remember. The story →
+- **Big Blue, side on**: The Capcom-logo side art that took longer to track down than the electrical work took to do. The full profile →
 - **BVM-20E1U**: The primary broadcast chassis in the garage rack, AMS-100 on top — three BKM slots still open. The fleet →
+- **Lights on the roof**: The Ghostbusters backglass under its light-bar topper. The full profile →
+- **The long look down the row**: An earlier lineup: the Mario Bros. widebody leading the uprights, all four pins lit at the far end. The machines →
+- **Mini Cute, main event**: The candy cab in an earlier setup: Marvel vs. Capcom on screen, KLH towers flanking, mini poster overhead. The full profile →
+- **The console shelf after dark**: Super Mario Bros. glowing on the big PVMs, the shelf lit like a museum case — NES to Dreamcast and the NEC corner. The consoles →
+- **VS. Super Mario Bros.**: The UniSystem doing what it does best, pixel-art invaders keeping watch overhead. The full profile →
+- **Big Blue, before the marquee**: Marvel vs. Capcom on the screen, Street Fighter II: Champion Edition still overhead. The full profile →
+- **The game room**: Framed PCB wall, the console shelf, Super Mario Bros. on the PVMs, and the chair every game room needs. The game room →
+- **Total Nuclear Annihilation, lights out**: Danesi's synthwave machine lit end to end. The full profile →
+- **BVM-A14F5U**: Two of three card slots filled, control panel and keypad flanking the tube. The fleet →
+- **CAPCOM down the side**: The Mini Cute's full-height side art, Street Fighter II running. The full profile →
+- **Mario Bros., Donkey Kong, VS.**: Three Nintendo cabinets side by side, and one story if you read them in the right order. Mario before he was Super →
+- **The corner that decides the game**: The left slingshot and flipper on Ghostbusters. How to read a playfield →
+- **The game room, one full turn**: A slow spin around the inside room — the framed PCB wall, Super Mario Bros. on the PVMs, the Sega CD library under the Kay·Bee World of Nintendo sign, and the Red Tent holding the corner
+- **Dr. Mario, insert coin**: The restored Red Tent back in service — toppers on the canopy, instruction card in the window. The restoration story →
+- **The concession stand**: Glass-bottle Coke cooler under an Orlandu's Arcade topper — Mexican Coke, Pepsi, Fanta, and a lone Squirt for the brave
+- **The LMD squadron**: Three of the LMD fleet running side by side, all set to zero scan. The fleet →
+- **Super Player's table**: VS. Super Mario Bros.' high score board — every slot initialed DK, every run to World 8-4, 2,743,550 on top. Why the arcade SMB is a different beast →
+- **Kay·Bee × World of Nintendo**: The co-branded fiber optic with both panels lit — mall-era retail glow, intact. The signage wall →
+- **Who's the master?**: The fiber optic Kay·Bee / World of Nintendo sign lit up over the game room wall — Sho'nuff approves, Joy-Con and Wiimote racks standing by, the Red Tent below. The signage wall →
+- **Blacklight hours**: Rick and Morty and Indiana Jones glowing violet — check the displays: ORLANDU'S ARCADE, in-game. The pinball row →
+- **The Red Tent, reborn**: Fresh paint, serviced monitors, polished chrome — forty years younger. The restoration story →
+- **Metroid on an LMD**: One of the 8.4-inch LMDs on its stand, fed RGB. The LMD wall →
+- **Ghostbusters Premium**: Zombie Yeti artwork lit like a nightclub, magna-slings waiting. The full profile →
+- **World of Nintendo Superbrite**: The fluorescent icon, front and back — the glowing face and the unlit logo side. The sign that made every kid's heart rate spike at the mall. The signage wall →
+- **Down the cabinet row**: The Mario Bros. widebody's side art square to the light. The full profile →
 
 ---
 
@@ -2418,6 +2436,10 @@ Not every great arcade cabinet came out of Japan. Through the eighties and ninet
 It started life as a Street Fighter II: Champion Edition cabinet, which is exactly the point — a Dynamo is built to be reconfigured, and this one has been. Today it is the biggest machine in the collection and the one people walk toward first. It wears Capcom blue with a gold Capcom decal on the flank, a granite-pattern control panel with two full six-button layouts, and a Marvel vs. Capcom marquee lit up over the top. It goes by Big Blue for reasons nobody has ever needed explained.
 
 That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there was no factory marquee to find. The artwork turned up online, its maker was tracked down and the image was bought from them directly, and Szabo’s Arcades (https://www.szabosarcades.com) reverse-printed it on plexi.
+
+[Photo: Big Blue at night with its Street Fighter II: Champion Edition marquee lit and Marvel vs. Capcom on the screen, the Nintendo uprights beside it]
+
+***Before the marquee** — Marvel vs. Capcom on the screen, Champion Edition still overhead*
 
 ## What it runs
 
@@ -2856,6 +2878,10 @@ Which brings the row to its third cabinet. VS. Super Mario Bros. is the home gam
 
 ***The third cabinet** — the home game, sent back to the arcade*
 
+[Photo: Three Nintendo cabinets side by side: Mario Bros., Donkey Kong and VS. Super Mario Bros., all running]
+
+***The whole story in one row** — Mario Bros., Donkey Kong and VS. Super Mario Bros.*
+
 For this one, the point is simpler. Donkey Kong, Mario Bros. and the UniSystem sit side by side, and read in that order they are one story. A nameless carpenter who dies from a short fall becomes a named plumber who fights from underneath, and then the character who lands on things. It took Nintendo four years and three cabinets.
 
 ## Quick answers
@@ -2924,6 +2950,10 @@ Before you look at anything else, look at the last six inches of the table. This
 - **Outlanes.** The outer channels that send it past the flippers and out of play. Bad.
 
 Ghostbusters is the machine that proves the slingshots matter. On the Premium, the slings are magnetic. They can catch the ball in flight and throw it somewhere new, sometimes straight at an outlane. It is the feature the table is famous for, and it is a fast lesson in how much of pinball is decided in that bottom corner.
+
+[Photo: The lower left of the Ghostbusters playfield: the outlane and inlane, the slingshot with a ghost on it, the flipper, and a column of labeled inserts]
+
+***That bottom corner** — lanes on the left, the slingshot beside them, the flipper below*
 
 ## Then find the shots
 
@@ -3469,6 +3499,10 @@ Widebody means there is genuinely more to look at, and Williams filled every inc
 
 ***All of it lit** — widebody, and Williams used every inch*
 
+[Photo: The custom Ark of the Covenant topper for the Indiana Jones pinball machine, gold with torches either side, sitting in an open wooden crate]
+
+***The topper** — the Ark, by Elite Pinball Toppers, in an open wooden crate*
+
 ## The paperwork
 
 [Photo: Williams Indiana Jones operations manual, WPC schematic manual, operators handbook, flyer and loose sheets]
@@ -3531,6 +3565,14 @@ It works because Scott Danesi built it as a musician first. The soundtrack drive
 [Photo: The Total Nuclear Annihilation playfield lit in red, showing the reactor targets and drop targets]
 
 ***Reactor lit** — the tempo climbs with every one you clear*
+
+[Photo: A lit radiation-symbol button beside the coin door on the Total Nuclear Annihilation cabinet, with circuit-trace artwork running into it]
+
+***The radiation button** — the circuit-trace art runs right into it*
+
+[Photo: Looking down the side rail of Total Nuclear Annihilation, the title etched along the rail and the playfield lit purple]
+
+***Down the rail** — the title along the side, the playfield lit purple*
 
 ## Why it belongs here
 
@@ -5074,6 +5116,10 @@ The back panels tell the story even more plainly than the profile does. One unit
 
 ***Back to back** — the AMS-100 wants SDI and digital audio. The AMS-3 wants balanced XLR, with impedance and level switches per channel and outputs for external speakers*
 
+[Photo: A Sony BKAM-101 option card for the AMS-100, with two XLR input pairs and a 600-ohm switch for each channel]
+
+***An option card** — the BKAM-101 gives an AMS-100 the balanced XLR inputs its ancestor was born with*
+
 ## A previous life
 
 There is one more thing on the back of the AMS-3, and it is the best part. A printed asset tag, still stuck to the chassis, reading **PROPERTY OF THE CHRISTIAN SCIENCE PUBLISHING SOCIETY** — barcoded, numbered, and signed out like a stapler. Before this thing turned up untested in a box in Orange County, it was inventory in somebody's broadcast plant, bolted into a rack, listening to a feed that mattered to somebody's deadline.
@@ -5314,6 +5360,10 @@ If you played the N64 original, you can walk this remake from memory and be righ
 I’ve been through Ocarina of Time three times before this: the N64 game when it was new, the 3DS version, and the N64 game again a few years ago. A Link to the Past (https://www.orlandu.com/orlandu-50-games.html) is still my favorite Zelda and the one I actually know by heart — I’ve finished it somewhere around fifty times. Ocarina I know well enough to find my way without a map, which made the remake a chance to answer a specific question: how much is actually different? The answer is that the skeleton is untouched — same dungeons, same bosses, same medallion order, same six Sheik songs at the same six spots — and the changes are a layer of small, deliberate revisions aimed at people who already know where everything is. Not a lot new, but the game didn’t need a lot.
 
 A note on how I played: thorough but not completionist. Every heart piece, every bottle, every Great Fairy, Biggoron’s Sword and the full arrow set, with the Gold Skulltula hunt stopped once the useful rewards were in hand. That’s the route the guide half of this page assumes.
+
+[Photo: The Ocarina of Time title screen on a wall-mounted TV, with a lit Kay-Bee World of Nintendo sign above it and a Nintendo Red Tent cocktail machine below]
+
+***New Game** — the title screen, under the Kay·Bee sign*
 
 ## The review
 

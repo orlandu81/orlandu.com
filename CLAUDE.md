@@ -403,6 +403,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   the January pass: pvm-vs-bvm, ghostbusters, nes-top-loader, mini-cute (title changed 12-08) and the registry model pages.
 - **Contact form:** `api/contact.js` relays through Resend to orlandusarcade@gmail.com; `form.cform` on
   about.html#write and wanted.html#have-one; honeypot `site`; the mailto stays as the fallback.
+- **Gallery (12-21):** 59 photos + 1 video, re-spread by subject; two columns on phones with the caption in the lightbox only.
 - **Gallery:** tags + `TAG_LABELS`, deep links `gallery.html#tag=<slug>`, Attract Mode slideshow (`#play`).
 - **The AMS-100 monograph:** the web edition is canonical; no images; §4.5.2 / EXT-02 removed and never reintroduced;
   all rights reserved. The PDF `media/ams-100-monograph-rev3.pdf` is typeset FROM the web edition

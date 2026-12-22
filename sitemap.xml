@@ -36,11 +36,12 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/ams-3-vs-ams-100.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ams-size-front-v2.webp</image:loc><image:title>Sony AMS-100 stacked on top of a Sony AMS-3, front panels facing out, showing the AMS-3 is roughly twice as tall</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ams-size-profile.webp</image:loc><image:title>Profile view of the two units stacked, showing the AMS-3&#x27;s deep heatsink fins against the AMS-100&#x27;s shallow flat chassis</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ams-size-rear-v2.webp</image:loc><image:title>Rear panels of both units: the AMS-100 with SDI and digital audio inputs and option card slots, the AMS-3 with six XLR connectors and external speaker outputs</image:title></image:image>
     <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/ams-3-pots-cleaned-poster.webp</video:thumbnail_loc><video:title>The AMS-3 after the pot cleaning</video:title><video:description>The SP LEVEL pots quiet again and both VU needles moving, with the AMS-3 riding on top of the BVM-20E1U for the test.</video:description><video:content_loc>https://www.orlandu.com/media/video/ams-3-pots-cleaned.mp4</video:content_loc></video:video>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ams-100-bkam-101.webp</image:loc><image:title>A Sony BKAM-101 option card for the AMS-100, with two XLR input pairs and a 600-ohm switch for each channel</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/big-blue.html</loc>
@@ -55,6 +56,7 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-side-art.webp</image:loc><image:title>The Dynamo Big Blue seen from the front left, the yellow Capcom logo decal running down the side of the cabinet</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-audio-installed.webp</image:loc><image:title>Inside the Big Blue cabinet from the back, the mixer box on the left wall and the Q-Sound amplifier low on the right</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-interior-coindoor.webp</image:loc><image:title>The interior of the Big Blue cabinet viewed through the coin door, showing the transformer, wiring harness and amplifier board</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-champion-edition.webp</image:loc><image:title>Big Blue at night with its Street Fighter II: Champion Edition marquee lit and Marvel vs. Capcom on the screen, the Nintendo uprights beside it</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/crt-field-guide.html</loc>
@@ -238,7 +240,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/gallery.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-portrait.webp</image:loc><image:title>Big Blue, suited up</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-portrait.webp</image:loc><image:title>Donkey Kong, blue plywood</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ghostbusters-playfield.webp</image:loc><image:title>Ghostbusters playfield</image:title></image:image>
@@ -285,6 +287,20 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/pinball-row-day.webp</image:loc><image:title>Indiana Jones, mid-row</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/console-shelf-day.webp</image:loc><image:title>The console shelf by day</image:title></image:image>
     <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/game-room-spin-poster.webp</video:thumbnail_loc><video:title>The game room, one full turn</video:title><video:description>A slow spin around the inside room — the framed PCB wall, Super Mario Bros. on the PVMs, the Sega CD library under the Kay·Bee World of Nintendo sign, and the Red Tent holding the corner.</video:description><video:content_loc>https://www.orlandu.com/media/video/game-room-spin-v2.mp4</video:content_loc></video:video>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/zelda-four-screens.webp</image:loc><image:title>Four Zeldas at once</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/cabinet-row-glow.webp</image:loc><image:title>The long look down the row</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/uprights-trio-night.webp</image:loc><image:title>Mario Bros., Donkey Kong, VS.</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/uprights-trio-day.webp</image:loc><image:title>The Nintendo row, lights up</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-champion-edition.webp</image:loc><image:title>Big Blue, before the marquee</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-row-night.webp</image:loc><image:title>The end of the row</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/game-room-ocarina.webp</image:loc><image:title>Back in Hyrule</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/pcb-wall-corner.webp</image:loc><image:title>The board wall</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ghostbusters-backglass.webp</image:loc><image:title>Lights on the roof</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ghostbusters-firehouse.webp</image:loc><image:title>The firehouse</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ghostbusters-slingshot.webp</image:loc><image:title>The corner that decides the game</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ij-orlandu-display.webp</image:loc><image:title>Orlandu’s Arcade, in game</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/tna-rail.webp</image:loc><image:title>Down the rail</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-metroid.webp</image:loc><image:title>Metroid on an LMD</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/games.html</loc>
@@ -330,12 +346,13 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/indiana-jones.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ij-portrait.webp</image:loc><image:title>Williams Indiana Jones: The Pinball Adventure widebody pinball machine, backbox lit</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ij-backglass.webp</image:loc><image:title>The Indiana Jones pinball translite showing Indiana Jones, Marion and the cast, lit from behind</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ij-playfield.webp</image:loc><image:title>The Indiana Jones pinball playfield lit up, showing the ramps, mine cart and center idol</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ij-paperwork-dk.webp</image:loc><image:title>Williams Indiana Jones operations manual, WPC schematic manual, operators handbook, flyer and loose sheets</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ij-key-fob-promo-dk.webp</image:loc><image:title>Indiana Jones pinball key fob and a round promo plastic</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ij-ark-topper.webp</image:loc><image:title>The custom Ark of the Covenant topper for the Indiana Jones pinball machine, gold with torches either side, sitting in an open wooden crate</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/mario-bros.html</loc>
@@ -361,9 +378,10 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/ocarina-of-time-switch-2.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/oot-master-sword-pedestal.webp</image:loc><image:title>Child Link standing before the Master Sword in its pedestal in the Temple of Time, Navi glowing beside him</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/oot-threads-of-time.webp</image:loc><image:title>The Threads of Time tapestry, fully woven from the Deku Tree at the top to Ganon at the bottom, hanging in a stone alcove</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/game-room-ocarina.webp</image:loc><image:title>The Ocarina of Time title screen on a wall-mounted TV, with a lit Kay-Bee World of Nintendo sign above it and a Nintendo Red Tent cocktail machine below</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/jvc-xeye.html</loc>
@@ -379,10 +397,11 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/mario-before-super.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-screen.webp</image:loc><image:title>The Donkey Kong screen mid-game showing the girder stage, barrels rolling, score on the board</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-screen.webp</image:loc><image:title>The Mario Bros. screen mid-game with the full-width control panel below it, showing the four-platform sewer level</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-screen.webp</image:loc><image:title>The VS. Super Mario Bros. title screen on the UniSystem monitor with the control panel below</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/uprights-trio-day.webp</image:loc><image:title>Three Nintendo cabinets side by side: Mario Bros., Donkey Kong and VS. Super Mario Bros., all running</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/why-old-games-look-wrong.html</loc>
@@ -445,11 +464,12 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/how-to-read-a-playfield.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ij-playfield.webp</image:loc><image:title>The Indiana Jones pinball playfield lit up, showing the ramps, mine cart and center idol</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ghostbusters-playfield.webp</image:loc><image:title>The Ghostbusters Premium playfield lit in pink and purple, showing the ramps and Zombie Yeti artwork</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/tna-playfield.webp</image:loc><image:title>The Total Nuclear Annihilation playfield lit in red, showing the reactor targets and drop targets</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/rickmorty-playfield.webp</image:loc><image:title>The Rick and Morty pinball playfield lit in green and gold, showing the portal and ramps</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/ghostbusters-slingshot.webp</image:loc><image:title>The lower left of the Ghostbusters playfield: the outlane and inlane, the slingshot with a ghost on it, the flipper, and a column of labeled inserts</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/bvm-20e1u-service.html</loc>
@@ -486,8 +506,9 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/lmd-wall.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/monitors-lmd-wall-dk.webp</image:loc><image:title>Three Sony LMD professional LCD monitors side by side, all showing the same cartoon frame</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-metroid.webp</image:loc><image:title>A Sony 8.4-inch LMD monitor on its stand showing the Metroid title screen, with the front-panel knobs and input buttons below</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/timeline.html</loc>
@@ -559,9 +580,11 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/tna.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/tna-portrait.webp</image:loc><image:title>Total Nuclear Annihilation pinball machine by Spooky Pinball, lit in blue and purple, with the full topper set</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/tna-playfield.webp</image:loc><image:title>The Total Nuclear Annihilation playfield lit in red, showing the reactor targets and drop targets</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/tna-start-button.webp</image:loc><image:title>A lit radiation-symbol button beside the coin door on the Total Nuclear Annihilation cabinet, with circuit-trace artwork running into it</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/tna-rail.webp</image:loc><image:title>Looking down the side rail of Total Nuclear Annihilation, the title etched along the rail and the playfield lit purple</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/trinitron-fleet-vol1.html</loc>

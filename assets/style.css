@@ -1136,3 +1136,5 @@ main.reading>.kr{grid-column:1/-1;max-width:none!important}
 }
 main.hub .kr h2.sec::before{content:none!important}
 p>.btn{margin-bottom:.45rem}
+/* Gallery on a phone (12-21): two columns of photos; the caption waits in the lightbox */
+@media(max-width:560px){#wall{columns:2}#wall .shot:not(:has(video)) figcaption{display:none}#wall .shot:has(video) figcaption{font-size:.82rem}}

@@ -13,7 +13,7 @@ data = root / "assets" / "gallery-data.js"
 js = data.read_text(encoding="utf-8") + "\n;process.stdout.write(JSON.stringify(GALLERY));"
 items = json.loads(subprocess.run(["node", "-e", js.replace("const GALLERY", "var GALLERY")], capture_output=True, text=True, check=True).stdout)
 
-SIZES = "(max-width:560px) calc(100vw - 38px), (max-width:900px) calc((100vw - 44px)/2), (max-width:1200px) calc((100vw - 50px)/3), 383px"
+SIZES = "(max-width:560px) calc(50vw - 22px), (max-width:900px) calc((100vw - 44px)/2), (max-width:1200px) calc((100vw - 50px)/3), 383px"
 out, shown = [], 0
 for g in items:
     title = g.get("title") or ""
