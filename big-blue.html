@@ -159,6 +159,23 @@
    "inLanguage": "en-US",
    "articleSection": "Coin-Op Games",
    "image": "https://www.orlandu.com/media/og/og-big-blue.jpg"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://www.orlandu.com/big-blue.html#video-attract",
+   "name": "Big Blue running the Marvel vs. Capcom attract mode",
+   "description": "The Dynamo Big Blue cabinet with its Marvel vs. Capcom marquee lit, running the game's attract mode: the title, the cast and a demo fight.",
+   "thumbnailUrl": "https://www.orlandu.com/media/2026/big-blue-attract-poster.webp",
+   "contentUrl": "https://www.orlandu.com/media/video/big-blue-attract-loop.mp4",
+   "uploadDate": "2026-12-22",
+   "duration": "PT0M19S",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://www.orlandu.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.orlandu.com/big-blue.html#webpage"
+   }
   }
  ]
 }
@@ -170,6 +187,15 @@ h1.page{background:linear-gradient(180deg,#bfe6ff,#3fa9ff 55%,#0b5bd0);-webkit-b
 h2.sec{color:#6fc4ff}
 .card .sub{color:#6fc4ff}
 main.profile{--acc:#3fa9ff}
+/* attract-mode clip + the full demo */
+.shot.attract{margin:1.5rem 0 .9rem;background:radial-gradient(ellipse 70% 80% at 50% 45%,#1c1c2e,#0c0c16)}
+.shot.attract video{width:auto;height:auto;max-width:100%;max-height:600px;margin:0 auto}
+.shot.attract figcaption{background:var(--panel)}
+.attract-go{margin:0 0 1.6rem}
+#demo{border:1px solid rgba(94,233,255,.35);border-radius:12px;background:#0a0a14;padding:.7rem;margin:auto;max-width:calc(100vw - 1.5rem);max-height:calc(100dvh - 1.5rem);overflow:hidden}
+#demo::backdrop{background:rgba(4,4,10,.88)}
+#demo .btn{display:block;margin:0 0 .6rem auto}
+#demo video{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 6.5rem);border-radius:8px}
 </style>
 </head>
 <body>
@@ -202,7 +228,33 @@ main.profile{--acc:#3fa9ff}
     <figure class="shot" style="max-width:420px;margin:1.5rem 0"><img src="media/thumbs/big-blue-champion-edition.webp" srcset="media/thumbs/big-blue-champion-edition-400.webp 400w, media/thumbs/big-blue-champion-edition-600.webp 600w, media/thumbs/big-blue-champion-edition.webp 800w" sizes="(max-width:460px) calc(100vw - 40px), 418px" data-full="media/2026/big-blue-champion-edition.webp" alt="Big Blue at night with its Street Fighter II: Champion Edition marquee lit and Marvel vs. Capcom on the screen, the Nintendo uprights beside it" loading="lazy" width="800" height="940" decoding="async"><figcaption><b>Before the marquee</b> &mdash; Marvel vs. Capcom on the screen, Champion Edition still overhead</figcaption></figure>
     <h2 class="sec">What it runs</h2>
 
-    <p style="margin-bottom:1.1rem">Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks, no coins required.</p>
+    <p style="margin-bottom:1.1rem">Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks.</p>
+
+    <figure class="shot attract"><video poster="media/2026/big-blue-attract-poster.webp" muted loop playsinline preload="metadata" data-autoplay width="720" height="1280" aria-label="Big Blue running the Marvel vs. Capcom attract mode under its lit marquee: the title, Spider-Man and Captain America, the full cast and a demo fight"><source src="media/video/big-blue-attract-loop.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="media/video/big-blue-attract-loop.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/big-blue-attract-loop.mp4" type="video/mp4"></video><figcaption><b>Attract mode</b></figcaption></figure>
+    <p class="attract-go"><a class="btn cy" id="full-demo" href="media/video/big-blue-attract-full.mp4">&#9654; Watch the full demo &middot; 2 min</a></p>
+    <dialog id="demo" aria-label="Big Blue running the full Marvel vs. Capcom demo">
+      <button type="button" class="btn cy" autofocus>Close</button>
+      <video controls muted playsinline preload="none" poster="media/2026/big-blue-attract-poster.webp" width="608" height="1080"><source src="media/video/big-blue-attract-full.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/big-blue-attract-full.mp4" type="video/mp4"></video>
+    </dialog>
+    <script>
+    // The long demo opens over the page; without <dialog> the link just opens the file.
+    (function(){
+      var a=document.getElementById('full-demo'),d=document.getElementById('demo'),v=d.querySelector('video'),
+          loop=document.querySelector('.attract video');
+      if(!d.showModal)return;
+      a.addEventListener('click',function(e){
+        if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+        e.preventDefault();loop._autoPausing=!loop.paused;loop.pause();d.showModal();
+        var p=v.play();if(p)p.catch(function(){});
+      });
+      d.querySelector('button').addEventListener('click',function(){d.close();});
+      d.addEventListener('click',function(e){if(e.target===d)d.close();});
+      d.addEventListener('close',function(){
+        v.pause();
+        if(!loop._userPaused&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var p=loop.play();if(p)p.catch(function(){});}
+      });
+    })();
+    </script>
 
     <p style="margin-bottom:1.1rem">Most of the time, but not always: the cabinet is not tied to one game. What is actually inside it is a <b>Darksoft CPS-2 multi</b> housed in a <b>Jasen's Customs</b> case, not a single-game board. Original CPS-2 boards came region-locked and battery-backed, and when that battery died the board suicided and took the game with it. The Darksoft kit sidesteps the whole problem: one board, no suicide battery to fear, and the entire CPS-2 library selectable from a menu. So Marvel vs. Capcom is what tends to be up on the screen, but Street Fighter Alpha, Vampire Savior, Progear and the rest of the catalog are one reboot away.</p>
 

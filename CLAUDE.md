@@ -98,6 +98,9 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   with a `codecs` type. `tools/encode-video.sh media/video/<clip>.mp4` makes the siblings and prints SSIM (keep ≥ 0.97).
   H.264 stays canonical (VideoObject `contentUrl`, sitemap `video:content_loc`). Playwright's Chromium cannot decode
   H.264 or AV1 here — check playback in the browser pane.
+- **Attract-mode clips on profiles** (David, 12-22: opened after a decline): Big Blue has a 19 s silent autoplay loop in
+  `figure.shot.attract` and a click-to-play full demo in `<dialog id="demo">`. Silent on purpose. Keep color-strobing
+  scenes out of any autoplay loop. The full demo has no AV1 (it came out as large as the H.264). The cabinet and marquee were white-balanced; the game screen was masked out of that.
 - **Fonts are self-hosted** in `assets/fonts/` (Orbitron, Rajdhani, Barlow Condensed, Press Start 2P) with
   metric-matched `"… Fallback"` faces. Never add a Google Fonts link; copy an existing `<head>`.
 - **First-screen images:** not lazy; the top one has `fetchpriority="high"` and a matching `<link rel="preload"
@@ -235,7 +238,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   screenshots on his monitors (RGB only); grayscale memoriam photos; a per-owner registry leaderboard; The Catalog
   (PDF book); AVIF (measured ~15 %); forum/Reddit/HN/outreach posting (organic only; a one-time editor tip to RetroRGB
   was his own exception); FAQPage on guides; Article dates; a PC-10 "missing titles" checklist (52 is the complete
-  library); attract-mode clips on profiles; the big-blue-side-art reshoot; poster-style Step cards; home as a front
+  library); the big-blue-side-art reshoot; poster-style Step cards; home as a front
   page; a VS. board wall and a BKM card wall; restoration strips, "what feeds it" rows, a random-page link; stories
   "How a Trinitron Makes a Picture" and a degauss explainer; scheduled reminders about photos.
 - Big Blue runs a **Darksoft CPS-2 multi in a Jasen's Customs case**, not a Marvel vs. Capcom board, and since 12-13 a

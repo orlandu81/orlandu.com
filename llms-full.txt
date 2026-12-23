@@ -2459,7 +2459,9 @@ That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there w
 
 ## What it runs
 
-Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks, no coins required.
+Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks.
+
+***Attract mode***
 
 Most of the time, but not always: the cabinet is not tied to one game. What is actually inside it is a **Darksoft CPS-2 multi** housed in a **Jasen's Customs** case, not a single-game board. Original CPS-2 boards came region-locked and battery-backed, and when that battery died the board suicided and took the game with it. The Darksoft kit sidesteps the whole problem: one board, no suicide battery to fear, and the entire CPS-2 library selectable from a menu. So Marvel vs. Capcom is what tends to be up on the screen, but Street Fighter Alpha, Vampire Savior, Progear and the rest of the catalog are one reboot away.
 
