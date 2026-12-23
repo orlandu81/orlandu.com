@@ -214,6 +214,7 @@
     <p>In Cursor, add it to <code>mcp.json</code>:</p>
     <pre class="mono" tabindex="0">{ "mcpServers": { "orlandu": { "url": "https://www.orlandu.com/api/mcp" } } }</pre>
     <p>In Claude it goes in as a custom connector with that URL; ChatGPT and most other assistants that accept a remote MCP server take the same URL. Then ask: <em>"Someone near me is selling a PVM-14M4U. What is it, and how would I hook up a Super Nintendo?"</em> · <em>"Which BKM cards fit a BVM-D20F1U?"</em> · <em>"What does the PVM-20L5 buying guide say about shipping?"</em> · <em>"How many BVM-20E1Us are in the Orlandu Registry, and what hours do they show?"</em></p>
+    <p>If it won't connect, check that the address is exactly the one above, starting with <code>https://</code> and ending in <code>/api/mcp</code>. The server needs no sign-in, so a login prompt means the wrong address. If the registry tool says the registry did not answer, try again in a minute; the other tools don't depend on it. For anything else, email <a href="mailto:orlandusarcade@gmail.com">orlandusarcade@gmail.com</a>.</p>
     <p>Software that looks for servers by itself can start at <a href=".well-known/ai-catalog.json">the site's AI catalog</a>, which points to the server card. The server is also in the public MCP Registry as <code>com.orlandu/arcade</code>.</p>
   </section>
 
@@ -243,8 +244,16 @@
   </section>
 
   <section>
-    <h2 class="sec">Privacy</h2>
-    <p>The server has no accounts, no keys and no cookies. It doesn't log or store the questions it is asked. Vercel, which hosts the site, keeps the routine technical logs any web host keeps. Registry answers show what owners chose to publish: serials stay masked, and emails never leave the server. Questions or a wrong answer to report: <a href="mailto:orlandusarcade@gmail.com">orlandusarcade@gmail.com</a>.</p>
+    <h2 class="sec" id="privacy">Privacy</h2>
+    <p>This covers the MCP server at <code>https://www.orlandu.com/api/mcp</code>.</p>
+    <ul>
+      <li><strong>What it collects:</strong> nothing about you. There are no accounts, keys or cookies.</li>
+      <li><strong>What it receives:</strong> only the request your assistant sends to a tool, such as a search phrase, a model number or a page name. It sees none of the rest of your conversation.</li>
+      <li><strong>How that is used and kept:</strong> the request is used to answer it and is not stored. The server keeps no record of questions or answers. If a request fails inside the server, it notes which tool failed, not what was asked.</li>
+      <li><strong>Who else is involved:</strong> nothing is sold or shared. Vercel, which hosts the site, keeps the routine request logs any web host keeps, under its own privacy policy. A registry lookup passes the monitor model to the arcade's own database, and the For Sale page asks eBay about the arcade's own listings by item number. Neither is told anything about you.</li>
+      <li><strong>Registry answers:</strong> they show what each owner chose to publish. Serials stay masked and owners' emails never leave the server.</li>
+      <li><strong>Contact:</strong> questions, a wrong answer or a security problem to report: <a href="mailto:orlandusarcade@gmail.com">orlandusarcade@gmail.com</a>.</li>
+    </ul>
   </section>
 
   <p style="margin-top:1.2rem"><a class="btn cy" href="about.html">About the arcade →</a> &nbsp; <a class="btn" href="glossary.html">The glossary →</a> &nbsp; <a class="btn" href="stories.html">Stories →</a></p>

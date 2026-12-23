@@ -211,7 +211,9 @@ section("list_orlandu_pages");
 {
   const r = await tool("list_orlandu_pages", {}), sc = r.result.structuredContent;
   ok(sc.count >= 45 && sc.pages.length === sc.count, "lists every page (" + sc.count + ")");
-  ok(sc.pages.every(p => p.id && /^https:\/\/www\.orlandu\.com\//.test(p.url)), "every page carries an id and an absolute URL");
+  ok(sc.pages.every(p => p.id && /^https:\/\/www\.orlandu\.com\//.test(p.url) && p.description === undefined), "every page carries an id and an absolute URL, and no description unless asked");
+  const rd = await tool("list_orlandu_pages", { descriptions: true });
+  ok(rd.result.structuredContent.pages.every(p => typeof p.description === "string"), "descriptions: true adds them");
   const r2 = await tool("list_orlandu_pages", { junk: 1, more: [1, 2] });
   ok(r2.result && !r2.result.isError, "extra args ignored");
   const r3 = await tool("list_orlandu_pages");
@@ -248,7 +250,7 @@ function dsOk(r, label) {
 }
 {
   const pc = dsOk(await tool("playchoice_10_library", {}), "playchoice_10_library");
-  ok(pc.count === 52, "52 PlayChoice-10 titles (got " + pc.count + ")");
+  ok(pc.count === 52 && pc.rows[0].board_photo === undefined, "52 PlayChoice-10 titles, without photos until one is asked for (got " + pc.count + ")");
   ok(pc.rows.every(r => r.title || r.game), "every PC-10 row has a title");
 }
 {
@@ -263,6 +265,7 @@ function dsOk(r, label) {
     const r = await tool("plan_connection", { console: "Super Nintendo", monitor: "BVM-20E1U" });
     const j = JSON.parse(r.result.content[0].text);
     ok(j.plan && j.plan.verdict === "ok" && j.plan.best.signal === "rgb15", "plan_connection SNES→20E1U is RGB, works as-is");
+    ok(j.plan.options === undefined && j.plan.other_signals.length >= 1 && j.plan.other_signals.every(o => o.signal && o.status && o.chain === undefined), "the alternatives are listed once, without their cable chains");
     ok(Array.isArray(j.plan.best.chain) && j.plan.best.chain.length >= 5, "plan_connection returns the chain steps");
     const r2 = await tool("plan_connection", { console: "GameCube", monitor: "BVM-20E1U" });
     const j2 = JSON.parse(r2.result.content[0].text);
@@ -308,11 +311,11 @@ function dsOk(r, label) {
 {
   const all = dsOk(await tool("bkm_cards", {}), "bkm_cards (all)");
   ok(all.count === 34, "34 BKM rows (got " + all.count + ")");
-  ok(all.rows.every(r => r.model && r.fits && r.family), "every BKM row has model/fits/family");
+  ok(all.rows.every(r => r.model && r.fits && r.family && r.function === undefined), "the full list is short rows: model/fits/family, no function text");
   const x = dsOk(await tool("bkm_cards", { query: "BKM-129X" }), "bkm_cards BKM-129X");
   ok(x.count >= 1 && x.rows.some(r => r.model === "BKM-129X"), "BKM-129X found by model");
   const l5 = dsOk(await tool("bkm_cards", { query: "PVM-20L5" }), "bkm_cards PVM-20L5");
-  ok(l5.count === 5 && l5.rows.every(r => r.fits_chassis.includes("pvm-20l5")), "PVM-20L5 → its five documented cards (got " + l5.count + ")");
+  ok(l5.count === 5 && l5.rows.every(r => /L5/.test(r.fits) && r.function && r.fits_chassis === undefined), "PVM-20L5 → its five documented cards, full rows (got " + l5.count + ")");
   const bvma = dsOk(await tool("bkm_cards", { query: "BVM-A" }), "bkm_cards BVM-A");
   const leak = bvma.rows.filter(r => /not bvm-a/i.test(r.fits));
   ok(bvma.count >= 1 && leak.length === 0, "'BVM-A' excludes rows whose Fits says 'not BVM-A' (leaked: " + leak.map(r => r.model).join(", ") + ")");
@@ -354,7 +357,7 @@ section("ids");
   ok(!JSON.stringify(sc).includes("email"), "summary never carries an email field");
   const one = await tool("registry_census", { model: "bvm-20e1e" });
   const so = one.result && one.result.structuredContent;
-  ok(so && so.model === "BVM-20E1U" && so.registered === 1 && so.entries[0].entry_url.endsWith("#e20") && Array.isArray(so.serial_points), "a variant badge resolves to its chassis; entries carry entry_url; points present");
+  ok(so && so.model === "BVM-20E1U" && so.registered === 1 && so.entries[0].entry_url.endsWith("#e20") && so.entries[0].badge === "BVM-20E1E" && so.entries[0].model_slug === undefined && so.serial_points === undefined, "a variant badge resolves to its chassis; entries carry entry_url and their badge, without repeated chassis fields");
   ok(calls.some(c => c.endsWith("?model=bvm-20e1u")), "model query hits the API with the chassis slug");
   const bad = await tool("registry_census", { model: "LMD-9050" });
   ok(bad.result && bad.result.isError && /not a Sony BVM or PVM chassis/.test(bad.result.content[0].text), "a non-catalog model → isError with the catalog pointer");
@@ -412,7 +415,8 @@ section("agent questions");
   for (const m of M.CATALOG.models) {
     for (const v of m.variants) { const r = M.resolve(v); if (!r.chassis || r.chassis.slug !== m.slug) lost.push(v); }
     const p = (await tool(P, { console: "SNES", monitor: m.model })).result; if (p.isError || !p.structuredContent.plan.headline) { broke.push(m.model); continue; }
-    if ((m.specs || {}).rgb !== "No" && p.structuredContent.plan.options.some(o => o.signal === "rgb15" && o.status === "no")) broke.push(m.model + " RGB no");
+    const pl = p.structuredContent.plan;
+    if ((m.specs || {}).rgb !== "No" && [pl.best, ...pl.other_signals].some(o => o && o.signal === "rgb15" && o.status === "no")) broke.push(m.model + " RGB no");
   }
   ok(!lost.length, "every badge in the catalog resolves to its own chassis (" + lost.join(", ") + ")");
   ok(!broke.length, "every chassis plans without a false no (" + broke.join(", ") + ")");
@@ -425,10 +429,20 @@ section("tool contract");
   for (const t of TOOLS) {
     ok(t.title && t.annotations && t.annotations.readOnlyHint === true && t.annotations.destructiveHint === false && t.annotations.title, t.name + " carries a title and read-only annotations");
     ok(t.outputSchema && t.outputSchema.type === "object" && t.description.length < 700, t.name + " has an output schema and a description under 700 characters");
+    ok(t.name.length <= 64, t.name + " fits the directory's 64-character name limit");
+  }
+  // Anthropic's directory review: describe, never direct the model. These words have no business in a description or the instructions.
+  const directive = /\b(you must|you should|always|never|ignore|do not|don't|make sure|be sure|remember to|instead of other|prefer this)\b/i;
+  for (const t of TOOLS) ok(!directive.test(t.description), t.name + " description describes and does not direct");
+  // and no everyday call returns more than a reader needs (the directory asks for frugal, reasonably sized results)
+  const size = async (n, a) => (await tool(n, a)).result.content[0].text.length;
+  for (const [n, a, cap] of [["list_orlandu_pages", {}, 12000], ["bkm_cards", {}, 7000], ["playchoice_10_library", {}, 3000], ["sony_monitor_specs", { line: "PVM" }, 10000], ["fetch", { id: "ams-100-monograph" }, 30000], ["plan_connection", { console: "PS2", monitor: "BVM-A14F5U" }, 3000], ["search", { query: "pvm" }, 4000]]) {
+    const got = await size(n, a); ok(got <= cap, n + " " + JSON.stringify(a) + " stays under " + cap + " characters (" + got + ")");
   }
   ok(TOOLS[0].inputSchema.required.join() === "query" && TOOLS[1].inputSchema.required.join() === "id", "search takes query and fetch takes id (the ChatGPT deep-research contract)");
   const { parsed } = await call("POST", rpc("initialize", { protocolVersion: "2025-11-25" })), S = parsed.result.serverInfo;
   ok(parsed.result.protocolVersion === "2025-11-25" && parsed.result.instructions.length < 2048, "instructions fit the 2 KB some clients keep (" + parsed.result.instructions.length + ")");
+  ok(!directive.test(parsed.result.instructions), "the instructions describe and do not direct");
   const file = f => JSON.parse(readFileSync(path.join(here, "..", f), "utf8")), sj = file("server.json"), card = file(".well-known/mcp/server-card.json"), cat = file(".well-known/ai-catalog.json");
   for (const k of ["name", "version", "title", "description", "websiteUrl"]) ok(sj[k] === S[k] && card[k] === S[k], k + " is the same in api/mcp.js, server.json and the server card");
   ok(sj.description.length <= 100, "server.json description fits the MCP Registry's 100 characters");

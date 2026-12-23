@@ -325,7 +325,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **Feed:** `feed.xml` + `feed.json` from the Latest ledger and every `a.card.linked` on stories.html.
 - **llms.txt** is hand-kept (add new pages); llms-full.txt + `data/pages.json` are generated. **Datasets** under
   `data/` are CC BY 4.0 (prose and photos stay ©); each owning page carries a Dataset node.
-- **`api/mcp.js`** — read-only MCP server, version 2 (12-22), nine tools; mcp.html and llms.txt state the counts. Ledger:
+- **`api/mcp.js`** — read-only MCP server, version 2.1 (12-22), nine tools; mcp.html and llms.txt state the counts. Ledger:
   `claude/mcp-server-v2-2026-12-22.md`. **An empty answer must never read as "no":** an unknown name is an error that lists the
   known ones, and a known thing with nothing documented says "not stated". `search` / `fetch` replaced `search_orlandu` /
   `read_orlandu_page` (still answered, unlisted) because ChatGPT's deep research calls those two names. Monitor lookups (any badge
@@ -342,6 +342,11 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **bkm-cards.json `fits_chassis`** comes from the `FITS` table in build-datasets.py, keyed by the exact Fits text: editing a Fits
   cell on the page stops the build until that table is updated. pages.json carries the eBay ids of forsale.html's cards, so `fetch`
   can check them live.
+- **Claude's connector directory** (Anthropic's review rules, read 12-22; ledger in the same Project doc): tool descriptions and the
+  server instructions DESCRIBE and never tell the model what to do (test-mcp checks for directive words); results stay small
+  (lists are short rows, `fetch` parts are 24,000 characters, test-mcp holds size caps); every tool keeps its `title` and
+  `readOnlyHint`. `mcp.html#privacy` is the privacy policy the listing points at, and David warrants it is accurate: if the
+  server ever logs, stores or sends anything new, change that section in the same commit.
 - Wikidata: Sony AMS-100 is Q141689973. Never add prompt-injection text for assistants.
 - **will-it-connect.html:** rules in `data/connect.json` AND an inline `var DATA` copy — paste the JSON back after
   editing. **through-the-mask.html** models each tube from Sony's figures. **bkm-10r.html** follows Sony's
