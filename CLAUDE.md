@@ -119,7 +119,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   re-cut RENAMES the slug. Timeline tiles are 84×84 cut by `build-timeline.py`. The Signage step tile is the
   Superbrite sign (`step-signage-v2`), not cards.
 - **A story card photo shows a GAME on a screen** when one exists (David rejected a three-LMD photo for that reason).
-- **Collection head objects** (`media/hub/`): the Donkey Kong cut-out is `donkey-kong-v2.webp` (12-23). In `dk-portrait` the
+- **Collection head objects** (`media/hub/`): the Donkey Kong cut-out is `donkey-kong-v3.webp` (12-23; v2 the same day clipped the shaded half of the right T-molding, because the edge was found by a white threshold: find a molding edge by its fall to the dark behind it, and look at every edge at 2x before shipping). In `dk-portrait` the
   white line and wood strip to the LEFT of the cabinet are the Mario Bros. cabinet beside it; Donkey Kong's own edge is the
   inner white line (it mirrors the right side). David: "you are capturing the cabinet to the left of it as well".
 - **Never crop a subject out to make a layout align.** Use `object-fit:contain` plates; frame a symmetrical object
