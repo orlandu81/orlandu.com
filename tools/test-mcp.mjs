@@ -10,6 +10,7 @@
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { readFileSync } from "node:fs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const require = createRequire(import.meta.url);
@@ -102,13 +103,13 @@ section("initialize, tools/list");
 {
   const { parsed } = await call("POST", rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "t", version: "0" } }));
   ok(parsed.result.protocolVersion === "2025-06-18", "initialize echoes a supported protocolVersion");
-  ok(parsed.result.serverInfo && parsed.result.serverInfo.name === "orlandu-arcade", "serverInfo.name");
+  ok(parsed.result.serverInfo && parsed.result.serverInfo.name === "com.orlandu/arcade", "serverInfo.name");
   ok(parsed.result.capabilities && parsed.result.capabilities.tools, "capabilities.tools present");
   ok(typeof parsed.result.instructions === "string" && !/san clemente/i.test(parsed.result.instructions), "instructions present, no city name");
 }
 {
   const { parsed } = await call("POST", rpc("initialize", { protocolVersion: "1999-01-01" }));
-  ok(parsed.result.protocolVersion === "2025-06-18", "unknown protocolVersion → server's latest");
+  ok(parsed.result.protocolVersion === "2025-11-25", "unknown protocolVersion → the newest version that has a handshake");
   const { parsed: p2 } = await call("POST", rpc("initialize"));
   ok(p2.result && p2.result.protocolVersion, "initialize with no params does not throw");
 }
@@ -118,7 +119,7 @@ let TOOLS;
   TOOLS = parsed.result.tools;
   ok(TOOLS.length === 9, "tools/list has 9 tools (got " + TOOLS.length + ")");
   const names = TOOLS.map(t => t.name).sort().join(",");
-  ok(names === "bkm_cards,console_video_out,list_orlandu_pages,plan_connection,playchoice_10_library,read_orlandu_page,registry_census,search_orlandu,sony_monitor_specs", "tool names: " + names);
+  ok(names === "bkm_cards,console_video_out,fetch,list_orlandu_pages,plan_connection,playchoice_10_library,registry_census,search,sony_monitor_specs", "tool names: " + names);
   for (const t of TOOLS) {
     ok(/^[a-z0-9_]+$/.test(t.name), t.name + " name is snake_case");
     ok(typeof t.description === "string" && t.description.length > 40, t.name + " has a description");
@@ -131,7 +132,7 @@ let TOOLS;
 }
 {
   const { parsed } = await call("POST", rpc("resources/list"));
-  ok(parsed.result && Array.isArray(parsed.result.resources), "resources/list → empty list, not an error");
+  ok(parsed.result && parsed.result.resources.length >= 70 && parsed.result.resources.every(r => r.uri && r.name && r.mimeType), "resources/list → every page and dataset");
   const { parsed: p } = await call("POST", rpc("prompts/list"));
   ok(p.result && Array.isArray(p.result.prompts), "prompts/list → empty list");
 }
@@ -208,10 +209,9 @@ section("read_orlandu_page");
 // ── list_orlandu_pages ──
 section("list_orlandu_pages");
 {
-  const r = await tool("list_orlandu_pages", {});
-  const lines = r.result.content[0].text.split("\n").filter(l => l.startsWith("- "));
-  ok(lines.length >= 45, "lists every page (" + lines.length + ")");
-  ok(lines.every(l => /https:\/\/www\.orlandu\.com\//.test(l)), "every line carries an absolute URL");
+  const r = await tool("list_orlandu_pages", {}), sc = r.result.structuredContent;
+  ok(sc.count >= 45 && sc.pages.length === sc.count, "lists every page (" + sc.count + ")");
+  ok(sc.pages.every(p => p.id && /^https:\/\/www\.orlandu\.com\//.test(p.url)), "every page carries an id and an absolute URL");
   const r2 = await tool("list_orlandu_pages", { junk: 1, more: [1, 2] });
   ok(r2.result && !r2.result.isError, "extra args ignored");
   const r3 = await tool("list_orlandu_pages");
@@ -236,9 +236,9 @@ function dsOk(r, label) {
   const one = dsOk(await tool("sony_monitor_specs", { model: "pvm-20l5" }), "sony_monitor_specs PVM-20L5");
   ok(one.count === 1 && one.rows[0].model === "PVM-20L5", "case-insensitive model filter → 1 row");
   const bvm = dsOk(await tool("sony_monitor_specs", { model: "BVM" }), "sony_monitor_specs BVM");
-  ok(bvm.count === 2, "'BVM' → 2 rows");
+  ok(bvm.count === 30, "'BVM' → the 30 BVM chassis (got " + bvm.count + ")");
   const none = dsOk(await tool("sony_monitor_specs", { model: "zzz" }), "sony_monitor_specs nonsense");
-  ok(none.count === 0, "nonsense filter → 0 rows, no error");
+  ok(none.count === 0 && /not one of/.test(none.note), "nonsense model → 0 rows and a note saying what that means");
   const num = dsOk(await tool("sony_monitor_specs", { model: 2950 }), "sony_monitor_specs numeric filter");
   ok(num.count === 1, "numeric filter is stringified (2950 → 1 row)");
   const hugeF = await tool("sony_monitor_specs", { model: "x".repeat(100000) });
@@ -257,6 +257,7 @@ function dsOk(r, label) {
   const gen = dsOk(await tool("console_video_out", { console: "genesis" }), "console_video_out genesis");
   ok(gen.count === 2, "'genesis' → 2 rows (Model 1 + CDX)");
   const nes = dsOk(await tool("console_video_out", { console: "NES" }), "console_video_out NES");
+  ok(nes.count === 1, "'NES' → the NES row only");
   // plan_connection
   {
     const r = await tool("plan_connection", { console: "Super Nintendo", monitor: "BVM-20E1U" });
@@ -284,7 +285,7 @@ function dsOk(r, label) {
     ok(pm.verdict === "mod" && pm.headline === "Works with an RGB mod" && pm.best.signal === "rgb15", "NES→2950Q is RGB with a mod, not as-is (got " + pm.verdict + " / " + pm.headline + ")");
     const pa = JSON.parse((await tool("plan_connection", { console: "TurboGrafx-16", monitor: "BVM-20E1U" })).result.content[0].text).plan;
     ok(pa.verdict === "adapter" && pa.headline === "Works with an RGB adapter" && pa.best.signal === "rgb15", "TG-16→20E1U is RGB through an adapter (got " + pa.verdict + " / " + pa.headline + ")");
-    ok(/EDFX AV Adapter/.test(pa.in_the_collection || "") && /no mod/.test(pa.in_the_collection || ""), "TG-16 in the collection: the EDFX AV Adapter, no mod");
+    ok(/EDFX AV Adapter/.test(pa.console_in_the_collection || "") && /no mod/.test(pa.console_in_the_collection || ""), "TG-16 in the collection: the EDFX AV Adapter, no mod");
     const p2 = JSON.parse((await tool("plan_connection", { console: "Nintendo 64", monitor: "LMD-940W" })).result.content[0].text).plan;
     ok(p2.verdict === "converter", "a converter verdict is unchanged by the console's mod");
     // Page and server share one planner: every pair, the MCP answer equals assets/connect-plan.js on data/connect.json
@@ -303,7 +304,6 @@ function dsOk(r, label) {
       ok(bad === 0 && asis > 0, "\"Works as-is\" only where the console path needs nothing (" + bad + " of " + asis + " wrong)");
     }
   }
-  ok(nes.count >= 1, "'NES' matches the NES row (substring also hits 'Genesis'? count=" + nes.count + ")");
 }
 {
   const all = dsOk(await tool("bkm_cards", {}), "bkm_cards (all)");
@@ -312,7 +312,7 @@ function dsOk(r, label) {
   const x = dsOk(await tool("bkm_cards", { query: "BKM-129X" }), "bkm_cards BKM-129X");
   ok(x.count >= 1 && x.rows.some(r => r.model === "BKM-129X"), "BKM-129X found by model");
   const l5 = dsOk(await tool("bkm_cards", { query: "PVM-20L5" }), "bkm_cards PVM-20L5");
-  ok(l5.count >= 1 && l5.rows.every(r => /20l5|l5/i.test(r.fits + " " + r.family)), "PVM-20L5 filter hits via Fits/family");
+  ok(l5.count === 5 && l5.rows.every(r => r.fits_chassis.includes("pvm-20l5")), "PVM-20L5 → its five documented cards (got " + l5.count + ")");
   const bvma = dsOk(await tool("bkm_cards", { query: "BVM-A" }), "bkm_cards BVM-A");
   const leak = bvma.rows.filter(r => /not bvm-a/i.test(r.fits));
   ok(bvma.count >= 1 && leak.length === 0, "'BVM-A' excludes rows whose Fits says 'not BVM-A' (leaked: " + leak.map(r => r.model).join(", ") + ")");
@@ -359,12 +359,109 @@ section("ids");
   const bad = await tool("registry_census", { model: "LMD-9050" });
   ok(bad.result && bad.result.isError && /not a Sony BVM or PVM chassis/.test(bad.result.content[0].text), "a non-catalog model → isError with the catalog pointer");
   globalThis.fetch = async () => { throw new Error("down"); };
-  const down = await tool("registry_census", {});
-  ok(down.result && down.result.isError && /did not answer/.test(down.result.content[0].text), "API down → isError, not a crash");
+  const kept = await tool("registry_census", {});
+  ok(kept.result && !kept.result.isError, "API down → the last good summary is still served");
+  const down = await tool("registry_census", { model: "PVM-14L2" });
+  ok(down.result && down.result.isError && /did not answer/.test(down.result.content[0].text), "API down with nothing kept → isError, not a crash");
   globalThis.fetch = async () => ({ json: async () => ({ ok: false, error: "db" }) });
   const db = await tool("registry_census", { model: "PVM-20L5" });
   ok(db.result && db.result.isError, "API error body → isError");
   globalThis.fetch = realFetch;
+}
+
+
+// ── what an agent actually asks (2026-12-22) ──
+// Each row is a real phrasing and what the answer must contain. Before version 2 most of these came back empty or wrong
+// (a card lookup for a BVM-D20F1U said there were none), so a miss here is a wrong answer shipped to somebody's assistant.
+section("agent questions");
+{
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async u => {
+    const m = new URL(String(u)).searchParams.get("model");
+    return { json: async () => (/ebay/.test(String(u)) ? { ok: true, items: { [String(u).match(/ids=(\d+)/)[1]]: { live: false } } } : m ? { ok: true, n: 0, entries: [], points: [] } : { ok: true, stats: {}, counts: [], latest: [], records: {} }) };
+  };
+  const S = "sony_monitor_specs", B = "bkm_cards", P = "plan_connection", V = "console_video_out";
+  const Q = [
+    [S, { model: "PVM-14M4U" }, /36 lb 13 oz/], [S, { model: "PVM-14M4E" }, /regional or sister badge of the PVM-14M4U/], [S, { model: "14M2" }, /M34KBE11X/], [S, { model: "Sony PVM 1954Q" }, /multistandard/],
+    [S, { size_in: 20, min_tv_lines: 800 }, /PVM-20M4U/], [S, { model: "BVM-L231" }, /does not mean it does not exist/], [S, { model: "BVM-D14F1U" }, /could not confirm/], [S, { model: "LMD-9050" }, /"count":1/],
+    [B, { query: "BVM-D20F1U" }, /BKM-48X/], [B, { query: "BVM-20E1U" }, /BKM-24N/], [B, { query: "BVM-D14H5U" }, /BKM-127W/], [B, { query: "14L5" }, /BKM-129X/], [B, { query: "PVM-9L3" }, /also name BKM-129X/],
+    [B, { query: "PVM-14M4U" }, /No BKM card in this table/], [B, { query: "SDI" }, /BKM-20D/], [B, { query: "129X" }, /BKM-129X/],
+    [P, { console: "Sega Genesis", monitor: "PVM-20L5" }, /Works as-is/], [P, { console: "Sony PlayStation 2", monitor: "LMD-9050" }, /Works/], [P, { console: "Super Nintendo Entertainment System", monitor: "20E1" }, /Works as-is/],
+    [P, { console: "SNES", monitor: "PVM-14M4U" }, /"signal":"rgb15".*not tested at the arcade/], [P, { console: "N64", monitor: "PVM-1354Q" }, /Works with an RGB mod/], [P, { console: "SNES", monitor: "PVM-14N5U" }, /"best":\{"signal":"svideo"/],
+    [P, { console: "Dreamcast", monitor: "BVM-A20F1U" }, /"card":"BKM-68X"/], [P, { console: "SNES", monitor: "PVM-20L2MD" }, /not documented here/], [P, { console: "SNES", monitor: "PVM-1390" }, /25-pin connector/],
+    [P, { console: "Wii U", monitor: "PVM-20L5" }, /Unknown console: Wii U/], [P, { console: "Xbox 360", monitor: "PVM-20L5" }, /Unknown console/], [P, { console: "SNES", monitor: "PVM-14" }, /Several match/],
+    [V, { console: "SNES" }, /Super Nintendo/], [V, { console: "Sega Saturn" }, /RGB \(native\)/], [V, { console: "Dreamcast" }, /VGA box/], [V, { console: "Atari Jaguar" }, /not a console this site covers/],
+    ["registry_census", { model: "BVM-20" }, /matches several models/], ["registry_census", { model: "PVM-14M4U" }, /says nothing about how many survive/],
+    ["playchoice_10_library", { title: "contra" }, /"count":1/], ["playchoice_10_library", { title: "zelda" }, /did not release it/],
+    ["search", { query: "how heavy is a BVM-D24E1WU" }, /"results":\[\{"id":"registry-bvm-d24e1wu"/], ["search", { query: "is a PVM-14M4U good for retro gaming" }, /"results":\[\{"id":"registry-pvm-14m4u"/],
+    ["search", { query: "what does TVL mean and does it matter" }, /glossary/], ["search", { query: "what does the U at the end of BVM-20E1U mean" }, /"results":\[\{"id":"sony-model-numbers"/], ["search", { query: "what is a pvm" }, /"results":\[\{"id":"glossary#pvm"/],
+    ["search", { query: "should I ship a CRT or pick it up" }, /"results":\[\{"id":"pvm-20l5-buying-guide"/], ["search", { query: "zqxjkvwpf" }, /"results":\[\],"match":"none"/],
+    ["fetch", { id: "registry-pvm-14m4u" }, /36 lb 13 oz/], ["fetch", { id: "https://www.orlandu.com/registry-bvm-d20f1u.html" }, /BKM-48X/], ["fetch", { id: "glossary#degauss" }, /stray magnetism/], ["fetch", { id: "forsale" }, /treat it as sold/],
+    ["fetch", { id: "pvm-20l5-buyers-guide" }, /Closest ids: pvm-20l5-buying-guide/], ["fetch", { id: "about", section: "nope" }, /has no section "nope"\. Sections:/], ["fetch", { id: "https://evil.example/pvm-vs-bvm.html" }, /No page matches/],
+  ];
+  for (const [n, a, re] of Q) { const r = await tool(n, a), t = r.result.content[0].text; ok(re.test(t), n + " " + JSON.stringify(a) + " → " + re + " (got " + t.slice(0, 140) + ")"); }
+  // every search result can be fetched by its id, and every fetched page rebuilds from its parts
+  const seen = new Set();
+  for (const q of ["pvm", "trinitron", "mario", "playchoice", "faq", "wanted topper", "gallery red tent", "registry bvm", "for sale", "saved games"]) for (const x of (await tool("search", { query: q, limit: 20 })).result.structuredContent.results) seen.add(x.id);
+  let badIds = []; for (const id of seen) { const r = await tool("fetch", { id }); if (r.result.isError || !r.result.structuredContent.text.trim()) badIds.push(id); }
+  ok(seen.size > 60 && !badIds.length, "all " + seen.size + " search ids fetch (" + badIds.join(", ") + ")");
+  let whole = "", at = 0, n = 0; do { const r = (await tool("fetch", { id: "ams-100-monograph", offset: at, max_chars: 30000 })).result.structuredContent; whole += r.text.replace(/\n\n\[Part of a longer page:[^\]]*\]$/, ""); at = r.metadata.next_offset; n++; } while (at && n < 20);
+  ok(n > 3 && whole === require(path.join(here, "..", "data", "pages.json")).find(p => p.slug === "ams-100-monograph").text, "a long page read by next_offset adds up to the whole page (" + n + " parts)");
+  // all 96 chassis: resolvable by every badge, plannable, and never an RGB "no" the catalog does not state
+  const M = require(path.join(here, "..", "lib", "monitors.js")); let lost = [], broke = [];
+  for (const m of M.CATALOG.models) {
+    for (const v of m.variants) { const r = M.resolve(v); if (!r.chassis || r.chassis.slug !== m.slug) lost.push(v); }
+    const p = (await tool(P, { console: "SNES", monitor: m.model })).result; if (p.isError || !p.structuredContent.plan.headline) { broke.push(m.model); continue; }
+    if ((m.specs || {}).rgb !== "No" && p.structuredContent.plan.options.some(o => o.signal === "rgb15" && o.status === "no")) broke.push(m.model + " RGB no");
+  }
+  ok(!lost.length, "every badge in the catalog resolves to its own chassis (" + lost.join(", ") + ")");
+  ok(!broke.length, "every chassis plans without a false no (" + broke.join(", ") + ")");
+  globalThis.fetch = realFetch;
+}
+
+// ── the tool list itself ──
+section("tool contract");
+{
+  for (const t of TOOLS) {
+    ok(t.title && t.annotations && t.annotations.readOnlyHint === true && t.annotations.destructiveHint === false && t.annotations.title, t.name + " carries a title and read-only annotations");
+    ok(t.outputSchema && t.outputSchema.type === "object" && t.description.length < 700, t.name + " has an output schema and a description under 700 characters");
+  }
+  ok(TOOLS[0].inputSchema.required.join() === "query" && TOOLS[1].inputSchema.required.join() === "id", "search takes query and fetch takes id (the ChatGPT deep-research contract)");
+  const { parsed } = await call("POST", rpc("initialize", { protocolVersion: "2025-11-25" })), S = parsed.result.serverInfo;
+  ok(parsed.result.protocolVersion === "2025-11-25" && parsed.result.instructions.length < 2048, "instructions fit the 2 KB some clients keep (" + parsed.result.instructions.length + ")");
+  const file = f => JSON.parse(readFileSync(path.join(here, "..", f), "utf8")), sj = file("server.json"), card = file(".well-known/mcp/server-card.json"), cat = file(".well-known/ai-catalog.json");
+  for (const k of ["name", "version", "title", "description", "websiteUrl"]) ok(sj[k] === S[k] && card[k] === S[k], k + " is the same in api/mcp.js, server.json and the server card");
+  ok(sj.description.length <= 100, "server.json description fits the MCP Registry's 100 characters");
+  const { parsed: g } = await call("GET", undefined);
+  ok(JSON.stringify(card.remotes[0].supportedProtocolVersions) === JSON.stringify(g.supportedVersions), "the server card lists the versions the server speaks");
+  ok(cat.entries[0].url === g.server_card && file("vercel.json").rewrites.some(r => "https://www.orlandu.com" + r.source === g.server_card), "the AI catalog points at the card and vercel.json serves it");
+}
+
+// ── protocol 2026-07-28: no handshake, version and method in _meta and headers ──
+section("protocol 2026-07-28");
+{
+  const V = "2026-07-28", K = "io.modelcontextprotocol/", meta = { [K + "protocolVersion"]: V, [K + "clientCapabilities"]: {} };
+  const modern = (method, params = {}, h = {}, m = meta) => call("POST", { jsonrpc: "2.0", id: 5, method, params: { ...params, ...(m ? { _meta: m } : {}) } }, { headers: { "mcp-protocol-version": V, "mcp-method": method, ...(params.name || params.uri ? { "mcp-name": params.name || params.uri } : {}), ...h } });
+  const d = await modern("server/discover"), R = d.parsed.result;
+  ok(d.res.code === 200 && R.supportedVersions[0] === V && R.capabilities.tools && R.resultType === "complete" && R.ttlMs > 0 && R.cacheScope === "public" && R._meta[K + "serverInfo"].name === "com.orlandu/arcade", "server/discover");
+  const l = await modern("tools/list"); ok(l.parsed.result.tools.length === 9 && l.parsed.result.resultType === "complete" && l.parsed.result.ttlMs > 0, "tools/list with cache hints");
+  const c = await modern("tools/call", { name: "bkm_cards", arguments: { query: "BKM-129X" } }); ok(c.parsed.result.resultType === "complete" && c.parsed.result.structuredContent.count === 1, "tools/call");
+  const b64 = await modern("tools/call", { name: "bkm_cards", arguments: {} }, { "mcp-name": "=?base64?" + Buffer.from("bkm_cards").toString("base64") + "?=" }); ok(b64.res.code === 200, "a Base64-wrapped Mcp-Name is decoded before it is compared");
+  const err = async (label, p, http, code) => { const x = await p; ok(x.res.code === http && x.parsed.error && x.parsed.error.code === code && x.parsed.id === 5, label + " → " + http + " / " + code + " (got " + x.res.code + " / " + JSON.stringify(x.parsed.error || x.parsed.result).slice(0, 90) + ")"); return x; };
+  await err("no _meta", modern("tools/list", {}, {}, null), 400, -32602);
+  await err("no clientCapabilities", modern("tools/list", {}, {}, { [K + "protocolVersion"]: V }), 400, -32602);
+  await err("header and body versions differ", modern("tools/list", {}, { "mcp-protocol-version": "2025-11-25" }), 400, -32020);
+  await err("wrong Mcp-Method", modern("tools/list", {}, { "mcp-method": "tools/call" }), 400, -32020);
+  await err("wrong Mcp-Name", modern("tools/call", { name: "search", arguments: {} }, { "mcp-name": "fetch" }), 400, -32020);
+  const u = await err("unknown version", modern("tools/list", {}, { "mcp-protocol-version": "2031-01-01" }, { ...meta, [K + "protocolVersion"]: "2031-01-01" }), 400, -32022);
+  ok(u.parsed.error.data.supported.includes(V) && u.parsed.error.data.requested === "2031-01-01", "the version error lists what is supported");
+  for (const m of ["initialize", "ping", "prompts/list", "logging/setLevel"]) await err(m + " is gone", modern(m), 404, -32601);
+  await err("unknown tool", modern("tools/call", { name: "nope" }), 200, -32602);
+  await err("unknown resource", modern("resources/read", { uri: "https://www.orlandu.com/nope.html" }), 200, -32602);
+  const rr = await modern("resources/read", { uri: "https://www.orlandu.com/pvm-vs-bvm.html" }); ok(rr.parsed.result.contents[0].mimeType === "text/markdown" && rr.parsed.result.ttlMs > 0, "resources/read a page");
+  const rd = await call("POST", rpc("resources/read", { uri: "https://www.orlandu.com/data/bkm-cards.json" })); ok(JSON.parse(rd.parsed.result.contents[0].text).rows.length === 34, "resources/read a dataset, older protocol");
+  const rl = await call("POST", rpc("resources/read", { uri: "https://www.orlandu.com/nope.html" })); ok(rl.parsed.error.code === -32002, "unknown resource keeps the old code for older clients");
+  const old = await call("POST", rpc("tools/list"), { headers: { "mcp-protocol-version": "2025-11-25" } }); ok(old.res.code === 200 && old.parsed.result.resultType === undefined, "a 2025-11-25 client is served as before");
 }
 
 console.log("\n" + checks + " checks, " + failures + " failed");

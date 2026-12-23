@@ -84,6 +84,8 @@ class MD(HTMLParser):
                 self._emit(f"\n\n[Photo: {alt}]\n\n")
         elif tag == "small":
             self._emit(" ")
+        elif tag == "sup":  # a footnote number: "[5]", so it can't fuse with the figure before it ("0.31 mm5")
+            self._emit(" [")
 
     def handle_endtag(self, tag):
         if not self.stack:
@@ -121,6 +123,8 @@ class MD(HTMLParser):
             self._emit("**")
         elif tag in ("em", "i") and not self.in_cell:
             self._emit("*")
+        elif tag == "sup":
+            self._emit("]")
 
     def handle_data(self, data):
         if self.skip:
@@ -215,7 +219,15 @@ def build():
         body = gallery_text() if u == "gallery.html" else page_text(src)
         if u == "gallery.html":
             body = "The gallery is lit, in-room photography of the machines and monitors. Captions:\n\n" + body
-        records.append({"url": url, "slug": u[:-5] if u != "index.html" else "home", "title": t, "description": d, "text": body})
+        rec = {"url": url, "slug": u[:-5] if u != "index.html" else "home", "title": t, "description": d, "text": body}
+        if u == "forsale.html":  # the eBay cards, so the MCP server can check them live before an agent quotes one
+            ls = []
+            for card in re.split(r'(?=<(?:a|div) class="card\b)', src)[1:]:
+                i = re.search(r"/itm/(\d{9,15})", card); h = re.search(r"<h3[^>]*>(.*?)</h3>", card, re.S)
+                if i and h and i.group(1) not in [x["ebay_id"] for x in ls]:
+                    ls.append({"title": html.unescape(re.sub(r"<[^>]+>", "", h.group(1))).strip(), "ebay_id": i.group(1)})
+            rec["listings"] = ls
+        records.append(rec)
         chunks.append(f"\n\n---\n\n# {t}\n\nURL: {url}\n\n{d}\n\n{body}")
 
     header = (

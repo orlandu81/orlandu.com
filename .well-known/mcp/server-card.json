@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.orlandu/arcade",
+  "version": "2.0.0",
+  "title": "Orlandu's Arcade",
+  "description": "Sony PVM and BVM monitors, BKM cards, console connections, PlayChoice-10 and orlandu.com's pages.",
+  "websiteUrl": "https://www.orlandu.com/mcp.html",
+  "icons": [
+    {
+      "src": "https://www.orlandu.com/assets/favicon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/orlandu81/orlandu.com",
+    "source": "github",
+    "subfolder": "api"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.orlandu.com/api/mcp",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ]
+    }
+  ]
+}

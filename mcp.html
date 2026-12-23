@@ -143,7 +143,7 @@
    "@id": "https://www.orlandu.com/mcp.html#api",
    "name": "Orlandu's Arcade MCP server",
    "url": "https://www.orlandu.com/api/mcp",
-   "description": "A read-only Model Context Protocol server (Streamable HTTP, no authentication) with nine tools: full-text search of orlandu.com, read a page as Markdown, list pages, Sony monitor specifications, the PlayChoice-10 library, Sony BKM option cards, console video-output paths, a console-to-monitor planner, and the Orlandu Registry census of surviving Sony BVM and PVM monitors.",
+   "description": "A read-only Model Context Protocol server (Streamable HTTP, no authentication) with nine tools: search orlandu.com, read a page as Markdown, list pages, specifications for 96 Sony PVM and BVM chassis, the Sony BKM option cards that fit each one, a console-to-monitor connection planner, console video-output paths, the PlayChoice-10 library, and the Orlandu Registry census of surviving Sony BVM and PVM monitors.",
    "documentation": "https://www.orlandu.com/mcp.html",
    "termsOfService": "https://www.orlandu.com/mcp.html#the-rules",
    "provider": {
@@ -180,19 +180,31 @@
 
   <section>
     <h2 class="sec">The MCP server</h2>
-    <p>Endpoint <code>https://www.orlandu.com/api/mcp</code> — Streamable HTTP transport, read-only, no authentication. Nine tools:</p>
+    <p>Endpoint <code>https://www.orlandu.com/api/mcp</code> — Streamable HTTP, read-only, no authentication. Nine tools:</p>
     <ul>
-      <li><code>search_orlandu</code> — full-text search over every page, card, glossary term and gallery caption</li>
-      <li><code>read_orlandu_page</code> — one page as Markdown</li>
-      <li><code>list_orlandu_pages</code> — every page with its description</li>
-      <li><code>sony_monitor_specs</code> — the fleet spec table, filterable by model</li>
-      <li><code>playchoice_10_library</code> — the fifty-two PlayChoice-10 games, each with its board photo</li>
-      <li><code>bkm_cards</code> — every Sony BKM option card and which monitor it fits</li>
-      <li><code>console_video_out</code> — how each console reaches the glass</li>
-      <li><code>plan_connection</code> — any console to any monitor in the fleet: the chain, the rules, the verdict</li>
+      <li><code>search</code> — a plain question or a few words, answered with the pages, cards, glossary terms and photos that match</li>
+      <li><code>fetch</code> — one page as Markdown, whole, by section or in parts</li>
+      <li><code>sony_monitor_specs</code> — ninety-six PVM and BVM chassis, found by any of their regional badges: TV lines, tube, inputs, weight, production years and how well each date is sourced</li>
+      <li><code>bkm_cards</code> — name a monitor and get every Sony BKM card documented to fit it, or name a card and get its monitors</li>
+      <li><code>plan_connection</code> — eighteen consoles to any of those monitors, or an LMD here: the chain, the rules, the verdict</li>
       <li><code>registry_census</code> — the <a href="registry.html">Orlandu Registry</a>, live: survivors per model, the records, and any model's registered entries with their masked serials</li>
+      <li><code>console_video_out</code> — how each console here reaches the glass</li>
+      <li><code>playchoice_10_library</code> — the fifty-two PlayChoice-10 games, each with its board photo</li>
+      <li><code>list_orlandu_pages</code> — every page with its description</li>
     </ul>
-    <p>It answers from the published pages only, and it is rebuilt with every update to the site.</p>
+    <p>Every page and dataset is also there as an MCP resource, at its own web address.</p>
+  </section>
+
+  <section>
+    <h2 class="sec">What an agent can count on</h2>
+    <ul>
+      <li><strong>A gap is called a gap.</strong> When this site doesn't document something, the answer says so. It never hands back an empty list that reads like a no.</li>
+      <li><strong>Every answer has an address.</strong> Results carry the page they came from, and specs name the Sony document or collector source behind them.</li>
+      <li><strong>Tested and inferred are kept apart.</strong> A connection plan says whether the monitor stands in this arcade or was worked out from the catalog.</li>
+      <li><strong>Live where it matters.</strong> Registry entries are read as you ask, and eBay listings are checked before the For Sale page is quoted.</li>
+      <li><strong>Current and backward compatible.</strong> It speaks the 2026-07-28 protocol and the four before it, and earlier tool names still work.</li>
+    </ul>
+    <p>It answers from the published site only, and it is rebuilt with every update.</p>
   </section>
 
   <section>
@@ -201,19 +213,21 @@
     <pre class="mono" tabindex="0">claude mcp add --transport http orlandu https://www.orlandu.com/api/mcp</pre>
     <p>In Cursor, add it to <code>mcp.json</code>:</p>
     <pre class="mono" tabindex="0">{ "mcpServers": { "orlandu": { "url": "https://www.orlandu.com/api/mcp" } } }</pre>
-    <p>In Claude it goes in as a custom connector with that URL; ChatGPT and most other assistants that accept a remote MCP server take the same URL. Then ask: <em>"Which Sony monitors at Orlandu's Arcade take BKM cards, and which cards are fitted?"</em> · <em>"What does the PVM-20L5 buying guide say about shipping?"</em> · <em>"Read the PVM vs. BVM piece and tell me which one I want for a Super Nintendo."</em> · <em>"How many BVM-20E1Us are in the Orlandu Registry, and what hours do they show?"</em></p>
+    <p>In Claude it goes in as a custom connector with that URL; ChatGPT and most other assistants that accept a remote MCP server take the same URL. Then ask: <em>"Someone near me is selling a PVM-14M4U. What is it, and how would I hook up a Super Nintendo?"</em> · <em>"Which BKM cards fit a BVM-D20F1U?"</em> · <em>"What does the PVM-20L5 buying guide say about shipping?"</em> · <em>"How many BVM-20E1Us are in the Orlandu Registry, and what hours do they show?"</em></p>
+    <p>Software that looks for servers by itself can start at <a href=".well-known/ai-catalog.json">the site's AI catalog</a>, which points to the server card. The server is also in the public MCP Registry as <code>com.orlandu/arcade</code>.</p>
   </section>
 
   <section>
     <h2 class="sec">The datasets</h2>
-    <p>Six tables from the site as open data, CC BY 4.0 — use them, credit Orlandu's Arcade.</p>
+    <p>Seven tables from the site as open data, CC BY 4.0 — use them, credit Orlandu's Arcade.</p>
     <div class="tablewrap dsets" tabindex="0">
     <table class="spec">
       <thead><tr><th scope="col">Dataset</th><th scope="col">What's in it</th><th scope="col">Files</th></tr></thead>
       <tbody>
         <tr><th scope="row">Sony monitor specs</th><td>Eight models, fourteen columns: display, size, resolution, formats, inputs, option slots, weight, dimensions, era — the <a href="monitors.html#specs">fleet table</a></td><td><a href="data/sony-monitor-specs.json">JSON</a> · <a href="data/sony-monitor-specs.csv">CSV</a></td></tr>
+        <tr><th scope="row">Sony BVM and PVM catalog</th><td>Ninety-six chassis and their regional badges: size, TV lines, tube, inputs, production years, with the confidence and sources for each — <a href="registry-models.html">every model</a></td><td><a href="data/registry-models.json">JSON</a></td></tr>
         <tr><th scope="row">PlayChoice-10 library</th><td>The fifty-two games Nintendo released, each with a photo of its original board — <a href="playchoice-10.html">the cart wall</a></td><td><a href="data/playchoice-10-library.json">JSON</a> · <a href="data/playchoice-10-library.csv">CSV</a></td></tr>
-        <tr><th scope="row">Sony BKM cards</th><td>Thirty-four option cards and controllers across the BVM-D, E/F/G, A and LCD-era lines: what each does, which chassis it fits, the Sony source — <a href="bkm-cards.html">the reference</a></td><td><a href="data/bkm-cards.json">JSON</a> · <a href="data/bkm-cards.csv">CSV</a></td></tr>
+        <tr><th scope="row">Sony BKM cards</th><td>Thirty-four option cards and controllers across the BVM-D, E/F/G, A and LCD-era lines: what each does, which chassis it fits (in words and as a list), the Sony source — <a href="bkm-cards.html">the reference</a></td><td><a href="data/bkm-cards.json">JSON</a> · <a href="data/bkm-cards.csv">CSV</a></td></tr>
         <tr><th scope="row">Console video out</th><td>Eleven consoles: the modification, the video output, the chain to the monitor — <a href="consoles.html#mods">the console table</a></td><td><a href="data/console-video-out.json">JSON</a> · <a href="data/console-video-out.csv">CSV</a></td></tr>
         <tr><th scope="row">The Orlandu Registry</th><td>Every monitor registered by its owner, live: model, masked serial, plate date, hours, condition, note, where it came from and what it cost, with a link to each entry — <a href="registry.html">the census</a>. Serials stay masked and emails never leave the server.</td><td><a href="api/registry?export=json">JSON</a> · <a href="api/registry?export=csv">CSV</a></td></tr>
         <tr><th scope="row">Will it connect? rules</th><td>Eighteen consoles, eight monitors, seven signal types: what each console puts out and how, what each monitor accepts and through which card, and the cable chain per signal — <a href="will-it-connect.html">the planner</a></td><td><a href="data/connect.json">JSON</a></td></tr>
@@ -226,6 +240,11 @@
   <section>
     <h2 class="sec">The rules</h2>
     <p>Read-only, free, and rate-limited only by courtesy: one assistant reading a few pages is the use this was built for; a crawler should take <a href="llms-full.txt">llms-full.txt</a> instead. The text and photography are © Orlandu's Arcade, and quoting with attribution is welcome. The arcade is a private collection in a home, not a venue — and the server will tell your assistant the same.</p>
+  </section>
+
+  <section>
+    <h2 class="sec">Privacy</h2>
+    <p>The server has no accounts, no keys and no cookies. It doesn't log or store the questions it is asked. Vercel, which hosts the site, keeps the routine technical logs any web host keeps. Registry answers show what owners chose to publish: serials stay masked, and emails never leave the server. Questions or a wrong answer to report: <a href="mailto:orlandusarcade@gmail.com">orlandusarcade@gmail.com</a>.</p>
   </section>
 
   <p style="margin-top:1.2rem"><a class="btn cy" href="about.html">About the arcade →</a> &nbsp; <a class="btn" href="glossary.html">The glossary →</a> &nbsp; <a class="btn" href="stories.html">Stories →</a></p>

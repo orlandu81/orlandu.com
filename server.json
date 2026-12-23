@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.orlandu/arcade",
   "title": "Orlandu's Arcade",
-  "description": "Read-only tools for orlandu.com: site search, pages, Sony PVM/BVM specs, PlayChoice-10 library.",
-  "version": "1.0.0",
+  "description": "Sony PVM and BVM monitors, BKM cards, console connections, PlayChoice-10 and orlandu.com's pages.",
+  "version": "2.0.0",
   "websiteUrl": "https://www.orlandu.com/mcp.html",
   "repository": {
     "url": "https://github.com/orlandu81/orlandu.com",

@@ -1,0 +1,14 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Orlandu's Arcade"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:orlandu.com:mcp:arcade",
+      "displayName": "Orlandu's Arcade",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.orlandu.com/api/mcp/server-card"
+    }
+  ]
+}

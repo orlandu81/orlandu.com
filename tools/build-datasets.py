@@ -35,7 +35,7 @@ def table_rows(src, table_id):
 def write(name, meta, rows, fields):
     (root / f"data/{name}.json").write_text(json.dumps({**meta, "license": LICENSE, "credit": CREDIT, "rows": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
     buf = io.StringIO(); w = csv.DictWriter(buf, fieldnames=fields, lineterminator="\n"); w.writeheader()
-    for r in rows: w.writerow({k: r.get(k, "") for k in fields})
+    for r in rows: w.writerow({k: " ".join(v) if isinstance(v := r.get(k, ""), list) else v for k in fields})
     (root / f"data/{name}.csv").write_text(buf.getvalue(), encoding="utf-8")
     print(f"data/{name}: {len(rows)} rows")
 
@@ -93,10 +93,44 @@ for tid, fam in FAM.items():
         name = re.search(r"<small>(.*?)</small>", cells[0], re.S)
         brows.append({"model": text(re.sub(r"<small>.*?</small>", "", cells[0], flags=re.S)), "family": fam, "sony_name": text(name.group(1)) if name else "", "function": text(re.sub(r"<sup>.*?</sup>", "", cells[1])), "fits": text(cells[2]), "sources": "; ".join(srcs)})
 assert len(brows) >= 30, len(brows)
+# fits_chassis: the Fits column spelled out as registry chassis slugs (data/registry-models.json), so "which cards fit a
+# BVM-D20F1U?" is a lookup instead of a text match ("Same family" and "D20F1" never matched it; 2026-12-22). Only what the
+# Fits text states: anything it calls undocumented, vague or unsourced is left out. Keyed by the exact text, so an edit to
+# the page's Fits cell stops the build until this table is read again.
+EFG = "bvm-20e1u bvm-14e1u bvm-14e5u bvm-20f1u bvm-14f1u bvm-14f5u bvm-20g1u bvm-14g1u bvm-14g5u".split()
+EF, DBIG = EFG[:6], "bvm-d20f1u bvm-d24e1wu bvm-d32e1wu".split()
+DSML, L5, L2 = "bvm-d14h1u bvm-d14h5u bvm-d9h1u bvm-d9h5u".split(), "pvm-20l5 pvm-14l5".split(), "pvm-20l2 pvm-14l2 pvm-9l2".split()
+BVMA = "bvm-a14f5u bvm-a20f1u bvm-a24e1wu bvm-a32e1wu".split()
+FITS = {
+    "BVM-E, F and G; BVM-D20F1, D24E1W, D32E1W": EFG + DBIG,
+    "BVM-20E1/14E1/14E5, 20F1/14F1/14F5, 20G1/14G1/14G5, D32E1W, D24E1W, D20F1": EFG + DBIG,
+    "Same family": EFG + DBIG,
+    "BVM-D32E1W, D24E1W, D20F1 per Sony; an E/F fit is not documented": DBIG,
+    "BVM-D32E1W, D24E1W, D20F1 per Sony; ConsoleMods lists it for the 20E1U without a source": DBIG,
+    "BVM-D14H1/D14H5/D9H1/D9H5; PVM-20L5/14L5; PVM-20L2/14L2/9L2": DSML + L5 + L2,
+    "BVM-D14/D9 per Sony; not listed in the L5 or L2 brochures": DSML,
+    "BVM-D14/D9 (supplied as standard); PVM-20L5/14L5; PVM-20L2/14L2/9L2 (the 9L2 needs it for any component input)": DSML + L5 + L2,
+    "BVM-D14/D9; PVM-20L5/14L5": DSML + L5,
+    "PVM-20L5/14L5; PVM-20L2/14L2/9L2": L5 + L2,
+    "PVM-L5; PVM-L2": L5 + L2,
+    "PVM-L2 per Sony; an L5 or D fit is not documented": L2,
+    "All four BVM-A models": BVMA,
+    "BVM-E/F and BVM-D; not BVM-A": EF + DBIG + DSML,
+    "BVM-D and earlier": DBIG + DSML,
+    "BVM-A": BVMA,
+    "LMD-51 series per Sony": [], "LMD-51 series; the later OLED and LCD BVMs and LMDs": [],
+    "LMD-51 series per Sony; dealers list it for BVM-L and PVM-L": [], "LMD-30 and LMD-10 series per Sony": [],
+}
+ONLY = {"BKM-30E14 / 30E20": ["bvm-a14f5u", "bvm-a20f1u"]}  # rack rails: the 14- and 20-inch BVM-A only
+slugs = {m["slug"] for m in json.loads((root / "data/registry-models.json").read_text(encoding="utf-8"))["models"]}
+for r in brows:
+    assert r["fits"] in FITS, f'{r["model"]}: new Fits text, add it to FITS in build-datasets.py: {r["fits"]!r}'
+    r["fits_chassis"] = ONLY.get(r["model"], FITS[r["fits"]])
+    assert set(r["fits_chassis"]) <= slugs, r["model"]
 write("bkm-cards", {
     "dataset": "Sony BKM option cards — model, function, compatible monitors",
     "description": "Every Sony BKM option card documented for the CRT-era BVM-D, BVM-E/F/G, BVM-A, PVM-L5 and PVM-L2 monitors, plus the LCD-era boards and the controllers: Sony's name for the card, what it does, which chassis it fits, and the Sony document each row rests on.",
-    "source": SITE + "bkm-cards.html"}, brows, ["model", "family", "sony_name", "function", "fits", "sources"])
+    "source": SITE + "bkm-cards.html"}, brows, ["model", "family", "sony_name", "function", "fits", "fits_chassis", "sources"])
 
 # ── Search index as JSON (for api/mcp.js) ──
 js = (root / "assets/search-index.js").read_text(encoding="utf-8")

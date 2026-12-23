@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Search-quality evaluation: runs tools/search-battery.json against BOTH search paths —
-// (a) the MCP tool search_orlandu (api/mcp.js over data/search-index.json) and
+// (a) the MCP tool search (api/mcp.js over data/search-index.json) and
 // (b) the header search dialog's ranking, replicated line-for-line from assets/site.js over
 //     assets/search-index.js (the browser runs this code; the copy below must stay in step).
 // Prints top-1 / top-3 hit rates per category and every miss. `--json out.json` dumps details.
@@ -33,9 +33,8 @@ const headerSearch = (INDEX, input) => {
 // ── (a) the MCP tool ──
 async function mcpSearch(q) {
   const r = { h: {}, setHeader() {}, status(c) { this.c = c; return this; }, json(o) { this.b = JSON.stringify(o); }, send(s) { this.b = s; }, end() {} };
-  await handler({ method: "POST", body: { jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "search_orlandu", arguments: { query: q, limit: 12 } } } }, r);
-  const text = JSON.parse(r.b).result.content[0].text;
-  return [...text.matchAll(/^\s+(https:\/\/www\.orlandu\.com\/\S*)$/gm)].map(x => x[1]);
+  await handler({ method: "POST", body: { jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "search", arguments: { query: q, limit: 12 } } } }, r);
+  return JSON.parse(r.b).result.structuredContent.results.map(x => x.url);
 }
 
 const page = u => {
@@ -69,7 +68,7 @@ function table(key) {
   lines.push(`  ${"ALL".padEnd(16)} n=${String(all.n).padStart(3)}  top1 ${pct(all.t1, all.n)}  top3 ${pct(all.t3, all.n)}`);
   return lines.join("\n");
 }
-console.log("MCP search_orlandu\n" + table("mcp"));
+console.log("MCP search\n" + table("mcp"));
 console.log("\nHeader search (site.js)\n" + table("hdr"));
 if (showMisses) {
   for (const key of ["mcp", "hdr"]) {

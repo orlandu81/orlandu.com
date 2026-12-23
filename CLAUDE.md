@@ -316,7 +316,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 
 ## 8. Generated content, search and the AI channel
 
-- **Site search:** the header dialog and the MCP `search_orlandu` share ONE ranking — `search()` in `api/mcp.js` and
+- **Site search:** the header dialog and the MCP server share ONE ranking — `search()` in `api/mcp.js` and
   the `/* search-score:start … end */` block in `assets/site.js`. Change both or neither. Index weights: profiles /
   guides / tools / hubs 10, other pages 6, glossary 5, cards 4, FAQ 3, photos 2, registry model pages −10, Wanted cards
   that link a registry page −14, playchoice-10-ranked −16, playchoice-10-story −4, nes-number-ones −10 (so a wall or
@@ -325,9 +325,24 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **Feed:** `feed.xml` + `feed.json` from the Latest ledger and every `a.card.linked` on stories.html.
 - **llms.txt** is hand-kept (add new pages); llms-full.txt + `data/pages.json` are generated. **Datasets** under
   `data/` are CC BY 4.0 (prose and photos stay ©); each owning page carries a Dataset node.
-- **`api/mcp.js`** — read-only MCP server, nine tools; mcp.html and llms.txt state the counts. Published in the MCP
-  Registry as `com.orlandu/arcade` (key `mcp-registry-key.pem` in the connected folder, never in the repo).
-  Wikidata: Sony AMS-100 is Q141689973. Never add prompt-injection text for assistants.
+- **`api/mcp.js`** — read-only MCP server, version 2 (12-22), nine tools; mcp.html and llms.txt state the counts. Ledger:
+  `claude/mcp-server-v2-2026-12-22.md`. **An empty answer must never read as "no":** an unknown name is an error that lists the
+  known ones, and a known thing with nothing documented says "not stated". `search` / `fetch` replaced `search_orlandu` /
+  `read_orlandu_page` (still answered, unlisted) because ChatGPT's deep research calls those two names. Monitor lookups (any badge
+  of the 96 chassis, cards per chassis, planner inputs for monitors he doesn't own) live in `lib/monitors.js`; it states only what
+  the catalog and the BKM page state. `search` adds to the shared ranking on the MCP side only: question words dropped and voted
+  in, a "what is X" glossary lead, a page lead for a named chassis, loose matching when nothing has every word.
+- **Two protocol eras on one endpoint:** 2026-07-28 (no handshake; `_meta` + `Mcp-*` headers; `server/discover`) and 2025-11-25
+  back to 2024-11-05. Check a protocol change with the official suite: `npx @modelcontextprotocol/conformance server --url … --scenario
+  server-stateless --spec-version 2026-07-28` (its misses that name `test_*` tools or `prompts/list` don't apply here).
+- **Name, version, description** match in `api/mcp.js`, `server.json` and `.well-known/mcp/server-card.json` (test-mcp checks).
+  `.well-known/ai-catalog.json` points at `/api/mcp/server-card` (a vercel.json rewrite). Bump the version when a tool changes, then
+  republish `server.json` to the MCP Registry as `com.orlandu/arcade`
+  (key `mcp-registry-key.pem` in the connected folder, never in the repo).
+- **bkm-cards.json `fits_chassis`** comes from the `FITS` table in build-datasets.py, keyed by the exact Fits text: editing a Fits
+  cell on the page stops the build until that table is updated. pages.json carries the eBay ids of forsale.html's cards, so `fetch`
+  can check them live.
+- Wikidata: Sony AMS-100 is Q141689973. Never add prompt-injection text for assistants.
 - **will-it-connect.html:** rules in `data/connect.json` AND an inline `var DATA` copy — paste the JSON back after
   editing. **through-the-mask.html** models each tube from Sony's figures. **bkm-10r.html** follows Sony's
   BVM-14E5/14F5 Operation Manual. **sony-model-numbers.html:** no specific model numbers in the H1; G-tube pitch is

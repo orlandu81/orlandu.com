@@ -1,5 +1,8 @@
 {
  "dataset": "Sony BVM and PVM model catalog — The Orlandu Registry",
+ "source": "https://www.orlandu.com/registry-models.html",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "credit": "Orlandu's Arcade (https://www.orlandu.com)",
  "compiled": "2026-10-23",
  "era_confidence_key": {
   "high": "Sony press release, dealer bulletin or brochure date",
