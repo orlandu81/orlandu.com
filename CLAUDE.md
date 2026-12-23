@@ -165,7 +165,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   Big Blue (12-23, David: the page was "clunky, too many photos or something") is laid out differently, by a
   page-scoped style: a lone portrait sits beside its text (`div.beside` > `.btext` + `.bfig`, `.flip` puts the figure
   on the left; DOM order is the phone order), groups are `.grid.c2.pair` / `.grid.c3.trio` (3:2 contain plates, two
-  across on phones). No photo was removed. The other profiles still use the full-width plate; he asked for Big Blue only.
+  across on phones). The Champion Edition night shot came off the page at his word (gallery only now). The other profiles still use the full-width plate; he asked for Big Blue only.
 - **Work logs** (`ul.worklog`) come from `vault.html` on David's device, not from asking him; skip trivial repairs.
 - **Grids.** `.grid.c2`/`.c3` are auto-fill. A block with a FIXED number of cards adds `n2`/`n3`/`n4`/`n5` so no row
   ends with a hole — change the class when the count changes. **Cascade trap:** the "Review eleven" block near the end
