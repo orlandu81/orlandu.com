@@ -2461,9 +2461,9 @@ That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there w
 
 Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks.
 
-***Attract mode***
-
 Most of the time, but not always: the cabinet is not tied to one game. What is actually inside it is a **Darksoft CPS-2 multi** housed in a **Jasen's Customs** case, not a single-game board. Original CPS-2 boards came region-locked and battery-backed, and when that battery died the board suicided and took the game with it. The Darksoft kit sidesteps the whole problem: one board, no suicide battery to fear, and the entire CPS-2 library selectable from a menu. So Marvel vs. Capcom is what tends to be up on the screen, but Street Fighter Alpha, Vampire Savior, Progear and the rest of the catalog are one reboot away.
+
+***Attract mode***
 
 A second multi shares the cabinet: a Darksoft CPS-1.5 on a two-way JAMMA switcher, which adds Capcom’s CPS-1 library, Street Fighter II and Final Fight included. How both boards reach one Q-Sound amp → (https://www.orlandu.com/big-blue-q-sound-mixer.html)
 
@@ -2501,11 +2501,11 @@ Everything that has been done to it since it arrived.
 
 ## The work
 
-It did not arrive looking like the machine at the top of this page. It turned up shrink-wrapped on the garage floor, plastic still on, the way big cabinets travel when someone wants them to survive the trip. Everything below happened after that photo.
-
 [Photo: The Big Blue cabinet wrapped in plastic stretch film, standing on the garage floor the day it was delivered]
 
 ***Delivery day** — still wrapped, before a single panel came off*
+
+It did not arrive looking like the machine at the top of this page. It turned up shrink-wrapped on the garage floor, plastic still on, the way big cabinets travel when someone wants them to survive the trip. Everything below happened after that photo.
 
 Every cabinet in this arcade gets worked on rather than just parked, and Big Blue has had the most attention of any of the uprights. It started where every honest restoration starts — with the power supply. The cabinet's switching supply was fully rebuilt and the voltages trimmed to spec, because nothing else in a cab can be trusted until the rails are clean. Sagging voltage is the ghost behind half the faults people chase for weeks.
 
