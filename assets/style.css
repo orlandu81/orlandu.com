@@ -1060,7 +1060,7 @@ header.site.storyopen nav.main .sdroplink::before{transform:translateY(.1rem) ro
   header.site.compact nav.main .sdroplink::after{left:.5rem;right:.5rem;bottom:.22rem}
   /* The accent colors are nth-of-type on nav.main>a. Stories left that list, so the ones after it are restated:
      Projects (2), Gallery (3), For Sale, Wanted, Registry, About. Each word keeps its own color. */
-  nav.main>a:nth-of-type(2){--nacc:#ff8a00}nav.main>a:nth-of-type(3){--nacc:#5ee9ff}nav.main>a:nth-of-type(4){--nacc:#ffb0e0}nav.main>a:nth-of-type(5){--nacc:#5ee9ff}nav.main>a:nth-of-type(6){--nacc:#ffd400}nav.main>a:nth-of-type(7){--nacc:#ff2d00}
+  nav.main>a:nth-of-type(2){--nacc:#ff8a00}nav.main>a:nth-of-type(3){--nacc:#6ea8ff}nav.main>a:nth-of-type(4){--nacc:#ffb0e0}nav.main>a:nth-of-type(5){--nacc:#ffd400}nav.main>a:nth-of-type(6){--nacc:#5ee9ff}nav.main>a:nth-of-type(7){--nacc:#ff2d00}
   .storypanel{position:absolute;z-index:99;top:100%;left:0;min-width:16.5rem;margin-top:.55rem;padding:.45rem;display:flex;flex-direction:column;
     background:var(--bg2);border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.55);
     visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s}
@@ -1138,3 +1138,91 @@ main.hub .kr h2.sec::before{content:none!important}
 p>.btn{margin-bottom:.45rem}
 /* Gallery on a phone (12-21): two columns of photos; the caption waits in the lightbox */
 @media(max-width:560px){#wall{columns:2}#wall .shot:not(:has(video)) figcaption{display:none}#wall .shot:has(video) figcaption{font-size:.82rem}}
+
+/* ══ Style round 12-22 (thirteen changes; ledger in claude/style-review-13-ideas-2026-12-22.md) ══ */
+/* Reading text: one weight up (500) and a brighter gray than --dim, which stays for labels and chrome. */
+:root{--read:#bcbcd2}
+body{font-weight:500}
+p.lede,.card p,figcaption,.shot figcaption,.worklog li,.note,dl.glance dd,.ledger .card p{color:var(--read)}
+b,strong{font-weight:700}
+
+/* Section colors: a story takes its section's color for the kicker, headings and contents rail. Monitor stories stay cyan. */
+main.reading.s-arcade{--acc:#ff8a00}
+main.reading.s-saved{--acc:#9effa0}
+main.reading .kicker,main.reading h2.sec{color:var(--acc,var(--cyan))}
+main.reading .toc a.on{color:var(--acc,var(--cyan));border-left-color:var(--acc,var(--cyan))}
+
+/* The logo's brush stroke under a hub title. */
+.pagehead h1.page{margin-bottom:.15rem}
+.pagehead h1.page::after{content:"";display:block;width:min(23rem,72%);height:1.5rem;margin:.1rem 0 .35rem -.35rem;background:url("brush-stroke-v1.svg") left center/100% 100% no-repeat}
+
+/* One real object in the header of each collection page, standing on the grid floor. From 1120 px (below that it would touch the intro). */
+.pagehead .hubobj{display:none}
+@media(min-width:1120px){
+  .pagehead .hubobj{display:block;position:absolute;z-index:1;right:3.5rem;bottom:1.5rem;width:auto;height:17rem;max-height:calc(100% - 2.6rem);filter:drop-shadow(0 14px 18px rgba(0,0,0,.75)) drop-shadow(0 0 34px color-mix(in srgb,var(--acc) 30%,transparent))}
+  .pagehead{min-height:20rem}
+  .pagehead .hub-pc10-board{height:auto;width:25rem;bottom:4.2rem}
+  .pagehead .hub-snes{height:13.5rem;bottom:2rem}
+  .pagehead .hub-topper-smb3{height:12.5rem;bottom:3rem}
+  .pagehead .hub-guide-alttp{transform:rotate(3deg);border-radius:3px;height:15.5rem;bottom:2.4rem}
+  .pagehead .hub-top-aurora{height:15rem;bottom:1.8rem}
+}
+@media(min-width:1340px){.pagehead .hubobj{right:7rem}}
+
+/* A story opens with its cover photo, under the title and never behind it. */
+figure.opener{margin:0 0 2rem;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+figure.opener img{width:100%;aspect-ratio:1200/514;object-fit:cover}
+figure.opener figcaption{padding:.6rem .8rem;font-size:.95rem}
+main.reading:has(>figure.opener)>p.lede{margin-bottom:1.5rem}
+
+/* Monitor profiles: the spec tiles as a status page on the tube, after the INPUT readout on the home page. */
+.specs.osdm,.phero .prail .specs.osdm{display:block;background:#04070a;border:1px solid #1f5c36;border-radius:4px;padding:1rem 1.1rem .9rem;box-shadow:inset 0 0 40px rgba(12,58,31,.5)}
+.specs.osdm::before{content:"STATUS";display:block;font-family:var(--pixel);font-size:.62rem;letter-spacing:.1em;color:#fff;margin-bottom:.75rem}
+.phero .prail .specs.osdm>div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;background:none;border:0;border-radius:0;padding:.3rem 0}
+.phero .prail .specs.osdm .sl,.phero .prail .specs.osdm .sv{font-family:var(--pixel);font-weight:400;font-size:.6rem;letter-spacing:.05em;line-height:1.6;margin:0;text-transform:uppercase}
+.specs.osdm .sl{color:var(--ink)}
+.phero .prail .specs.osdm .sv{color:#41e07a;text-align:right}
+
+/* Wanted: a board of names, not a wall of boxes. Same cards in the markup, so search and the "I have one" links are untouched. */
+.board{border-top:1px solid var(--line)}
+.board .card{display:grid;grid-template-columns:15rem minmax(0,1fr) auto;gap:.15rem 1.6rem;align-items:baseline;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:.95rem .2rem;overflow:visible}
+.board .card:hover{transform:none;box-shadow:none;border-color:var(--line);background:rgba(255,212,0,.035)}
+.board .card h3{font-size:1.12rem;margin:0;grid-column:1;grid-row:1}
+.board .card .badge{display:none}
+.board .card>p{grid-column:2;margin:0!important}
+.board .card>p:last-child{grid-column:3;grid-row:1}
+.board .card>p:last-child a{font-family:var(--pixel);font-size:.6rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:var(--fire3);white-space:nowrap;display:inline-block;padding:.5rem 0}
+.board .card>p:last-child a:hover{color:var(--cyan)}
+.board.names .card>p:not(:last-child){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.board.names .card{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.board.names .card>p:last-child{grid-column:2}
+@media(min-width:760px){.board.names{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}.board.names.three{grid-template-columns:repeat(3,1fr);column-gap:2.2rem}}
+@media(max-width:759px){
+  .board .card{grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1rem}
+  .board .card>p{grid-column:1/-1}
+  .board .card>p:last-child{grid-column:2}
+}
+
+/* Photo rows: a lone portrait sits centered on a full-width plate; a lone landscape runs the column; two share a row. Nothing is cropped. */
+.shotpair{display:grid;gap:1rem;margin:1rem 0 .4rem}
+.shotpair .shot{margin:0;display:flex;flex-direction:column}
+.shotpair .shot img{aspect-ratio:4/3;object-fit:contain;background:#07070d}
+@media(min-width:760px){.shotpair{grid-template-columns:1fr 1fr}}
+@media(min-width:561px){
+  .pbody figure.shot[style*="max-width"],main.reading section figure.shot[style*="max-width"]{max-width:none!important;background:radial-gradient(ellipse 70% 80% at 50% 45%,#1c1c2e,#0c0c16)}
+  .pbody figure.shot[style*="max-width"]:not(.run)>img,main.reading section figure.shot[style*="max-width"]:not(.run)>img{width:auto;max-width:min(100%,420px);margin:0 auto}
+  .pbody figure.shot[style*="max-width"] figcaption,main.reading section figure.shot[style*="max-width"] figcaption{background:var(--panel)}
+}
+
+/* Footer: the page closes the way the home page opens. */
+footer.site{position:relative;overflow:hidden}
+.fsign{position:relative;display:block;height:13rem;overflow:hidden;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(255,138,0,.17),rgba(122,60,255,.1) 45%,transparent 75%)}
+.fsign::before{content:"";position:absolute;left:-25%;right:-25%;bottom:0;height:56%;background:repeating-linear-gradient(90deg,rgba(94,233,255,.3) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(94,233,255,.3) 0 1px,transparent 1px 30px);transform:perspective(300px) rotateX(60deg);transform-origin:bottom center;-webkit-mask-image:linear-gradient(transparent,#000 60%);mask-image:linear-gradient(transparent,#000 60%)}
+footer.site .fsign{display:block;padding:0}
+.fsign img{position:relative;width:min(21rem,72%);height:auto;margin:2.1rem auto 0;filter:drop-shadow(0 6px 22px rgba(255,138,0,.28))}
+.fbars{height:8px;display:flex;opacity:.55}
+.fbars b{flex:1;background:#c0c0c0}
+.fbars b:nth-child(2){background:#c0c000}.fbars b:nth-child(3){background:#00c0c0}.fbars b:nth-child(4){background:#00c000}.fbars b:nth-child(5){background:#c000c0}.fbars b:nth-child(6){background:#c00000}.fbars b:nth-child(7){background:#0000c0}
+.footwrap .links{margin-inline:auto;justify-content:center}
+@media(max-width:560px){.fsign{height:10rem}.fsign img{margin-top:1.8rem}}
+@media print{.pagehead .hubobj,.pagehead h1.page::after{display:none}}

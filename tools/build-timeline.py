@@ -87,14 +87,16 @@ for it in LANE_OF: byyear[it[1]].append(it)
 years = sorted(byyear)
 
 def small(thumb):
-    """The cards show 84x84 (object-fit:cover). Serve a 252px center-square copy (3x) instead
-    of the 800px thumb; it keeps the source's ?v so a re-cut source re-cuts this too."""
+    """Phones show 84x84, the centered desktop line 150x112 (both object-fit:cover). One 450 px wide copy serves
+    both: 4:3 for a landscape source, square for a portrait one. It keeps the source's ?v. media/timeline is cached
+    for a year, so a change of size or crop needs a new suffix (now -w)."""
     from PIL import Image
     path, _, q = thumb.partition("?")
-    out = "media/timeline/" + path.rsplit("/", 1)[1]
+    out = "media/timeline/" + path.rsplit("/", 1)[1].replace(".webp", "-w.webp")
     im = Image.open(root / path).convert("RGB")
-    w, h = im.size; s = min(w, h)
-    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((252, 252), Image.LANCZOS)
+    w, h = im.size
+    cw, ch = (min(w, h * 4 // 3), min(h, w * 3 // 4)) if w > h else (min(w, h),) * 2
+    im = im.crop(((w - cw) // 2, (h - ch) // 2, (w - cw) // 2 + cw, (h - ch) // 2 + ch)).resize((450, round(450 * ch / cw)), Image.LANCZOS)
     (root / "media/timeline").mkdir(exist_ok=True)
     im.save(root / out, "WEBP", quality=82, method=6)
     return out + ("?" + q if q else "")
@@ -110,12 +112,12 @@ def card(it):
 
 spine = ""
 prev = None
-for y in years:
+for k, y in enumerate(years):
     if prev is not None and y - prev >= 3:
         n = y - prev - 1
         spine += f'<div class="gap" aria-hidden="true"><span>{n} quiet years</span></div>'
     items = sorted(byyear[y], key=lambda x: (["coinop", "consoles", "monitors"].index(LANE_OF[x][1]), RELEASED.get(x[0], (99, 0))[:2], x[0]))
-    spine += (f'<section class="yr" id="y{y}"><div class="ymark"><b>{y}</b></div>'
+    spine += (f'<section class="yr {"rt-side" if k % 2 else "lf-side"}" id="y{y}"><div class="ymark"><b>{y}</b></div>'
               f'<div class="ycards">{"".join(card(i) for i in items)}</div></section>')
     prev = y
 
@@ -140,7 +142,7 @@ page = f"""<!DOCTYPE html>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="preload" href="assets/fonts/orbitron-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/rajdhani-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/rajdhani-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#0a0a12">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Orlandu's Arcade">
@@ -184,6 +186,22 @@ page = f"""<!DOCTYPE html>
   .yr.empty,.gap.hidden{{display:none}}
   @media(max-width:560px){{.spine{{padding-left:4.4rem}}.spine::before{{left:1.5rem}}.ymark{{left:-4.4rem;width:3.4rem}}.ymark b{{min-width:0;font-size:.8rem;padding:.3rem .4rem}}.gap::before{{left:-2.7rem}}.tc{{width:100%}}}}
   @media(prefers-reduced-motion:reduce){{.tc{{transition:none}}}}
+  /* Desktop (12-22): the line runs down the middle and the years take turns on either side of it. The filter script re-deals the sides. */
+  @media(min-width:1000px){{
+    .spine{{padding:0 0 2.6rem}}
+    .spine::before{{left:calc(50% - 1px)}}
+    .yr{{padding:0;margin:0 0 -2.4rem;min-height:8.4rem}}
+    .ymark{{left:50%;width:5rem;margin-left:-2.5rem;top:2.4rem;z-index:1}}
+    .ycards{{flex-direction:column;width:calc(50% - 3.6rem)}}
+    .yr.rt-side .ycards{{margin-left:auto}}
+    .tc{{width:100%;grid-template-columns:150px 1fr;column-gap:1.2rem;padding:.6rem}}
+    .tc img,.tc .tph{{width:150px;height:112px}}
+    .tc .tn{{font-size:1.3rem;align-self:end}}
+    .tc .tk{{font-size:.82rem;align-self:start}}
+    .gap{{text-align:center;margin:3.6rem 0 1.2rem;z-index:1}}
+    .gap span{{margin:0;padding:.2rem .8rem}}
+    .gap::before{{display:none}}
+  }}
 </style>
 <script type="application/ld+json">
 {{
@@ -245,7 +263,12 @@ page = f"""<!DOCTYPE html>
     if (k === 'all') sp.removeAttribute('data-show'); else sp.setAttribute('data-show', k);
     // hide years with nothing left in them, and gaps that now sit between two hidden years
     var yrs = Array.prototype.slice.call(sp.querySelectorAll('.yr'));
-    yrs.forEach(function(y){{ y.classList.toggle('empty', k !== 'all' && !y.querySelector('.tc.' + k)); }});
+    var n = 0;
+    yrs.forEach(function(y){{
+      var off = k !== 'all' && !y.querySelector('.tc.' + k);
+      y.classList.toggle('empty', off);
+      if (!off){{ y.classList.toggle('rt-side', n % 2 === 1); y.classList.toggle('lf-side', n % 2 === 0); n++; }}
+    }});
     Array.prototype.forEach.call(sp.querySelectorAll('.gap'), function(g){{
       var n = g.nextElementSibling, p = g.previousElementSibling;
       g.classList.toggle('hidden', (n && n.classList.contains('empty')) || (p && p.classList.contains('empty')));

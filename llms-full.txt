@@ -462,7 +462,7 @@ The cube. Twenty-nine inches of Super Trinitron, 115 pounds, and the largest of 
 
 ***In the fleet** — PVM production*
 
- FamilyPVMSize29"Resolution600 TVLEra1994–c.2000 Monitor Profile
+ FamilyPVMSize29"Resolution600 TVLEra1994–c.2000 Sony · 1994
 
 # Sony PVM-2950Q
 
@@ -536,7 +536,7 @@ The king of PVMs. The last and best of Sony's production line, multiscan from 24
 
 ***In the fleet** — PVM production (top of line)*
 
- FamilyPVM (top of line)Size20"Resolution800 TVLEra2002–c.2007 Monitor Profile
+ FamilyPVM (top of line)Size20"Resolution800 TVLEra2002–c.2007 Sony · 2002
 
 # Sony PVM-20L5
 
@@ -593,7 +593,7 @@ The grail. One thousand TV lines at twenty inches in 4:3 — a number Sony hit o
 
 ***In the fleet** — BVM broadcast, E/F series — highest-resolution grade*
 
- FamilyBVMSize20"Resolution1000 TVLEra1996–c.2001 Monitor Profile
+ FamilyBVMSize20"Resolution1000 TVLEra1996–c.2001 Sony · 1996
 
 # Sony BVM-20E1U
 
@@ -655,7 +655,7 @@ The finale. Sony's last CRT generation in fourteen inches — master grade, two 
 
 ***In the fleet** — BVM-A broadcast, final CRT generation*
 
- FamilyBVM-ASize14"Resolution800 TVLEra2006–c.2009 Monitor Profile
+ FamilyBVM-ASize14"Resolution800 TVLEra2006–c.2009 Sony · 2006
 
 # Sony BVM-A14F5U
 
@@ -712,7 +712,7 @@ Mission control. Four LMD models, eleven units, one job: keep every signal hones
 
 ***In the fleet** — the confidence layer behind the tubes*
 
- FamilySony LMDModelsFourUnitsElevenPanels8.4" and 9" LCD Monitor Profile
+ FamilySony LMDModelsFourUnitsElevenPanels8.4" and 9" LCD Sony · 2005
 
 # The LMD Wall
 
@@ -1058,7 +1058,7 @@ The Nintendo 64, Nintendo’s 1996 cartridge console, fitted with an RGB upgrade
 
 ***On the shelf** — NUS-001*
 
- MakerNintendoModelNUS-001Year1996VideoRGB (modded) Console Profile
+ MakerNintendoModelNUS-001Year1996VideoRGB (modded) Nintendo · 1996
 
 # Nintendo 64
 
@@ -1116,7 +1116,7 @@ A cobalt Game Boy Advance SP, Nintendo’s 2003 clamshell, upgraded from its fro
 
 ***On the shelf** — Cobalt*
 
- MakerNintendoColorCobaltYear2003ScreenIPS (upgraded) Console Profile
+ MakerNintendoColorCobaltYear2003ScreenIPS (upgraded) Nintendo · 2003
 
 # Game Boy Advance SP — Cobalt
 
@@ -1190,7 +1190,7 @@ The Sega Genesis CDX (MK-4121), a Genesis and Sega CD in one 1994 unit, serviced
 
 ***On the shelf** — MK-4121*
 
- MakerSegaModelMK-4121Year1994VideoRGB (native) Console Profile
+ MakerSegaModelMK-4121Year1994VideoRGB (native) Sega · 1994
 
 # Genesis CDX
 
@@ -1245,7 +1245,7 @@ The NEC PC Engine Duo-R, the 1993 Japanese HuCard and CD-ROM² console, fitted w
 
 ***On the shelf** — Duo-R, Japan*
 
- MakerNECRegionJapanYear1993VideoRGB (modded) Console Profile
+ MakerNECRegionJapanYear1993VideoRGB (modded) NEC · 1993
 
 # PC Engine Duo-R
 
@@ -1300,7 +1300,7 @@ The slimline Sony PlayStation 2 from 2004, running games from a MemCard Pro 2 wi
 
 ***On the shelf** — Slimline*
 
- MakerSonyModelSlimlineYear2004VideoComponent Console Profile
+ MakerSonyModelSlimlineYear2004VideoComponent Sony · 2004
 
 # PlayStation 2 Slim
 
@@ -2441,7 +2441,7 @@ The Dynamo showcase cabinet at Orlandu's Arcade — rebuilt power supply, repair
 
 ***Big Blue** — marquee lit, attract mode running, the VS. UniSystem alongside*
 
- CabinetDynamo Gen 1 Year1992 BoardDarksoft CPS-2 + CPS-1.5 On screenMarvel vs. Capcom Machine Profile
+ CabinetDynamo Gen 1 Year1992 BoardDarksoft CPS-2 + CPS-1.5 On screenMarvel vs. Capcom Dynamo · 1992
 
 # Big Blue
 
@@ -3263,7 +3263,7 @@ Nintendo's dedicated VS. UniSystem at Orlandu's Arcade, running VS. Super Mario 
 
 ***The UniSystem** — dedicated cabinet, marquee lit*
 
- CabinetVS. UniSystem, dedicated Year1984 SwitcherVS. Interchanger On screenVS. Super Mario Bros. Machine Profile
+ CabinetVS. UniSystem, dedicated Year1984 SwitcherVS. Interchanger On screenVS. Super Mario Bros. Nintendo · 1984
 
 # VS. UniSystem
 
@@ -3370,7 +3370,7 @@ Nintendo's 1981 Donkey Kong arcade cabinet at Orlandu's Arcade — the blue plyw
 
 ***The side** — original art on blue plywood*
 
- Machine Profile
+ Nintendo · 1981
 
 # Donkey Kong
 
@@ -3425,7 +3425,7 @@ Nintendo's 1983 Mario Bros. arcade cabinet at Orlandu's Arcade — the two-playe
 
 ***The widebody** — one wide panel, two players*
 
- CabinetNintendo widebody Year1983 PlayersTwo, simultaneous MonitorHorizontal Machine Profile
+ CabinetNintendo widebody Year1983 PlayersTwo, simultaneous MonitorHorizontal Nintendo · 1983
 
 # Mario Bros. Widebody
 
@@ -3497,7 +3497,7 @@ Williams' 1993 Indiana Jones: The Pinball Adventure at Orlandu's Arcade — the 
 
 ***The widebody** — backbox lit, in the pinball row*
 
- MakerWilliams Year1993 CabinetWidebody SoundDCS Machine Profile
+ MakerWilliams Year1993 CabinetWidebody SoundDCS Williams · 1993
 
 # Indiana Jones
 
@@ -3572,7 +3572,7 @@ Scott Danesi's Total Nuclear Annihilation at Orlandu's Arcade — Spooky Pinball
 
 ***The machine** — with the full topper set: mushroom cloud, warning beacon, synthwave sunset*
 
- MakerSpooky Pinball Year2017 DesignerScott Danesi DesignSingle level Machine Profile
+ MakerSpooky Pinball Year2017 DesignerScott Danesi DesignSingle level Spooky Pinball · 2017
 
 # Total Nuclear Annihilation
 
@@ -3713,7 +3713,7 @@ Spooky Pinball's Rick and Morty Blood Sucker Edition at Orlandu's Arcade — bou
 
 ***Blood Sucker Edition** — the limited run, backbox lit*
 
- MakerSpooky Pinball Year2020 EditionBlood Sucker OwnershipNew in box, home use only Machine Profile
+ MakerSpooky Pinball Year2020 EditionBlood Sucker OwnershipNew in box, home use only Spooky Pinball · 2020
 
 # Rick and Morty
 
@@ -5116,6 +5116,8 @@ Did You Know?
 
 Two Sony audio monitors, built to do the same job in the same kind of room, more than a decade apart. Stack one on the other and the entire history of broadcast engineering is sitting on your bench.
 
+[Photo: A Sony AMS-100 audio monitor speaker stacked on the older, larger AMS-3]
+
 Every rack of video monitors needs a way to hear what it is looking at. In a studio or a machine room that job goes to an audio monitor speaker — a self-powered box that takes the audio riding alongside the picture and lets an engineer hear whether it is there, whether it is clipping, and which channel is which. Sony made them for decades. Two of them live here, and they could hardly be less alike.
 
 The **AMS-100** is the modern one, and the one that actually works in the rack in the garage. It is slim, light, and unmistakably digital: SDI in, digital audio in, plug-in option cards, a remote port on the back, bar-graph level meters and a keypad on the front. It is designed to disappear into a rack and be driven by something else.
@@ -5497,6 +5499,8 @@ How-To
 # How to Connect a Retro Console to a Sony PVM or BVM
 
 A PVM has no SCART socket, no HDMI, and no interest in making this easy. Here is what actually plugs into what — the cable, the switcher, the four BNCs — and the one box you do not need.
+
+[Photo: Two Sony professional monitors side by side running Paper Mario and Super Mario World]
 
 Every article about professional monitors, this site's included, spends its time on why. This one is the how, written from a setup that runs eight consoles into fifteen Sony monitors with no scaler anywhere in the path. Nothing in it is exotic. The whole trick is four cables and one switch.
 
@@ -6905,6 +6909,8 @@ Field Guide
 
 Sony never published how many broadcast monitors it built, or when. What it did do was fasten a plate to the back of every one. Between that plate, the badge on the front and, on a BVM, a counter kept inside the monitor, a Sony will tell you most of its own history.
 
+[Photo: The rear plate of a Sony PVM-2950Q beside the status screen of a BVM-A14F5U]
+
 ## Three numbers, three questions
 
 A Sony professional monitor carries three numbers worth reading, and each one answers a different question.
@@ -6982,6 +6988,8 @@ Field Guide
 
 The best screens ever pointed at a video game are still out there — in estate garages, station clean-outs, university surplus auctions, and the back row of a thrift store's electronics shelf, priced like old TVs by people who think that's what they are. Telling a professional monitor from a heavy consumer set takes about five minutes to learn. Here are the five minutes.
 
+[Photo: A Sony broadcast monitor filling the frame with a role-playing game town, its control panels on both sides]
+
 ## Read the badge first
 
 A consumer set shouts TRINITRON across its face. A professional monitor states a model number, in small type, and lets you do the math: PVM-2030, BVM-14F5U, LMD-9050 (https://www.orlandu.com/lmd-wall.html). The letters are the family — **PVM** for Professional Video Monitor, **BVM** for Broadcast Video Monitor, **LMD** for the flat-panel generation that followed — and the leading digits are usually the tube size. A PVM-20L5 (https://www.orlandu.com/pvm-20l5.html) is a twenty-inch; a BVM-14F5U is a fourteen.
@@ -7058,6 +7066,8 @@ Buyer's Guide
 # What to Check Before You Buy a PVM-20L5
 
 Ask around the hobby long enough and the same monitor keeps coming back. Here is what actually matters when you are standing in front of one — and what to do about the fact that you probably should not ship it.
+
+[Photo: Super Mario Sunshine on the screen of a Sony PVM-20L5]
 
 The PVM-20L5 (https://www.orlandu.com/pvm-20l5.html) arrived at the end of Sony's production-monitor line with three decades of Trinitron lessons folded into it, and the reputation it earned has not faded. The case for it is not nostalgia. It is range. This is a true multiscan chassis, locking anything from about 15 to 45 kHz: a Super Nintendo at 240p, a DVD player at 480p, a broadcast feed at 1080i — same glass, same effortless lock, no option card required. At 800 TV lines on a fine-pitch HR Trinitron tube with SMPTE-C phosphors, the picture is broadcast-honest. One monitor that speaks every era of video fluently is a rare thing, and it is why this one plays the bridge in this collection.
  15–45 kHzScan range800 TV linesHR Trinitron, SMPTE-C68 lbA two-person lift
@@ -7195,6 +7205,10 @@ Did You Know?
 
 The VS. UniSystem runs VS. Super Mario Bros. — and if you think that's the game you mastered on your NES, the machine would like a word.
 
+[Photo: VS. Super Mario Bros. on the screen of a Nintendo VS. UniSystem]
+
+***The real thing** — VS. Super Mario Bros. on the dedicated UniSystem. The cabinet → (https://www.orlandu.com/vs-unisystem.html)*
+
 In March 1986, only months after Super Mario Bros. conquered living rooms, Nintendo brought Mario back to the arcades on its VS. System hardware. At a glance, VS. Super Mario Bros. looks identical to the NES game — same physics, same music, same World 1-1 opening. That resemblance was the trap. Nintendo knew that a game you could finish on one quarter doesn't earn its keep in an arcade, so under the familiar surface they quietly rebuilt the game to fight back.
 
 The changes start small and get mean. The hidden 1-Up Mushrooms in worlds 2-1, 4-1, 6-1, and 8-1? Gone entirely — and the ones that remain only appear if you've collected enough coins in the preceding levels. The famous infinite-lives turtle trick on the staircase? Patched, decades before "patch" was a word players knew: the Koopas and Buzzy Beetles on those stairs were swapped for Goombas, which can't be bounced. Even the Minus World glitch was partly bricked over. Extra lives now cost 100 to 250 coins on a new three-digit counter, and operators could set the machine to start you with two lives instead of three.
@@ -7202,10 +7216,6 @@ The changes start small and get mean. The hidden 1-Up Mushrooms in worlds 2-1, 4
 Then there are the levels themselves. Many of the easier NES stages were swapped out for crueler variants — 2-2, for instance, becomes the notoriously tricky 7-2 layout. More enemies, more bottomless pits, fewer and less generous power-up blocks throughout. And six levels in VS. Super Mario Bros. were entirely new — designs that players outside Japan wouldn't see again until they surfaced in Super Mario Bros.: The Lost Levels, the Japanese Super Mario Bros. 2 that Nintendo of America famously deemed too hard for release. American arcade-goers in 1986 were playtesting The Lost Levels and didn't know it.
 
 One more tell that you're on the arcade version: the Super Player's table. The NES game kept no permanent record of your greatness — VS. Super Mario Bros. keeps a top-ten board with initials and the world each run reached. Which brings us to this particular machine:
-
-[Photo: The VS. Super Mario Bros. title screen running on the Nintendo UniSystem cabinet, control panel below]
-
-***The real thing** — VS. Super Mario Bros. on the dedicated UniSystem. The cabinet → (https://www.orlandu.com/vs-unisystem.html)*
 
 [Photo: VS. Super Mario Bros. Super Player's high score table, all ten entries initialed DK, all reaching world 8-4]
 

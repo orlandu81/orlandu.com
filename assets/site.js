@@ -197,8 +197,9 @@
   const footer = document.querySelector("footer.site");
   if (footer){
     footer.innerHTML =
+      '<a class="fsign" href="/" aria-label="Orlandu’s Arcade, home"><img src="assets/logo-wordmark-hero-v4.webp" alt="" width="1080" height="425" loading="lazy" decoding="async"></a>' +
+      '<div class="fbars" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>' +
       '<div class="footwrap">' +
-        '<img src="assets/mascot-foot.webp" alt="Orlandu’s Arcade mascot" width="176" height="216" loading="lazy" decoding="async">' +
         '<div class="links">' +
           '<a href="about.html">About</a>' +
           '<a href="about.html#contact">Contact</a>' +
@@ -544,6 +545,9 @@
     if (val === applied) return;          // avoid restarting the animation needlessly
     applied = val;
     span.style.animationDuration = val;
+    // Start with the first words already on screen: skip the blank lead-in (the 100 % left padding) on the first pass.
+    const lead = parseFloat(getComputedStyle(span).paddingLeft) || 0;
+    span.style.animationDelay = "-" + Math.max(0, (lead - 20) / (w / dur)).toFixed(2) + "s";
   }
 
   setSpeed();

@@ -54,7 +54,7 @@ def head(fn, title, og_title, desc, kicker_kind, extra_ld="", robots="index,foll
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="preload" href="assets/fonts/orbitron-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/rajdhani-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/rajdhani-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#0a0a12">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Orlandu's Arcade">

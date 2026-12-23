@@ -78,7 +78,9 @@ for p in sorted(root.glob("*.html")):
     body_html = re.sub(r'<section id="related"[^>]*>.*?</section>', "", body_html, flags=re.S)  # the "While you're here" row is navigation, not the page (2026-10-28)
     kick = re.search(r'class="kicker"[^>]*>(.*?)</', body_html, re.S)
     kicker = text(kick.group(1)) if kick else ""
-    kind = KIND.get(p.name) or ("Registry" if p.name.startswith("registry-") else "Machine" if re.search(r'class="kicker"[^>]*>\s*Machine Profile', body_html) else kicker or "Page")
+    dk = re.search(r'class="kicker" data-kind="([^"]+)"', body_html)  # profiles print maker and year; the kind they are lives in data-kind
+    if dk: kicker = dk.group(1)
+    kind = KIND.get(p.name) or ("Registry" if p.name.startswith("registry-") else "Machine" if kicker == "Machine Profile" else kicker or "Page")
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", body_html, re.S)
     h1t = text(h1.group(1)) if h1 else title
     lede = re.search(r'<p class="lede"[^>]*>(.*?)</p>', body_html, re.S)

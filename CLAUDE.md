@@ -171,6 +171,16 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - Phones (12-21): spinning tops, guide shelf and In memoriam are two across at ≤560 px; the "#" copy-link beside
   headings is hidden at ≤640 px; monitors.html#scale swaps to a two-row drawing (`svg.scale.ph`, same builder). The
   signage walls stay one across (two across was offered 12-09 and not chosen).
+- **Style round (12-22), thirteen changes; ledger `claude/style-review-13-ideas-2026-12-22.md`, CSS block "Style round 12-22" at the end of style.css:**
+  body text is Rajdhani 500 (every head preloads the 500 file) in `--read`; `--dim` is for labels. Section colors: a story's `<main>` carries
+  `reading s-arcade` (orange) or `reading s-saved` (green, every Saved Games story); monitor stories stay plain `reading` (cyan). Nav lines match
+  page accents: Gallery blue #6ea8ff, Wanted yellow, Registry cyan. Collection page heads hold one cut-out object, `img.hubobj` from `media/hub/`
+  (from 1120 px). `.pagehead h1.page::after` is the brush stroke (`assets/brush-stroke-v1.svg`). A story opens with `figure.opener` (its story thumb,
+  between lede and text, NEVER with words over it) unless it already shows a photo on the first screen; **pvm-vs-bvm owes one, and ghostbusters and
+  nes-top-loader owe their maker-and-year kicker, at the January pass.** Profile kickers print maker and year; the kind lives in `data-kind` (the search index reads it).
+  Monitor spec tiles are `.specs.osdm` (green status page). Wanted uses `.board` (`.names` for plain titles) around the same `.card` markup.
+  A lone portrait in a story or profile sits on a full-width plate (CSS, by its inline max-width); a lone landscape takes `class="shot run"`.
+  The footer opens with `.fsign` (wordmark, grid floor, SMPTE bars). The home ticker starts mid-loop through a negative `animation-delay`. The timeline's line is centered from 1000 px and its filter script re-deals the sides.
 - `#contact` on about.html is five cards across from 1000 px; its h3s wrap (`overflow-wrap:anywhere`, and the email
   has a `<wbr>` before the @) — the address used to be cut off at 1280.
 - **Section ids:** `#wall` is taken by style.css. The sitewide search input is `id="q"`; the magazine filter is
