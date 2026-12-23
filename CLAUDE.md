@@ -31,7 +31,7 @@ python3 tools/stamp-assets.py        # ?v=<hash> on every style.css / site.js / 
 python3 tools/update-lastmod.py      # sitemap <lastmod> = the Pacific day each page's <main> last changed
 python3 tools/build-static-footer.py # after any footer/NAV change in site.js, and after build-registry-pages
 node tools/test-mcp.mjs              # must print "0 failed"
-node tools/eval-search.mjs           # 986 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
+node tools/eval-search.mjs           # 990 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
 ```
 
 - Generators that write pages (registry builder, timeline, the magazine `build_page.py` scripts) emit bare asset
@@ -367,7 +367,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   cut "perfection") — `vscard-<slug>-cut.webp`, edges traced on the card and straightened in one resample, corners
   masked to the card's own shape, camera tone untouched, diagonal mark + 42 px corner mark. Kit:
   `_pending-deploy\vs-card-cut-2026-11-27.zip`; doc `claude/vs-card-wall-recut-2026-11-27.md` (per-card notes).
-- Spinning tops (60 tiles, 1200 px by design) and the guide shelf have their own docs
+- Spinning tops (64 tiles, 1200 px by design) and the guide shelf have their own docs
   (`claude/spinning-top-wall.md`; project notes on the guide shelf).
 
 ## 11. Stories, home page and other features
