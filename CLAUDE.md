@@ -80,6 +80,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   `BLOB_READ_WRITE_TOKEN`, optional `REGISTRY_ADMIN_SECRET`.
 - **Never delete** `7984e193fb220a08e3d0a7abd9711dcd.txt` (IndexNow key), `BingSiteAuth.xml`, or the MCP-registry TXT
   record at the apex. `ebay-callback.html` and `tesla-callback.html` are noindex utility pages, not part of the site.
+  `favicon.ico` at the root (12-22, built from `assets/favicon-512.png`, 16 to 64 px) is what Claude's connector directory and
+  other tools ask for by that fixed name; the pages' own `<link rel="icon">` PNGs don't cover it. Keep it.
 - IndexNow: GET `https://api.indexnow.org/indexnow?url=<urlencoded>&key=7984e193fb220a08e3d0a7abd9711dcd` from a
   www.orlandu.com page in the browser pane (`fetch(..., {mode:'no-cors'})`). Google ignores IndexNow; use Search
   Console's Request Indexing (recipe and quota in the project notes on SEO).
