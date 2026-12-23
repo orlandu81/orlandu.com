@@ -1044,6 +1044,8 @@ main.hub .card.sale>p:last-child{margin-top:auto!important;padding-top:.9rem}
 @media(max-width:860px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.specs .sv{overflow-wrap:anywhere}}
 /* Tablet row: the logo and nav words give up a little so nine words, the logo and the search icon share one row from 761 px. */
 @media(min-width:761px) and (max-width:900px){header.site .navwrap{flex-wrap:nowrap;gap:.45rem;padding-left:.8rem;padding-right:.8rem}header.site .navlogo img{height:32px}nav.main{flex-wrap:nowrap;margin-left:auto}nav.main a,.collbtn{font-size:.58rem;padding:.42rem .34rem;letter-spacing:.03em}header.site .sbtn{margin-left:0}}
+/* The same row after scrolling: the compact header's larger words outgrew a 761 to 900 px window (2 px sideways scroll, logo squeezed to nothing), so it keeps the tablet sizes there. */
+@media(min-width:761px) and (max-width:900px){header.site.compact .navwrap{gap:.45rem;padding-left:.8rem;padding-right:.8rem}header.site.compact nav.main a,header.site.compact .collbtn{font-size:.58rem;padding:.42rem .34rem;letter-spacing:.03em}header.site.compact .navlogo{flex:none}}
 /* A link inside a table cell was told apart from its neighbors by color alone (axe: 1.18:1). */
 table.spec:not(.models) td a{text-decoration:underline;text-decoration-color:var(--cyan-dim);text-underline-offset:.16em}
 

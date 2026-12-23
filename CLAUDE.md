@@ -128,6 +128,7 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   from the cut cards. Ten cards (big-blue, donkey-kong, ghostbusters, indiana-jones, mario-bros, orlandu-100,
   orlandu-50-games, rick-and-morty, tna, vs-unisystem) carry no wordmark by design. Build a new card with the v3
   PNG, and rename on any change (scrapers cache by URL).
+- **Header at 761 to 900 px:** the scrolled (`header.site.compact`) row keeps the tablet word sizes; without that it ran 2 px wide and squeezed the logo out (fixed 12-22). After any nav change, test the row both at the top AND scrolled.
 - **Home hero** is DRAWN in style.css (Trinitron grille, vignette, SMPTE bar strip, horizon line through the vertical
   center of the wordmark at 40 %, stars, scanline sweep). Extras in index.html: a PVM readout once per session, a round
   DEGAUSS button (4.6 s, 5 s cooldown), INSERT COIN → PRESS START to a random coin-op profile. The nav carries a 2 px
