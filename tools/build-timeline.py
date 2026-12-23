@@ -23,7 +23,7 @@ COINOP = [
 CONSOLES = [
     # thumb None = no photograph yet; the card shows a lettered tile instead (tph)
     ("NES Front Loader", 1985, "media/thumbs/consoles-nes-frontloader-dk.webp", "consoles.html"),
-    ("Game Boy", 1989, "media/thumbs/consoles-gameboy-dmg-dk.webp", "consoles.html"),
+    ("Game Boy", 1989, "media/thumbs/consoles-gameboy-dmg-v2-dk.webp", "consoles.html"),
     ("Genesis Model 1", 1989, "media/thumbs/consoles-genesis-model1-dk.webp", "consoles.html"),
     ("TurboGrafx-16", 1989, "media/thumbs/consoles-tg16-dk.webp", "consoles.html"),
     ("Turbo Express", 1990, "media/thumbs/consoles-turbo-express-dk.webp", "consoles.html"),
@@ -37,7 +37,7 @@ CONSOLES = [
     ("Nintendo 64", 1996, "media/thumbs/consoles-n64-dk.webp", "nintendo-64.html"),
     ("Dreamcast", 1999, "media/thumbs/consoles-dreamcast-dk.webp", "consoles.html"),
     ("GameCube", 2001, "media/thumbs/consoles-gamecube-dk.webp", "consoles.html"),
-    ("Game Boy Advance SP", 2003, "media/thumbs/consoles-gba-sp-dk.webp", "gba-sp.html"),
+    ("Game Boy Advance SP", 2003, "media/thumbs/consoles-gba-sp-v2-dk.webp", "gba-sp.html"),
     ("PlayStation 2", 2004, "media/thumbs/consoles-ps2-dk.webp", "ps2-slim.html"),
     ("New 3DS XL", 2015, "media/thumbs/consoles-3ds-black-dk.webp", "consoles.html"),
     ("New 3DS XL — SNES Edition", 2017, "media/thumbs/consoles-3ds-snes-dk.webp", "consoles.html"),

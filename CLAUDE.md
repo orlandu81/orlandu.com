@@ -119,6 +119,9 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   re-cut RENAMES the slug. Timeline tiles are 84×84 cut by `build-timeline.py`. The Signage step tile is the
   Superbrite sign (`step-signage-v2`), not cards.
 - **A story card photo shows a GAME on a screen** when one exists (David rejected a three-LMD photo for that reason).
+- **Collection head objects** (`media/hub/`): the Donkey Kong cut-out is `donkey-kong-v2.webp` (12-23). In `dk-portrait` the
+  white line and wood strip to the LEFT of the cabinet are the Mario Bros. cabinet beside it; Donkey Kong's own edge is the
+  inner white line (it mirrors the right side). David: "you are capturing the cabinet to the left of it as well".
 - **Never crop a subject out to make a layout align.** Use `object-fit:contain` plates; frame a symmetrical object
   symmetrically. A gallery recrop changes the entry's `w`/`h` in `gallery-data.js`. Nothing wider than ~2.2:1 goes in
   the home filmstrip.
@@ -266,7 +269,11 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   site; don't clone it (the PlayChoice story's reuse of three of its photos was a one-off approval).
 - **Console photos are cut-outs on the dark backdrop** (`consoles-<slug>-dk`, 4:3, object at 80 %), acrylic stands
   redrawn as glass; used on consoles.html, the six profiles, jvc-xeye and timeline tiles. Recipe:
-  `claude/big-two-build-2026-11-10.md`. consoles.html sorts by the PLATFORM's original release within each maker;
+  `claude/big-two-build-2026-11-10.md`. **Console pass 12-23** (doc `claude/console-photo-pass-2026-12-23.md`): `consoles-gba-sp-v2-dk` was
+  rebuilt from `IMG_4009` (David: "really screwed up"): the lid's top edge rebuilt where glare had eaten it, white fringe gone,
+  blotches on the shell evened out, screen reflections flattened, one stop of exposure; `consoles-gameboy-dmg-v2-dk` lost its
+  white fringe. The other eighteen were viewed at full size and left alone. A cut-out from a white-backdrop photo is checked
+  ON THE DARK BACKDROP at full size before it ships: white fringe and a too-dark object only show there. consoles.html sorts by the PLATFORM's original release within each maker;
   years are North American releases. Six consoles have profiles (nes-top-loader, nintendo-64, gba-sp, genesis-cdx,
   pc-engine-duo-r, ps2-slim); the rest stay card-only by his choice. Each profile has an "At launch" section whose
   every fact names its source; launch prices stay OUT of Quick answers.

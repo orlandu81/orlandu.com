@@ -179,8 +179,8 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-dreamcast-dk.webp</image:loc><image:title>Sega Dreamcast seen from the front, swirl logo on the disc lid and four controller ports</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-duo-r-v2-dk.webp</image:loc><image:title>NEC PC Engine Duo-R in white, the CD-ROM and HuCard combo unit, seen from the front</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-ps2-dk.webp</image:loc><image:title>Sony PlayStation 2 Slim seen along its front edge, showing how thin the redesign is</image:title></image:image>
-    <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-gameboy-dmg-dk.webp</image:loc><image:title>Original Nintendo Game Boy DMG-01 in launch gray on a clear display stand</image:title></image:image>
-    <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-gba-sp-dk.webp</image:loc><image:title>Cobalt blue Game Boy Advance SP open on a clear display stand</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-gameboy-dmg-v2-dk.webp</image:loc><image:title>Original Nintendo Game Boy DMG-01 in launch gray on a clear display stand</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-gba-sp-v2-dk.webp</image:loc><image:title>Cobalt blue Game Boy Advance SP open on a clear display stand</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-3ds-black-dk.webp</image:loc><image:title>Black New Nintendo 3DS XL open on a clear display stand, both screens facing forward</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-3ds-snes-dk.webp</image:loc><image:title>New Nintendo 3DS XL SNES Edition closed, showing the Super Nintendo styling with purple power and reset accents</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-genesis-model1-dk.webp</image:loc><image:title>Sega Genesis Model 1 seen from the front, High Definition Graphics ring around the cartridge slot, volume slider and headphone jack on the left</image:title></image:image>
@@ -205,7 +205,7 @@
   <url>
     <loc>https://www.orlandu.com/gba-sp.html</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-gba-sp-dk.webp</image:loc><image:title>Cobalt blue Game Boy Advance SP open on a clear display stand</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/consoles-gba-sp-v2-dk.webp</image:loc><image:title>Cobalt blue Game Boy Advance SP open on a clear display stand</image:title></image:image>
   </url>
   <url>
     <loc>https://www.orlandu.com/genesis-cdx.html</loc>
