@@ -170,6 +170,14 @@
   93.9%{transform:scale(.997,1.002) skewX(-.2deg) translateY(.06%);filter:hue-rotate(2deg)}
   94%,100%{transform:none;filter:none}}
 @keyframes degauss-floor{1.5%{opacity:.1;transform:perspective(320px) rotateX(58deg) scaleY(1.3)}5%{opacity:1}12%{transform:perspective(320px) rotateX(58deg) scaleY(1.05)}30%{transform:perspective(320px) rotateX(58deg) scaleY(1.01)}93.9%{transform:perspective(320px) rotateX(58deg) scaleY(1.01)}94%{transform:perspective(320px) rotateX(58deg)}}
+/* The scanline sweep lights the wordmark as it passes: a brighter copy of the wordmark shows only inside a band that
+   rides with .sweep (same 9 s clock, set by the script at the end of the page). Light only, no displacement. */
+.hero .wordmark-h1{position:relative}
+.hero .ripbox{position:absolute;left:50%;top:0;width:min(680px,92%);aspect-ratio:1080/425;transform:translateX(-50%);overflow:hidden;pointer-events:none;display:none}
+.hero .ripbox.on{display:block}
+.hero .rip{position:absolute;left:0;right:0;top:0;height:90px;overflow:hidden;will-change:transform;-webkit-mask-image:linear-gradient(180deg,transparent,#000 42%,#000 58%,transparent);mask-image:linear-gradient(180deg,transparent,#000 42%,#000 58%,transparent)}
+.hero .rip img{position:absolute;left:0;top:0;width:100%;height:auto;margin:0;max-width:none;will-change:transform;filter:brightness(1.65) saturate(1.2) drop-shadow(0 0 7px rgba(94,233,255,.65))}
+@media(prefers-reduced-motion:reduce){.hero .ripbox{display:none!important}}
 @media(prefers-reduced-motion:reduce){.hero.dg .heroimg,.hero.dg .inner,.hero.dg::before,.hero.dg .purity{animation:none}.hero .start{animation:none}}
 </style>
 </head>
@@ -184,7 +192,7 @@
   <div class="purity" aria-hidden="true"></div>
   <button type="button" class="degauss" aria-label="Degauss" title="Degauss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v8a6 6 0 0 0 12 0V4"/><path d="M10 4v8a2 2 0 0 0 4 0V4"/><path d="M6 4h4M14 4h4"/><path d="M4 21 21 4"/></svg><span class="n" aria-live="polite" aria-atomic="true"></span><i></i></button>
   <div class="inner">
-    <h1 class="wordmark-h1"><img class="wordmark" src="assets/logo-wordmark-hero-v4.webp" alt="Orlandu's Arcade — private arcade and Sony professional monitor collection" width="1080" height="425" fetchpriority="high" decoding="async"></h1>
+    <h1 class="wordmark-h1"><img class="wordmark" src="assets/logo-wordmark-hero-v4.webp" alt="Orlandu's Arcade — private arcade and Sony professional monitor collection" width="1080" height="425" fetchpriority="high" decoding="async"><span class="ripbox" aria-hidden="true"><span class="rip"><img src="assets/logo-wordmark-hero-v4.webp" alt="" width="1080" height="425" decoding="async"></span></span></h1>
     <p class="tag">Private arcade · Retro games · Sony professional monitors<br>Orange County, California</p>
     <p class="coin" tabindex="0" role="button" aria-label="Insert coin to continue">— INSERT COIN TO CONTINUE —</p>
   </div>
@@ -479,6 +487,28 @@ var ARCHIVE=[{"u":"how-to-read-a-playfield.html","s":"media/story-thumbs/story-h
     var changed = false; els.forEach(function(e){ var st = j.items[e.dataset.itm]; if (st && st.live === false) { e.remove(); changed = true; } });
     if (changed) window.dispatchEvent(new Event('resize')); // the marquee re-measures its width
   }).catch(function(){});
+})();
+</script>
+<script>
+/* Wordmark sweep: keeps the bright band on the wordmark level with the hero's scanline sweep. */
+(function(){
+  var hero=document.querySelector(".hero"); if(!hero||!hero.animate||matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var sw=hero.querySelector(".sweep"),box=hero.querySelector(".ripbox"); if(!sw||!box) return;
+  var rip=box.firstElementChild,img=rip.firstElementChild,A=[],tm=null;
+  function build(){
+    A.forEach(function(a){a.cancel()}); A=[];
+    var s=(sw.getAnimations?sw.getAnimations():[])[0]; if(!s) return;
+    var H=hero.clientHeight,r=box.getBoundingClientRect(),hr=hero.getBoundingClientRect(),bh=90;
+    var top=r.top-hr.top, y0=-90-top, y1=1.1*H-top;            /* the band's top edge, in the wordmark's own box */
+    var o={duration:9000,iterations:Infinity,easing:"linear"};
+    A=[rip.animate([{transform:"translateY("+y0+"px)"},{transform:"translateY("+y1+"px)"}],o),
+       img.animate([{transform:"translateY("+(-y0)+"px)"},{transform:"translateY("+(-y1)+"px)"}],o)];
+    A.forEach(function(a){a.startTime=s.startTime});
+    box.classList.add("on");
+  }
+  function start(){var s=(sw.getAnimations?sw.getAnimations():[])[0]; if(s&&s.ready) s.ready.then(build); else build()}
+  if(document.readyState==="complete") start(); else addEventListener("load",start);
+  addEventListener("resize",function(){clearTimeout(tm); tm=setTimeout(build,200)});
 })();
 </script>
 </body>

@@ -139,7 +139,10 @@ against the merged file — a stale edit can be wrong, not just conflicting.
 - **Header at 761 to 900 px:** the scrolled (`header.site.compact`) row keeps the tablet word sizes; without that it ran 2 px wide and squeezed the logo out (fixed 12-22). After any nav change, test the row both at the top AND scrolled.
 - **Home hero** is DRAWN in style.css (Trinitron grille, vignette, SMPTE bar strip, horizon line through the vertical
   center of the wordmark at 40 %, stars, scanline sweep). Extras in index.html: a PVM readout once per session, a round
-  DEGAUSS button (4.6 s, 5 s cooldown), INSERT COIN → PRESS START to a random coin-op profile. The nav carries a 2 px
+  DEGAUSS button (4.6 s, 5 s cooldown), INSERT COIN → PRESS START to a random coin-op profile. Since 12-23 the sweep also lights the
+  wordmark as it passes (`.ripbox` > `.rip` > a second copy of the wordmark in index.html; the script at the end of the page gives the band the
+  sweep's own clock and travel). Light only, never a displacement (that is the declined VHS-tracking look); off under reduced motion; David
+  approved it from a clip. The nav carries a 2 px
   accent line per word in its hub color (Collection white), 40 % at rest. **Declined, don't re-propose:** a photo
   backdrop, nav-word tints, a solid current-page highlight, a nav gradient, VHS tracking, a game running behind the
   logo, machine silhouettes, a CRT power-on, moving the horizon to the floor, a random INPUT readout.
