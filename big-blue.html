@@ -187,6 +187,26 @@ h1.page{background:linear-gradient(180deg,#bfe6ff,#3fa9ff 55%,#0b5bd0);-webkit-b
 h2.sec{color:#6fc4ff}
 .card .sub{color:#6fc4ff}
 main.profile{--acc:#3fa9ff}
+/* Photo layout: a lone portrait sits beside its text; groups share one plate shape */
+.beside{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:1.1rem 1.4rem;margin:0 0 1.1rem}
+.beside.flip{flex-direction:row-reverse}
+.beside>.btext{flex:1.6 1 260px;min-width:0}
+.beside>.btext>p:last-child{margin-bottom:0!important}
+.beside>.bfig{flex:1 1 190px;max-width:420px;min-width:0;margin:0}
+.beside .shot.attract{margin:0 0 .7rem}
+.beside .shot.attract video{width:100%;max-height:none}
+.beside .attract-go{margin:0}
+.beside .attract-go .btn{display:block;text-align:center;white-space:nowrap;font-size:.7rem;letter-spacing:.06em;padding-left:.4rem;padding-right:.4rem}
+.pbody .trio .shot,.pbody .pair .shot{margin:0}
+.pbody .trio .shot img{aspect-ratio:3/2;object-fit:contain;background:#0b0b14}
+@media(max-width:560px){
+  .phero .pbody .grid.c2.pair,.phero .pbody .grid.c3.trio{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+  .pbody .pair figcaption,.pbody .trio figcaption{font-size:.88rem;padding:.5rem .65rem}
+  .pbody .trio .shot:last-child{grid-column:1/-1}
+  .pbody .trio .shot:last-child img{aspect-ratio:auto}
+  .beside>.bfig{max-width:72%}
+  .beside .attract-go .btn{font-size:.8rem;white-space:normal}
+}
 /* attract-mode clip + the full demo */
 .shot.attract{margin:1.5rem 0 .9rem;background:radial-gradient(ellipse 70% 80% at 50% 45%,#1c1c2e,#0c0c16)}
 .shot.attract video{width:auto;height:auto;max-width:100%;max-height:600px;margin:0 auto}
@@ -221,17 +241,29 @@ main.profile{--acc:#3fa9ff}
   <section>
     <p style="margin-bottom:1.1rem">Not every great arcade cabinet came out of Japan. Through the eighties and nineties, Dynamo built cabinets in Texas for the American market — big, square-shouldered, generously proportioned things designed to take a JAMMA board and a beating in equal measure. Operators loved them because they were serviceable and they lasted. Collectors love them now for the same reason, plus one more: a Dynamo is a canvas. Swap the board, swap the marquee, swap the art, and the cabinet becomes whatever you want it to be.</p>
 
+    <div class="beside">
+      <div class="btext">
     <p style="margin-bottom:1.1rem">It started life as a Street Fighter II: Champion Edition cabinet, which is exactly the point &mdash; a Dynamo is built to be reconfigured, and this one has been. Today it is the biggest machine in the collection and the one people walk toward first. It wears Capcom blue with a gold Capcom decal on the flank, a granite-pattern control panel with two full six-button layouts, and a Marvel vs. Capcom marquee lit up over the top. It goes by Big Blue for reasons nobody has ever needed explained.</p>
 
     <p style="margin-bottom:1.1rem">That marquee is custom. A Big Blue never came with Marvel vs. Capcom, so there was no factory marquee to find. The artwork turned up online, its maker was tracked down and the image was bought from them directly, and <a href="https://www.szabosarcades.com" target="_blank" rel="noopener">Szabo&rsquo;s Arcades</a> reverse-printed it on plexi.</p>
+      </div>
+      <figure class="shot bfig"><img src="media/thumbs/big-blue-champion-edition.webp" srcset="media/thumbs/big-blue-champion-edition-400.webp 400w, media/thumbs/big-blue-champion-edition-600.webp 600w, media/thumbs/big-blue-champion-edition.webp 800w" sizes="(max-width:500px) calc(72vw - 29px), (max-width:860px) calc(38vw - 6px), (max-width:890px) 418px, (max-width:1180px) calc(22vw - 7px), 258px" data-full="media/2026/big-blue-champion-edition.webp" alt="Big Blue at night with its Street Fighter II: Champion Edition marquee lit and Marvel vs. Capcom on the screen, the Nintendo uprights beside it" loading="lazy" width="800" height="940" decoding="async"><figcaption><b>Before the marquee</b> &mdash; Marvel vs. Capcom on the screen, Champion Edition still overhead</figcaption></figure>
+    </div>
 
-    <figure class="shot" style="max-width:420px;margin:1.5rem 0"><img src="media/thumbs/big-blue-champion-edition.webp" srcset="media/thumbs/big-blue-champion-edition-400.webp 400w, media/thumbs/big-blue-champion-edition-600.webp 600w, media/thumbs/big-blue-champion-edition.webp 800w" sizes="(max-width:460px) calc(100vw - 40px), 418px" data-full="media/2026/big-blue-champion-edition.webp" alt="Big Blue at night with its Street Fighter II: Champion Edition marquee lit and Marvel vs. Capcom on the screen, the Nintendo uprights beside it" loading="lazy" width="800" height="940" decoding="async"><figcaption><b>Before the marquee</b> &mdash; Marvel vs. Capcom on the screen, Champion Edition still overhead</figcaption></figure>
     <h2 class="sec">What it runs</h2>
 
+    <div class="beside flip">
+      <div class="btext">
     <p style="margin-bottom:1.1rem">Most of the time, Marvel vs. Capcom: Clash of Super Heroes — Capcom's 1998 crossover fighter, the game that let Ryu throw hands with Captain America and somehow made it feel inevitable. Two-on-two tag fighting, assists flying, combos that climb the entire height of the screen. Six buttons per player, two joysticks.</p>
 
-    <figure class="shot attract"><video poster="media/2026/big-blue-attract-poster.webp" muted loop playsinline preload="metadata" data-autoplay width="720" height="1280" aria-label="Big Blue running the Marvel vs. Capcom attract mode under its lit marquee: the title, Spider-Man and Captain America, the full cast and a demo fight"><source src="media/video/big-blue-attract-loop.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="media/video/big-blue-attract-loop.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/big-blue-attract-loop.mp4" type="video/mp4"></video><figcaption><b>Attract mode</b></figcaption></figure>
-    <p class="attract-go"><a class="btn cy" id="full-demo" href="media/video/big-blue-attract-full.mp4">&#9654; Watch the full demo &middot; 2 min</a></p>
+    <p style="margin-bottom:1.1rem">Most of the time, but not always: the cabinet is not tied to one game. What is actually inside it is a <b>Darksoft CPS-2 multi</b> housed in a <b>Jasen's Customs</b> case, not a single-game board. Original CPS-2 boards came region-locked and battery-backed, and when that battery died the board suicided and took the game with it. The Darksoft kit sidesteps the whole problem: one board, no suicide battery to fear, and the entire CPS-2 library selectable from a menu. So Marvel vs. Capcom is what tends to be up on the screen, but Street Fighter Alpha, Vampire Savior, Progear and the rest of the catalog are one reboot away.</p>
+      </div>
+      <div class="bfig">
+      <figure class="shot attract"><video poster="media/2026/big-blue-attract-poster.webp" muted loop playsinline preload="metadata" data-autoplay width="720" height="1280" aria-label="Big Blue running the Marvel vs. Capcom attract mode under its lit marquee: the title, Spider-Man and Captain America, the full cast and a demo fight"><source src="media/video/big-blue-attract-loop.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="media/video/big-blue-attract-loop.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/big-blue-attract-loop.mp4" type="video/mp4"></video><figcaption><b>Attract mode</b></figcaption></figure>
+      <p class="attract-go"><a class="btn cy" id="full-demo" href="media/video/big-blue-attract-full.mp4">&#9654; Watch the full demo &middot; 2 min</a></p>
+      </div>
+    </div>
+
     <dialog id="demo" aria-label="Big Blue running the full Marvel vs. Capcom demo">
       <button type="button" class="btn cy" autofocus>Close</button>
       <video controls muted playsinline preload="none" poster="media/2026/big-blue-attract-poster.webp" width="608" height="1080"><source src="media/video/big-blue-attract-full.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/big-blue-attract-full.mp4" type="video/mp4"></video>
@@ -256,12 +288,9 @@ main.profile{--acc:#3fa9ff}
     })();
     </script>
 
-    <p style="margin-bottom:1.1rem">Most of the time, but not always: the cabinet is not tied to one game. What is actually inside it is a <b>Darksoft CPS-2 multi</b> housed in a <b>Jasen's Customs</b> case, not a single-game board. Original CPS-2 boards came region-locked and battery-backed, and when that battery died the board suicided and took the game with it. The Darksoft kit sidesteps the whole problem: one board, no suicide battery to fear, and the entire CPS-2 library selectable from a menu. So Marvel vs. Capcom is what tends to be up on the screen, but Street Fighter Alpha, Vampire Savior, Progear and the rest of the catalog are one reboot away.</p>
-
     <p style="margin-bottom:1.1rem">A second multi shares the cabinet: a Darksoft CPS-1.5 on a two-way JAMMA switcher, which adds Capcom&rsquo;s CPS-1 library, Street Fighter II and Final Fight included. <a href="big-blue-q-sound-mixer.html">How both boards reach one Q-Sound amp &rarr;</a></p>
 
     <p style="margin-bottom:1.1rem">The sound comes through Capcom's Q-Sound hardware, which is a genuinely strange and wonderful bit of nineties engineering: a positional audio process that widens a two-speaker stage until effects seem to come from outside the cabinet. On a machine this size, with the speakers up in the marquee shroud, it does exactly what Capcom's engineers were hoping for.</p>
-
 
     <h2 class="sec">Work log</h2>
 
@@ -282,40 +311,46 @@ main.profile{--acc:#3fa9ff}
       <li><b>Hidden credit button on the coin door</b> &mdash; An <a href="https://www.easycoinup.com/" target="_blank" rel="noopener">EasyCoinUp</a>, so the game stays on coin play and nobody needs a quarter.</li>
     </ul>
 
-    <div class="grid c3" style="margin:1.5rem 0">
-      <figure class="shot"><img src="media/thumbs/big-blue-screen.webp?v=2" srcset="media/thumbs/big-blue-screen-400.webp 400w, media/thumbs/big-blue-screen-600.webp 600w, media/thumbs/big-blue-screen.webp?v=2 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 201px, (max-width:860px) 255px, (max-width:1000px) 166px, (max-width:1140px) 190px, 205px" data-full="media/2026/big-blue-screen.webp?v=2" alt="Marvel vs. Capcom attract mode running on the Big Blue cabinet monitor" loading="lazy" width="800" height="600" decoding="async"><figcaption><b>Attract mode</b> &mdash; one of the whole CPS-2 library</figcaption></figure>
-      <figure class="shot"><img src="media/thumbs/big-blue-marquee-v2.webp" srcset="media/thumbs/big-blue-marquee-v2-400.webp 400w, media/thumbs/big-blue-marquee-v2-600.webp 600w, media/thumbs/big-blue-marquee-v2.webp 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 201px, (max-width:860px) 255px, (max-width:1000px) 166px, (max-width:1140px) 190px, 205px" data-full="media/2026/big-blue-marquee-v2.webp" alt="The Marvel vs. Capcom marquee lit, showing Captain America, Spider-Man, Chun-Li and Ryu, with the Q-Sound badge on the speaker panel below" loading="lazy" width="800" height="564" decoding="async"><figcaption><b>The marquee</b> &mdash; custom artwork, reverse-printed on plexi, lit</figcaption></figure>
-      <figure class="shot"><img src="media/thumbs/big-blue-control-panel-v2.webp" srcset="media/thumbs/big-blue-control-panel-v2-400.webp 400w, media/thumbs/big-blue-control-panel-v2-600.webp 600w, media/thumbs/big-blue-control-panel-v2.webp 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 201px, (max-width:860px) 255px, (max-width:1000px) 166px, (max-width:1140px) 190px, 205px" data-full="media/2026/big-blue-control-panel-v2.webp" alt="The granite-pattern control panel from above: two joysticks, two six-button layouts, an instruction card and a Capcom badge" loading="lazy" width="800" height="470" decoding="async"><figcaption><b>The panel</b> &mdash; two six-button layouts, Capcom badge</figcaption></figure>
+    <div class="grid c3 trio" style="margin:1.5rem 0">
+      <figure class="shot"><img src="media/thumbs/big-blue-screen.webp?v=2" srcset="media/thumbs/big-blue-screen-400.webp 400w, media/thumbs/big-blue-screen-600.webp 600w, media/thumbs/big-blue-screen.webp?v=2 800w" sizes="(max-width:560px) calc(50vw - 26px), (max-width:860px) calc(33vw - 23px), (max-width:1180px) calc(19.4vw - 28px), 205px" data-full="media/2026/big-blue-screen.webp?v=2" alt="Marvel vs. Capcom attract mode running on the Big Blue cabinet monitor" loading="lazy" width="800" height="600" decoding="async"><figcaption><b>Attract mode</b> &mdash; one of the whole CPS-2 library</figcaption></figure>
+      <figure class="shot"><img src="media/thumbs/big-blue-marquee-v2.webp" srcset="media/thumbs/big-blue-marquee-v2-400.webp 400w, media/thumbs/big-blue-marquee-v2-600.webp 600w, media/thumbs/big-blue-marquee-v2.webp 800w" sizes="(max-width:560px) calc(50vw - 26px), (max-width:860px) calc(33vw - 23px), (max-width:1180px) calc(19.4vw - 28px), 205px" data-full="media/2026/big-blue-marquee-v2.webp" alt="The Marvel vs. Capcom marquee lit, showing Captain America, Spider-Man, Chun-Li and Ryu, with the Q-Sound badge on the speaker panel below" loading="lazy" width="800" height="564" decoding="async"><figcaption><b>The marquee</b> &mdash; custom artwork, reverse-printed on plexi, lit</figcaption></figure>
+      <figure class="shot"><img src="media/thumbs/big-blue-control-panel-v2.webp" srcset="media/thumbs/big-blue-control-panel-v2-400.webp 400w, media/thumbs/big-blue-control-panel-v2-600.webp 600w, media/thumbs/big-blue-control-panel-v2.webp 800w" sizes="(max-width:560px) calc(100vw - 40px), (max-width:860px) calc(33vw - 23px), (max-width:1180px) calc(19.4vw - 28px), 205px" data-full="media/2026/big-blue-control-panel-v2.webp" alt="The granite-pattern control panel from above: two joysticks, two six-button layouts, an instruction card and a Capcom badge" loading="lazy" width="800" height="470" decoding="async"><figcaption><b>The panel</b> &mdash; two six-button layouts, Capcom badge</figcaption></figure>
     </div>
 
     <h2 class="sec">The work</h2>
 
+    <div class="beside flip">
+      <figure class="shot bfig"><img src="media/thumbs/big-blue-arrival.webp" srcset="media/thumbs/big-blue-arrival-400.webp 400w, media/thumbs/big-blue-arrival-600.webp 600w, media/thumbs/big-blue-arrival.webp 800w" sizes="(max-width:500px) calc(72vw - 29px), (max-width:860px) calc(38vw - 6px), (max-width:890px) 418px, (max-width:1180px) calc(22vw - 7px), 258px" data-full="media/2026/big-blue-arrival.webp" alt="The Big Blue cabinet wrapped in plastic stretch film, standing on the garage floor the day it was delivered" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>Delivery day</b> — still wrapped, before a single panel came off</figcaption></figure>
+      <div class="btext">
     <p style="margin-bottom:1.1rem">It did not arrive looking like the machine at the top of this page. It turned up shrink-wrapped on the garage floor, plastic still on, the way big cabinets travel when someone wants them to survive the trip. Everything below happened after that photo.</p>
 
-    <figure class="shot" style="max-width:420px;margin:1.5rem 0"><img src="media/thumbs/big-blue-arrival.webp" srcset="media/thumbs/big-blue-arrival-400.webp 400w, media/thumbs/big-blue-arrival-600.webp 600w, media/thumbs/big-blue-arrival.webp 800w" sizes="(max-width:400px) 360px, 418px" data-full="media/2026/big-blue-arrival.webp" alt="The Big Blue cabinet wrapped in plastic stretch film, standing on the garage floor the day it was delivered" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>Delivery day</b> — still wrapped, before a single panel came off</figcaption></figure>
-
     <p style="margin-bottom:1.1rem">Every cabinet in this arcade gets worked on rather than just parked, and Big Blue has had the most attention of any of the uprights. It started where every honest restoration starts — with the power supply. The cabinet's switching supply was fully rebuilt and the voltages trimmed to spec, because nothing else in a cab can be trusted until the rails are clean. Sagging voltage is the ghost behind half the faults people chase for weeks.</p>
+      </div>
+    </div>
 
     <p style="margin-bottom:1.1rem">"Rebuilt" undersells the first step. The supply came out of the cabinet packed solid with dust — the kind of felted gray layer that builds up over years of a fan pulling air through a machine on a route. Components were not dirty so much as buried. The first job was simply finding the board again.</p>
 
-    <div class="grid c2" style="margin:1.5rem 0">
-      <figure class="shot"><img src="media/thumbs/big-blue-psu-dirty.webp" srcset="media/thumbs/big-blue-psu-dirty-400.webp 400w, media/thumbs/big-blue-psu-dirty-600.webp 600w, media/thumbs/big-blue-psu-dirty.webp 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 311px, (max-width:860px) 391px, (max-width:1000px) 258px, (max-width:1140px) 293px, 317px" data-full="media/2026/big-blue-psu-dirty.webp" alt="The switching power supply as removed from the cabinet, every component and wire buried under thick felted dust" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>Before</b> — years of route dust, thick enough to hide the components underneath</figcaption></figure>
-      <figure class="shot"><img src="media/thumbs/big-blue-psu-cleaned.webp" srcset="media/thumbs/big-blue-psu-cleaned-400.webp 400w, media/thumbs/big-blue-psu-cleaned-600.webp 600w, media/thumbs/big-blue-psu-cleaned.webp 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 311px, (max-width:860px) 391px, (max-width:1000px) 258px, (max-width:1140px) 293px, 317px" data-full="media/2026/big-blue-psu-cleaned.webp" alt="The same power supply after being blown out with compressed air, the circuit board and components now visible" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>After the air</b> — blown out and legible again, still on its original caps at this point</figcaption></figure>
+    <div class="grid c2 pair" style="margin:1.5rem 0">
+      <figure class="shot"><img src="media/thumbs/big-blue-psu-dirty.webp" srcset="media/thumbs/big-blue-psu-dirty-400.webp 400w, media/thumbs/big-blue-psu-dirty-600.webp 600w, media/thumbs/big-blue-psu-dirty.webp 800w" sizes="(max-width:560px) calc(50vw - 26px), (max-width:860px) calc(50vw - 29px), (max-width:1180px) calc(29.15vw - 33px), 317px" data-full="media/2026/big-blue-psu-dirty.webp" alt="The switching power supply as removed from the cabinet, every component and wire buried under thick felted dust" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>Before</b> — years of route dust, thick enough to hide the components underneath</figcaption></figure>
+      <figure class="shot"><img src="media/thumbs/big-blue-psu-cleaned.webp" srcset="media/thumbs/big-blue-psu-cleaned-400.webp 400w, media/thumbs/big-blue-psu-cleaned-600.webp 600w, media/thumbs/big-blue-psu-cleaned.webp 800w" sizes="(max-width:560px) calc(50vw - 26px), (max-width:860px) calc(50vw - 29px), (max-width:1180px) calc(29.15vw - 33px), 317px" data-full="media/2026/big-blue-psu-cleaned.webp" alt="The same power supply after being blown out with compressed air, the circuit board and components now visible" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>After the air</b> — blown out and legible again, still on its original caps at this point</figcaption></figure>
     </div>
 
+    <div class="beside flip">
+      <div class="btext">
     <p style="margin-bottom:1.1rem">Next was the audio. A CPB-001A Q-Sound amplifier had a failing RCA jack, and a reflow brought the soundstage back — a small repair with a disproportionate payoff, which is the most satisfying category of fix there is.</p>
 
     <p style="margin-bottom:1.1rem">Last came the cosmetics, and the longest wait. Correct Capcom-logo side art is not something you order on a Tuesday; the decal hunt took longer than the electrical work did. When it finally arrived and went on the cabinet, the machine stopped looking like a project and started looking like the centerpiece it is. <a href="big-blue-q-sound-mixer.html">The next chapter: two boards on one Q-Sound amp →</a></p>
-
-    <figure class="shot" style="max-width:520px;margin:1.5rem 0"><img src="media/thumbs/big-blue-side-art.webp" srcset="media/thumbs/big-blue-side-art-400.webp 400w, media/thumbs/big-blue-side-art-600.webp 600w, media/thumbs/big-blue-side-art.webp 800w" sizes="(max-width:400px) 360px, 518px" data-full="media/2026/big-blue-side-art.webp" alt="The Dynamo Big Blue seen from the front left, the yellow Capcom logo decal running down the side of the cabinet" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>The decal, on at last</b> — the Capcom logo down the side, and the end of a hunt that outlasted the electrical work</figcaption></figure>
+      </div>
+      <figure class="shot bfig"><img src="media/thumbs/big-blue-side-art.webp" srcset="media/thumbs/big-blue-side-art-400.webp 400w, media/thumbs/big-blue-side-art-600.webp 600w, media/thumbs/big-blue-side-art.webp 800w" sizes="(max-width:500px) calc(72vw - 29px), (max-width:860px) calc(38vw - 6px), (max-width:890px) 418px, (max-width:1180px) calc(22vw - 7px), 258px" data-full="media/2026/big-blue-side-art.webp" alt="The Dynamo Big Blue seen from the front left, the yellow Capcom logo decal running down the side of the cabinet" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>The decal, on at last</b> — the Capcom logo down the side, and the end of a hunt that outlasted the electrical work</figcaption></figure>
+    </div>
 
     <h2 class="sec">Inside the cabinet</h2>
 
     <p style="margin-bottom:1.1rem">A Dynamo is a big empty box with good bones, and everything that makes it work is bolted to the walls of it. Open the back and the layout reads at a glance: monitor chassis up front, the game boards and the audio mixer box down the left wall, the Q-Sound amplifier low on the right, the supply and the loom at the bottom. It is a cabinet built to be worked on standing up, with a torch in one hand — which is exactly why operators kept them and why they are still worth restoring.</p>
 
-    <div class="grid c2" style="margin:1.5rem 0">
-      <figure class="shot"><img src="media/thumbs/big-blue-audio-installed.webp" srcset="media/thumbs/big-blue-audio-installed-400.webp 400w, media/thumbs/big-blue-audio-installed-600.webp 600w, media/thumbs/big-blue-audio-installed.webp 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 311px, (max-width:860px) 391px, (max-width:1000px) 258px, (max-width:1140px) 293px, 317px" data-full="media/2026/big-blue-audio-installed.webp" alt="Inside the Big Blue cabinet from the back: the monitor chassis above, the mixer box on the left wall, the game boards beneath it and the Q-Sound amplifier low on the right" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>From the back</b> — monitor chassis above, the mixer box on the left wall, the game boards beneath it, the Q-Sound amp low on the right</figcaption></figure>
-      <figure class="shot"><img src="media/thumbs/big-blue-interior-coindoor.webp" srcset="media/thumbs/big-blue-interior-coindoor-400.webp 400w, media/thumbs/big-blue-interior-coindoor-600.webp 600w, media/thumbs/big-blue-interior-coindoor.webp 800w" sizes="(max-width:400px) 360px, (max-width:560px) 520px, (max-width:700px) 311px, (max-width:860px) 391px, (max-width:1000px) 258px, (max-width:1140px) 293px, 317px" data-full="media/2026/big-blue-interior-coindoor.webp" alt="The interior of the Big Blue cabinet viewed through the coin door, showing the transformer, wiring harness and amplifier board" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>From the coin door</b> — transformer, harness, and the amp board down at the bottom</figcaption></figure>
+    <div class="grid c2 pair" style="margin:1.5rem 0">
+      <figure class="shot"><img src="media/thumbs/big-blue-audio-installed.webp" srcset="media/thumbs/big-blue-audio-installed-400.webp 400w, media/thumbs/big-blue-audio-installed-600.webp 600w, media/thumbs/big-blue-audio-installed.webp 800w" sizes="(max-width:560px) calc(50vw - 26px), (max-width:860px) calc(50vw - 29px), (max-width:1180px) calc(29.15vw - 33px), 317px" data-full="media/2026/big-blue-audio-installed.webp" alt="Inside the Big Blue cabinet from the back: the monitor chassis above, the mixer box on the left wall, the game boards beneath it and the Q-Sound amplifier low on the right" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>From the back</b> — monitor chassis above, the mixer box on the left wall, the game boards beneath it, the Q-Sound amp low on the right</figcaption></figure>
+      <figure class="shot"><img src="media/thumbs/big-blue-interior-coindoor.webp" srcset="media/thumbs/big-blue-interior-coindoor-400.webp 400w, media/thumbs/big-blue-interior-coindoor-600.webp 600w, media/thumbs/big-blue-interior-coindoor.webp 800w" sizes="(max-width:560px) calc(50vw - 26px), (max-width:860px) calc(50vw - 29px), (max-width:1180px) calc(29.15vw - 33px), 317px" data-full="media/2026/big-blue-interior-coindoor.webp" alt="The interior of the Big Blue cabinet viewed through the coin door, showing the transformer, wiring harness and amplifier board" loading="lazy" width="800" height="1067" decoding="async"><figcaption><b>From the coin door</b> — transformer, harness, and the amp board down at the bottom</figcaption></figure>
     </div>
 
     <dl class="glance">
