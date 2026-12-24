@@ -8,6 +8,16 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://www.orlandu.com/saved-games-donster68.html",
+   "url": "https://www.orlandu.com/saved-games-donster68.html",
+   "title": "Saved Games: Donster68",
+   "summary": "Fifty-five arcade machines in a Michigan basement, every one of them carried down the same staircase, and not enough power to turn them all on at once. Read the story →",
+   "tags": [
+    "New story"
+   ],
+   "date_published": "2026-12-24T17:00:00Z"
+  },
+  {
    "id": "https://www.orlandu.com/lmd-9050-repair.html",
    "url": "https://www.orlandu.com/lmd-9050-repair.html",
    "title": "Gray screen, flashing lamp",
@@ -33,7 +43,7 @@
    "title": "Two Capcom boards, one Q-Sound amp",
    "summary": "Big Blue now holds two Darksoft multis, and a small mixer box built by a friend sends every game on both through one original Q-Sound amplifier. Read the story →",
    "tags": [
-    "New story"
+    "The Machines"
    ],
    "date_published": "2026-12-13T17:00:00Z"
   },
@@ -90,10 +100,10 @@
   {
    "id": "https://www.orlandu.com/reading-a-sony-plate.html",
    "url": "https://www.orlandu.com/reading-a-sony-plate.html",
-   "title": "What the plate tells you",
-   "summary": "A model number gives a span of years, the plate on the back gives a month, and a BVM counts its own hours: how to read a Sony monitor’s age from the monitor itself. Read the story →",
+   "title": "What the Plate Tells You",
+   "summary": "Sony never said when it built its broadcast monitors, but every one carries the answer. The model number gives a span of years, the plate on the back gives a month, and a BVM keeps count of its own hours. Three numbers, and what each one does and does not tell you.",
    "tags": [
-    "Field Guide"
+    "Story"
    ],
    "date_published": "2026-11-21T17:00:00Z"
   },

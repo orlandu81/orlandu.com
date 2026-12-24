@@ -95,6 +95,11 @@ The geometry grid, judging a tube with no hours counter, what to pay — and why
 ## Latest from the arcade
  New story
 
+### Saved Games: Donster68
+
+Fifty-five arcade machines in a Michigan basement, every one of them carried down the same staircase, and not enough power to turn them all on at once. Read the story → (https://www.orlandu.com/saved-games-donster68.html)
+ New story
+
 ### Gray screen, flashing lamp
 
 An LMD-9050 that lit its backlight and did nothing else, the two boards that were ruled out, and the donor pair that fixed it. Read the story → (https://www.orlandu.com/lmd-9050-repair.html)
@@ -103,7 +108,7 @@ An LMD-9050 that lit its backlight and did nothing else, the two boards that wer
 ### Saved Games: Pinge
 
 A collector in Sweden who imported a row of Nintendo cabinets, plays close to two hundred original boards live every week, and once built a crate for a cabinet going to someone he had never met. Read the story → (https://www.orlandu.com/saved-games-pinge.html)
- New story
+ The Machines
 
 ### Two Capcom boards, one Q-Sound amp
 
@@ -133,11 +138,6 @@ The game was drawn for a screen that paints lines of light, not a grid of square
 ### The arcade machine that sold you the NES
 
 Ten games, one clock, and a second screen that taught you how to play: how the PlayChoice-10 worked, and what it was really for. Read the story → (https://www.orlandu.com/playchoice-10-story.html)
- Field Guide
-
-### What the plate tells you
-
-A model number gives a span of years, the plate on the back gives a month, and a BVM counts its own hours: how to read a Sony monitor’s age from the monitor itself. Read the story → (https://www.orlandu.com/reading-a-sony-plate.html)
 
 ---
 
@@ -3908,11 +3908,18 @@ The written side of the arcade — deep dives, restorations, and the history hid
 A series on other collectors’ home arcades. Each story gathers one collection’s record from years of forum threads and video, and the owner checks it before it runs. About the series → (https://www.orlandu.com/saved-games.html)
  NewSaved Games
 
+### Not Enough Power, Captain
+
+Don has fifty-five arcade machines in a Michigan basement, and every one of them went down the same flight of stairs. That includes a Star Wars cockpit that took three people and is never coming back up. Now he needs an electrician.
+
+Read the newest story →
+ (https://www.orlandu.com/saved-games-donster68.html) NewSaved Games
+
 ### Proof That the Machines Are Only Half of It
 
 Pinge collects in Sweden, where machines like these are hard to come by. He imported a row of Nintendo cabinets, plays close to two hundred original boards live every week, and once crated up a cabinet for someone he had never met.
 
-Read the newest story →
+Read the story →
  (https://www.orlandu.com/saved-games-pinge.html) Saved Games
 
 ### The Arcade That Was Built Twice
@@ -4010,7 +4017,7 @@ Read Vol. 1 →
  (https://www.orlandu.com/trinitron-fleet-vol1.html)
 
 ## Arcade & pinball The cabinets and the tables
- NewThe Machines
+ The Machines
 
 ### Two Capcom Boards, One Q-Sound Amp
 
@@ -7293,7 +7300,14 @@ The Stories Behind Collectors’ Home Arcades
 Some of the best arcades in this hobby are not open to the public. They are in collectors’ homes. The full story of each one is already out there, but it is spread across hundreds of forum pages, thousands of posts and hours of video, written and filmed over years. This series does the reading and turns each home arcade into one story you can get through in a few minutes.
 
 ## The home arcades Newest first
- NewPinge
+ NewDonster68
+
+### Not Enough Power, Captain
+
+Don has fifty-five arcade machines in a Michigan basement, a sit-inside Star Wars cockpit among them, and every one of them went down the same flight of stairs. There is not enough power down there to turn them all on.
+
+Read the story →
+ (https://www.orlandu.com/saved-games-donster68.html) Pinge
 
 ### Proof That the Machines Are Only Half of It
 
@@ -7314,17 +7328,17 @@ Read the story →
 Charlie has more than fifty machines and they do not fit in one room, so Overtime Arcade is spread across a basement, a garage, an office and a friend’s shop. The ones that will never leave, a Joust that turned out to be the rare kind, and where the name comes from.
 
 Read the story →
- (https://www.orlandu.com/saved-games-overtime-arcade.html) Next · Friday, December 25
+ (https://www.orlandu.com/saved-games-overtime-arcade.html) Next · Friday, January 1
 
-### Not Enough Power, Captain
+### Anything After This Is Just a Bonus
 
-A basement in Michigan holds fifty-five arcade machines, and every one of them went down the same flight of stairs. That includes a sit-inside Star Wars cockpit.
+Two garages in Las Vegas hold an arcade that has not looked the same twice in four years. One of the machines spent about thirty years sealed inside an ice rink.
 
 A new story every Friday morning.
 
-**Also on the way** A Mad Dog McCree that sat sealed inside an ice rink for about thirty years. A small-town Time-Out rebuilt at home, carpet and all.
+**Also on the way** A small-town Time-Out rebuilt at home, carpet and all.
 
-Pinge published December 18, 2026; Drop In Quarters published December 11, 2026; Overtime Arcade published December 4, 2026.
+Donster68 published December 25, 2026; Pinge published December 18, 2026; Drop In Quarters published December 11, 2026; Overtime Arcade published December 4, 2026.
 
 ## Why write them down
 
@@ -7347,6 +7361,119 @@ A home arcade keeps changing, so each story carries the date it was published an
 ## Know a home arcade that deserves one?
 
 Yours included. Say whose it is and where its story lives now, and it goes on the list.
+
+---
+
+# A Michigan Basement Arcade: 55 Machines, One Staircase
+
+URL: https://www.orlandu.com/saved-games-donster68.html
+
+Fifty-five arcade machines in a Michigan basement, a sit-inside Star Wars cockpit among them. All of them went down one staircase, and most sit with the screens dark.
+
+Saved Games
+
+# Not Enough Power, Captain
+
+There is a basement in Michigan with fifty-five arcade machines in it, and every one of them went down the same flight of stairs. That includes a sit-inside Star Wars cockpit. The basement belongs to Don, who posts on the KLOV forums as Donster68. He says getting that one down could have been fatal and that it is never coming back up. The collection took a few years to build. In March 2026 he showed it to the forum for the first time, in a set of photographs with nearly every screen dark.
+
+Published December 25, 2026
+
+## Why the screens are off
+
+Don knew what the first question would be and answered it in the first post: “Well I don’t have enough power captain.”
+
+The basement does not have the circuits to run everything. Back in March he wrote that most of the main room could be on at once, but only until somebody plugged in a hair dryer or a toaster. That has not changed. He switches machines on as they get played, and running the whole room together is waiting on an electrician.
+
+Space is the other limit. Two of the rooms are packed tightly enough that one forum member wondered how the coin doors open. Don’s reply was that it is not as bad as it looks. By his own account he is about tapped out for room now.
+
+## One way in
+
+Everything in the basement was carried down the stairs. The Star Wars cockpit came down the same way, only worse.
+
+Don tipped it onto its front and slid it to the basement door. A friend took the front end. Don and his wife held the back, and the three of them slid it down the staircase.
+
+[Photo: A carpeted staircase leading down to a basement, framed posters and signs on both walls, arcade cabinets visible at the bottom]
+
+*The only way in. Photo: Don.*
+
+[Photo: A sit-inside Star Wars cockpit cabinet on the basement carpet, with a long row of upright cabinets along the wall behind it]
+
+*The Star Wars cockpit, downstairs for good. Photo: Don.*
+
+## How it started
+
+Arcades were the center of Don’s life growing up. The collection began with a modern sixty-game cocktail table. Then came a pinball machine. Then a Tron. After that the list stops being a list.
+
+Every machine, he writes, carries two stories: how the game felt back then, and how this particular cabinet was found. Some pickups were great deals and some were not.
+
+## Where they came from
+
+Ask Don which pickup makes the best story and he cannot settle on one. There are too many.
+
+- **Food Fight** Found in a barn outside Cincinnati, a six-hour drive.
+- **Seven in one trip** Picked up together in Columbus, the Star Wars cockpit and the cocktail Warlords among them.
+- **Dragon’s Lair** Pulled out of a basement in Traverse City, Michigan.
+- **Journey and Discs of Tron** Shipped from Las Vegas. He worried the whole time they were on the road.
+- **Cloak & Dagger** Started as a kit bought from a seller in California. He drove to Toledo for a Defender cabinet to build it in, then did a complete overhaul with original parts to get the machine it is today.
+
+It has gone the other way too. Don has sold machines he did not want to part with, because the offers were hard to refuse and there is only so much room.
+
+## The hard ones
+
+What other collectors noticed first was how many uncommon titles are in the rows. Don goes after them on purpose, and says that when one comes up for sale you move that day.
+
+- **Wild Western** Assembled one original part at a time.
+- **Warlords, twice** An upright bought in the belief that a cocktail table would never turn up. Then one did.
+- **Also in the rows** Liberator, Joust 2, Discs of Tron, Peter Pack Rat and that Cloak & Dagger.
+- **Alpine Ski** Pieced together from cheap parts that added up to more than a working machine costs. He calls it the bane of his existence.
+
+[Photo: A row of five upright arcade cabinets against a wall, including Moon Patrol, Sinistar, Joust 2 and Joust, with theater seats in the foreground]
+
+*The row Don picked: his Williams row, with Moon Patrol, Sinistar and both Jousts. Photo: Don.*
+
+The cabinet work is the part he enjoys. Electronics are another matter. One Millipede circuit board did not survive being worked on with the power still connected.
+
+That shapes a compromise he is honest about. The aim is every game complete and original. But he does not repair boards, and two machines, a Bubbles and a Zoo Keeper, now run on modern replacement boards with the originals kept inside the cabinets. In May 2026 he asked the forum whether that counts as blasphemy.
+
+## What hangs over the pool table
+
+The basement has no name, and it is more than rows. There is a pool table, a bank of theater seats, and a door finished to look like Han Solo frozen in carbonite.
+
+Over the pool table hangs a Toys “R” Us store display, a large model of the Millennium Falcon. Don believes about 750 were made and most were destroyed, and drove five hours each way to get this one.
+
+[Photo: A covered pool table in a basement with a large Millennium Falcon model hanging above it, arcade cabinets along the wall and a door styled as Han Solo in carbonite]
+
+*The Toys “R” Us display, five hours each way. Photo: Don.*
+
+## A garage with no projects
+
+The basement is where the finished machines live. The garage is where they get finished, and at one point it held about fifteen projects.
+
+The last of them was a Roc’n Rope. Don had found a working one living inside an Alpine Ski cabinet, turned that cabinet back into an Alpine Ski, and was left with a loose set of Roc’n Rope parts. They sat from October 2024 until another cabinet from the same maker turned up cheap. It got a repaired board, a monitor, and new side and bezel art. It is downstairs now, which makes fifty-five.
+
+After it was finished he posted the rarest thing a collector can claim: a garage with nothing left to fix. The post ended on what comes next, which is to get busy living or to go looking for more.
+
+## The one that keeps getting away
+
+The game Don has chased longest is Wacko. For years the only ones for sale were across the country or priced too high.
+
+In 2026 one finally came up within a six-hour drive. He agreed a deal by phone, planned to leave in two days and offered a deposit. The seller said there was no need, he had given his word. The next day he sent a text saying it was sold.
+
+Other hunts ended better. There are now two Star Wars machines in the collection, the cockpit that will never go back up the stairs and an upright wearing an original Empire Strikes Back marquee. The oldest game in the basement is a Night Driver from 1976. The newest is a Joust 2 from 1986.
+
+## A PlayChoice bender
+
+In May 2026 Don swapped a single-screen PlayChoice-10 for the two-screen model and, in his words, went on a bender: new side art, a light gun, a new control panel overlay, and twenty-seven game cartridges and counting.
+
+By late August the hunt was down to a list of ten, posted to the forum. Track & Field has turned up since, which leaves nine: Mario’s Open Golf, Ninja Gaiden II and III, Nintendo World Cup, Power Blade, R.C. Pro-Am, Rockin’ Kats, Solar Jetman and Volleyball.
+
+Nintendo released 52 titles for the system. There is a wall of them here (https://www.orlandu.com/playchoice-10.html), so this is a chase this site understands.
+
+Beyond Wacko the want list is short: a Crazy Climber, a Quantum at a price he is willing to pay, and a cheap Road Blasters to turn into the Road Runner he already has every part for.
+
+**Saved Games** is a series of the stories behind collectors’ home arcades. Each story is put together from the owner’s own published record and their answers, with AI helping on the reading and the first draft, and the owner checks it before it runs. Frames and photographs credited to an owner are theirs, used with permission. A home arcade keeps changing, so the date at the top moves when the story does. How these get made → (https://www.orlandu.com/saved-games.html#how)
+
+**Next in Saved Games, Friday, January 1:** Anything After This Is Just a Bonus. Two garages in Las Vegas, an arcade that has not looked the same twice in four years, and a machine that spent about thirty years sealed inside an ice rink.
 
 ---
 
@@ -7453,8 +7580,6 @@ We still have not met. The Mini Cute (https://www.orlandu.com/mini-cute.html) ha
 Pinge streams from the basement most Tuesdays. Watch Pinge on Twitch → (https://www.twitch.tv/pinge_hjo)
 
 **Saved Games** is a series of the stories behind collectors’ home arcades. Each story is put together from the owner’s own published record and their answers, with AI helping on the reading and the first draft, and the owner checks it before it runs. Frames and photographs credited to an owner are theirs, used with permission. A home arcade keeps changing, so the date at the top moves when the story does. How these get made → (https://www.orlandu.com/saved-games.html#how)
-
-**Next in Saved Games, Friday, December 25:** Not Enough Power, Captain. A basement in Michigan with fifty-five arcade machines in it, and every one of them went down the same flight of stairs.
 
 ---
 
@@ -9118,7 +9243,7 @@ Everything on this site is readable by an AI assistant, and now callable by one.
 ## Three ways in
 
 - **llms.txt** — a one-page index of the site for agents: https://www.orlandu.com/llms.txt (https://www.orlandu.com/llms.txt)
-- **llms-full.txt** — the whole site's text in one Markdown file, about 122,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
+- **llms-full.txt** — the whole site's text in one Markdown file, about 123,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
 - **The MCP server** — tools an agent can call: https://www.orlandu.com/api/mcp
 
 ## The MCP server

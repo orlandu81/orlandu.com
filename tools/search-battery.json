@@ -6181,7 +6181,8 @@
     "saved-games",
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
-    "saved-games-pinge"
+    "saved-games-pinge",
+    "saved-games-donster68"
    ]
   },
   {
@@ -6191,7 +6192,8 @@
     "saved-games",
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
-    "saved-games-pinge"
+    "saved-games-pinge",
+    "saved-games-donster68"
    ]
   },
   {
@@ -6202,7 +6204,8 @@
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
     "saved-games-pinge",
-    "stories"
+    "stories",
+    "saved-games-donster68"
    ]
   },
   {
@@ -6213,7 +6216,8 @@
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
     "saved-games-pinge",
-    "stories"
+    "stories",
+    "saved-games-donster68"
    ]
   },
   {
@@ -6224,7 +6228,8 @@
     "saved-games-overtime-arcade",
     "saved-games-drop-in-quarters",
     "saved-games-pinge",
-    "stories"
+    "stories",
+    "saved-games-donster68"
    ]
   },
   {
@@ -6413,6 +6418,58 @@
    "target": [
     "saved-games-pinge",
     "saved-games"
+   ]
+  },
+  {
+   "q": "donster68",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "donster",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "michigan basement arcade",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68",
+    "saved-games"
+   ]
+  },
+  {
+   "q": "star wars cockpit",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68"
+   ]
+  },
+  {
+   "q": "wacko",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68"
+   ]
+  },
+  {
+   "q": "food fight",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68"
+   ]
+  },
+  {
+   "q": "not enough power captain",
+   "cat": "saved games",
+   "target": [
+    "saved-games-donster68"
    ]
   },
   {
