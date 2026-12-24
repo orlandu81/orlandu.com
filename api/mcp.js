@@ -21,6 +21,7 @@
 const PAGES = require("../data/pages.json");
 const INDEX = require("../data/search-index.json");
 const PC10 = require("../data/playchoice-10-library.json");
+const VSL = require("../data/vs-system-library.json");
 const CONSOLES = require("../data/console-video-out.json");
 const CONNECT = require("../data/connect.json");
 const ConnectPlan = require("../assets/connect-plan.js");
@@ -34,7 +35,7 @@ const CC = "https://creativecommons.org/licenses/by/4.0/";
 const CREDIT = "Orlandu's Arcade (https://www.orlandu.com)";
 // name, version and description must match server.json and .well-known/mcp/server-card.json (tools/test-mcp.mjs checks)
 const SERVER = {
-  name: "com.orlandu/arcade", title: "Orlandu's Arcade", version: "2.1.0", websiteUrl: SITE + "mcp.html",
+  name: "com.orlandu/arcade", title: "Orlandu's Arcade", version: "2.2.0", websiteUrl: SITE + "mcp.html",
   description: "Sony PVM and BVM monitors, BKM cards, console connections, PlayChoice-10 and orlandu.com's pages.",
   icons: [{ src: SITE + "assets/favicon-192.png", mimeType: "image/png", sizes: ["192x192"] }],
 };
@@ -47,7 +48,7 @@ const INSTRUCTIONS =
   "Reference data from Orlandu's Arcade, a private arcade and Sony professional monitor collection in Orange County, California.\n" +
   "Covers: Sony PVM and BVM broadcast monitors (specs and production years for 96 chassis, BKM option cards, a live registry of surviving units), " +
   "connecting retro consoles to them, Nintendo PlayChoice-10 and VS. System, the arcade and pinball machines in the collection, and the site's guides and stories.\n" +
-  "Which tool holds what: a monitor model is in sony_monitor_specs; which card fits is in bkm_cards; console to monitor is plan_connection; " +
+  "Which tool holds what: a monitor model is in sony_monitor_specs; which card fits is in bkm_cards; console to monitor is plan_connection; a VS. System game's chip and DIP switches are in vs_system_library; " +
   "serials, plate dates and hours of real units are in registry_census; everything else is found with search and read with fetch.\n" +
   "About the answers: a null or 'not stated' field means this site does not document it, not that the answer is no. " +
   "era_confidence says how well a production date is sourced. Registry entries and their notes are written by the monitors' owners. " +
@@ -99,6 +100,10 @@ const TOOLS = [
     "The complete list of 52 games Nintendo released for the PlayChoice-10 arcade system. With a title, that game's row and a photo of its original board; with none, the 52 titles.",
     obj({ title: str("Part of a game title, e.g. 'mario'; omit for all 52") }),
     obj({ ...DS, count: { type: "integer" }, rows: arr(obj({ title: { type: "string" }, board_photo: { type: "string" }, thumbnail: { type: "string" } }, ["title"])), note: { type: "string" } }, ["count", "rows"])),
+  T("vs_system_library", "VS. System library",
+    "Nintendo VS. System arcade titles (UniSystem and DualSystem): the cabinet each was built for, the picture chip (PPU) it needs with how well that is sourced, where its ROMs sit, DIP switch settings from the MAME driver, and hacks, patched sets and homebrew. With a title, that game's full entry; with a ppu, the titles on that chip; with neither, a short list. Not a count of every VS. game released.",
+    obj({ title: str("Part of a game title, e.g. 'duck hunt' or 'mario'; omit for the list"), ppu: str("A picture chip or part of one, e.g. 'RP2C04-0001', '2C03' or '2C05'") }),
+    obj({ ...DS, reference: { type: "string" }, count: { type: "integer" }, rows: arr({ type: "object" }), titles_without_a_documented_board: arr({ type: "object" }), note: { type: "string" } }, ["count", "rows"])),
 ];
 // search_orlandu and read_orlandu_page (version 1) are still answered, with the same text output, but no longer listed:
 // search and fetch replaced them, under the names and shapes ChatGPT's deep research calls.
@@ -418,6 +423,23 @@ function playchoice(a) {
   return { ...meta, count: rows.length, rows, ...(rows.length ? {} : { note: `No PlayChoice-10 game has "${lc(a.title).slice(0, 80)}" in its title. The list of 52 is complete, so Nintendo did not release it for the system.` }) };
 }
 
+// The VS. System library. A title returns whole entries (DIP tables included) for one or two matches; the list and a
+// chip filter return one line a title. Titles with no documented board are matched too, and answered with their status.
+function vsLibrary(a) {
+  const q = k => (typeof a[k] === "object" ? "" : lc(a[k]).slice(0, 80)), want = norm(q("title")).replace(/^vs\s+/, "").trim(), chip = compact(q("ppu")), meta = { ...head(VSL), reference: VSL.reference };
+  const brief = r => ({ title: r.title, cabinet: r.cabinet, ppu: r.ppu.display, confidence: r.ppu.confidence, url: r.url });
+  const TRIED = "DIP switch tables come from the MAME driver and have not been tried on hardware here.";
+  if (!want && !chip) return { ...meta, count: VSL.rows.length, rows: VSL.rows.map(r => ({ title: r.title, cabinet: r.cabinet, ppu: r.ppu.display })), note: `One line a title; a title returns its full entry with DIP switches. ${VSL.titles_without_a_documented_board.length} more titles have no documented board and are listed on ${VSL.source}. This is not a count of the VS. games Nintendo released.` };
+  const hit = r => norm(r.title).includes(want) || compact(r.title).includes(compact(want));
+  let rows = want ? VSL.rows.filter(hit) : VSL.rows;
+  if (chip) rows = rows.filter(r => [r.ppu.chip, r.ppu.display, r.ppu.mame, ...(r.ppu.dip_selectable || [])].some(c => c && compact(c).includes(chip)));
+  const others = want && !chip ? VSL.titles_without_a_documented_board.filter(hit) : [];
+  if (!rows.length && !others.length) return { ...meta, count: 0, rows: [], note: `No VS. System title here matches ${[want && `"${q("title")}"`, chip && `chip "${q("ppu")}"`].filter(Boolean).join(" with ")}. That means this library has no entry, not that no such game exists.` };
+  const full = want && rows.length <= 2;
+  return { ...meta, count: rows.length, rows: full ? rows : rows.map(brief), ...(others.length ? { titles_without_a_documented_board: others } : {}),
+    note: full ? TRIED : chip && !want ? "Titles whose entry names that chip, including games that reach it by DIP switch. A title returns the full entry." : "One line a title; a narrower title returns the full entry with DIP switches." };
+}
+
 // ── the registry ──
 // It lives in Neon, not in a data file, so this reads the site's own public API (edge-cached; masked data only), keeps the
 // answer a minute per warm instance, and serves the last good one, marked stale, if the API stops answering.
@@ -490,6 +512,7 @@ async function callTool(name, args) {
     case "console_video_out": return json(consoleVideoOut(args));
     case "registry_census": return json(await registryCensus(args.model));
     case "playchoice_10_library": return json(playchoice(args));
+    case "vs_system_library": return json(vsLibrary(args));
     // version 1 names, unlisted
     case "search_orlandu": {
       if (typeof args.query !== "string" || !args.query.trim()) throw rpcError(-32602, "query (string) is required");
@@ -515,7 +538,7 @@ async function callTool(name, args) {
 // ── resources: every page as Markdown and every dataset as JSON, addressed by its own web URL ──
 const DATASETS = [
   ["sony-monitor-specs", "Sony monitors in the collection: specifications", FLEET], ["registry-models", "Sony BVM and PVM catalog: 96 chassis", CATALOG], ["bkm-cards", "Sony BKM option cards and what they fit", BKM],
-  ["connect", "Console and monitor signal rules", CONNECT], ["console-video-out", "How each console reaches the monitor", CONSOLES], ["playchoice-10-library", "The 52 PlayChoice-10 games", PC10],
+  ["connect", "Console and monitor signal rules", CONNECT], ["console-video-out", "How each console reaches the monitor", CONSOLES], ["playchoice-10-library", "The 52 PlayChoice-10 games", PC10], ["vs-system-library", "Nintendo VS. System titles: PPU, DIP switches, homebrew", VSL],
 ];
 const RESOURCES = [
   ...PAGES.map(p => ({ uri: p.url, name: p.slug, title: p.title, description: p.description, mimeType: "text/markdown" })),

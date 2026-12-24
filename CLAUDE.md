@@ -356,9 +356,18 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   profile wins its own query). `HINTS` adds search-only words per page — add one only if it moves a battery query.
 - **Glossary tooltips** come from `glossary.html` via `tools/build-glossary.py` (first occurrence per page).
 - **Feed:** `feed.xml` + `feed.json` from the Latest ledger and every `a.card.linked` on stories.html.
+- **vs-system-library.html** (12-23) is GENERATED between its `vs-library` and `vs-others` markers by
+  `tools/build-vs-library.py`, which also writes `data/vs-system-library.{json,csv}`; edit the tables in that script, never
+  the entries. Inputs: `tools/vs-mame-extract.json` (from MAME's vsnes.cpp via `tools/parse-vs-mame.py`), the chips read off
+  David's boards (`HERE`), and which heading John's Arcade files a title under (`JOHN`). David's rulings: John's Arcade is
+  credited and linked as the reference and NOTHING of his is copied (no text, tables, ratings, DIP sheets or files; DIP
+  tables come from MAME); no contact with John; organized by title, never by PPU; never state a total count of VS. games;
+  no board photos or card thumbnails on entries; no ROM links except a homebrew author's own page; no serials or values
+  from the Vault. "Checked here" means the chip marking was read off a photographed board, so a board on record without a
+  photo (VS. Super Mario Bros.) is not marked. DIP tables are untried on hardware until David tries them.
 - **llms.txt** is hand-kept (add new pages); llms-full.txt + `data/pages.json` are generated. **Datasets** under
   `data/` are CC BY 4.0 (prose and photos stay ©); each owning page carries a Dataset node.
-- **`api/mcp.js`** — read-only MCP server, version 2.1 (12-22), nine tools; mcp.html and llms.txt state the counts. Ledger:
+- **`api/mcp.js`** — read-only MCP server, version 2.2 (12-23), ten tools; mcp.html and llms.txt state the counts. Ledger:
   `claude/mcp-server-v2-2026-12-22.md`. **An empty answer must never read as "no":** an unknown name is an error that lists the
   known ones, and a known thing with nothing documented says "not stated". `search` / `fetch` replaced `search_orlandu` /
   `read_orlandu_page` (still answered, unlisted) because ChatGPT's deep research calls those two names. Monitor lookups (any badge

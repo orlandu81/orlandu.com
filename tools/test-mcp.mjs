@@ -48,7 +48,7 @@ section("transport");
 {
   const { res, parsed } = await call("GET", undefined);
   ok(res.code === 405, "GET → 405 (got " + res.code + ")");
-  ok(parsed && parsed.ok === false && Array.isArray(parsed.tools) && parsed.tools.length === 9, "GET body is JSON with 9 tool names");
+  ok(parsed && parsed.ok === false && Array.isArray(parsed.tools) && parsed.tools.length === 10, "GET body is JSON with 10 tool names");
   ok(res.headers["allow"] === "POST, OPTIONS", "GET sets Allow");
   ok(res.headers["access-control-allow-origin"] === "*", "CORS origin * on GET");
 }
@@ -90,7 +90,7 @@ section("transport");
 {
   const { parsed } = await call("POST", [rpc("ping"), { jsonrpc: "2.0", method: "notifications/x" }, rpc("tools/list")]);
   ok(Array.isArray(parsed) && parsed.length === 2, "batch drops the notification, answers the two requests");
-  ok(parsed[1].result && parsed[1].result.tools.length === 9, "batch tools/list answered");
+  ok(parsed[1].result && parsed[1].result.tools.length === 10, "batch tools/list answered");
 }
 {
   const { res, parsed } = await call("POST", JSON.stringify(rpc("ping")));
@@ -117,9 +117,9 @@ let TOOLS;
 {
   const { parsed } = await call("POST", rpc("tools/list"));
   TOOLS = parsed.result.tools;
-  ok(TOOLS.length === 9, "tools/list has 9 tools (got " + TOOLS.length + ")");
+  ok(TOOLS.length === 10, "tools/list has 10 tools (got " + TOOLS.length + ")");
   const names = TOOLS.map(t => t.name).sort().join(",");
-  ok(names === "bkm_cards,console_video_out,fetch,list_orlandu_pages,plan_connection,playchoice_10_library,registry_census,search,sony_monitor_specs", "tool names: " + names);
+  ok(names === "bkm_cards,console_video_out,fetch,list_orlandu_pages,plan_connection,playchoice_10_library,registry_census,search,sony_monitor_specs,vs_system_library", "tool names: " + names);
   for (const t of TOOLS) {
     ok(/^[a-z0-9_]+$/.test(t.name), t.name + " name is snake_case");
     ok(typeof t.description === "string" && t.description.length > 40, t.name + " has a description");
@@ -252,6 +252,26 @@ function dsOk(r, label) {
   const pc = dsOk(await tool("playchoice_10_library", {}), "playchoice_10_library");
   ok(pc.count === 52 && pc.rows[0].board_photo === undefined, "52 PlayChoice-10 titles, without photos until one is asked for (got " + pc.count + ")");
   ok(pc.rows.every(r => r.title || r.game), "every PC-10 row has a title");
+}
+{
+  const all = dsOk(await tool("vs_system_library", {}), "vs_system_library (list)");
+  ok(all.count === all.rows.length && all.count > 30 && all.rows.every(r => r.title && r.cabinet && r.ppu && !r.dip_switches), "VS. list: one short line a title, no DIP tables (got " + all.count + ")");
+  ok(/not a count/.test(all.note), "VS. list says it is not a count of the games released");
+  const dh = dsOk(await tool("vs_system_library", { title: "Duck Hunt" }), "vs_system_library duck hunt");
+  ok(dh.count === 1 && dh.rows[0].ppu.confidence === "checked here" && dh.rows[0].dip_switches.tried_here === false && dh.rows[0].dip_switches.banks.length > 0, "Duck Hunt: full entry, chip checked here, DIP table marked untried");
+  ok(/johnsarcade\.com/.test(dh.reference), "VS. answers name John's Arcade as the reference");
+  const vsd = dsOk(await tool("vs_system_library", { title: "vs. dr mario" }), "vs_system_library 'vs. dr mario'");
+  ok(vsd.count === 1 && vsd.rows[0].id === "dr-mario", "'vs. dr mario' finds VS. Dr. Mario despite the prefix and the period");
+  const chip = dsOk(await tool("vs_system_library", { ppu: "rp2c04-0004" }), "vs_system_library by chip");
+  ok(chip.count >= 3 && chip.rows.some(r => /Super Mario/.test(r.title)) && chip.rows.every(r => !r.dip_switches), "chip filter lists the titles on RP2C04-0004");
+  const bc = dsOk(await tool("vs_system_library", { title: "battle city" }), "vs_system_library battle city");
+  ok(bc.rows[0].ppu.confidence === "sources differ", "Battle City is the entry whose sources differ");
+  const ft = dsOk(await tool("vs_system_library", { title: "family tennis" }), "vs_system_library family tennis");
+  ok(ft.count === 0 && ft.titles_without_a_documented_board.length === 1, "a title with no documented board answers with its status, not with nothing");
+  const no = dsOk(await tool("vs_system_library", { title: "zzzz" }), "vs_system_library nonsense");
+  ok(no.count === 0 && /not that no such game exists/.test(no.note), "no match says what that means");
+  const objV = await tool("vs_system_library", { title: { a: 1 }, ppu: 7 });
+  ok(objV.result && !objV.result.isError, "object and numeric VS. filters do not throw");
 }
 {
   const all = dsOk(await tool("console_video_out", {}), "console_video_out (all)");
@@ -436,7 +456,7 @@ section("tool contract");
   for (const t of TOOLS) ok(!directive.test(t.description), t.name + " description describes and does not direct");
   // and no everyday call returns more than a reader needs (the directory asks for frugal, reasonably sized results)
   const size = async (n, a) => (await tool(n, a)).result.content[0].text.length;
-  for (const [n, a, cap] of [["list_orlandu_pages", {}, 12000], ["bkm_cards", {}, 7000], ["playchoice_10_library", {}, 3000], ["sony_monitor_specs", { line: "PVM" }, 10000], ["fetch", { id: "ams-100-monograph" }, 30000], ["plan_connection", { console: "PS2", monitor: "BVM-A14F5U" }, 3000], ["search", { query: "pvm" }, 4000]]) {
+  for (const [n, a, cap] of [["list_orlandu_pages", {}, 12000], ["bkm_cards", {}, 7000], ["playchoice_10_library", {}, 3000], ["vs_system_library", {}, 4500], ["vs_system_library", { title: "super" }, 2000], ["vs_system_library", { title: "golf" }, 7000], ["sony_monitor_specs", { line: "PVM" }, 10000], ["fetch", { id: "ams-100-monograph" }, 30000], ["plan_connection", { console: "PS2", monitor: "BVM-A14F5U" }, 3000], ["search", { query: "pvm" }, 4000]]) {
     const got = await size(n, a); ok(got <= cap, n + " " + JSON.stringify(a) + " stays under " + cap + " characters (" + got + ")");
   }
   ok(TOOLS[0].inputSchema.required.join() === "query" && TOOLS[1].inputSchema.required.join() === "id", "search takes query and fetch takes id (the ChatGPT deep-research contract)");
@@ -458,7 +478,7 @@ section("protocol 2026-07-28");
   const modern = (method, params = {}, h = {}, m = meta) => call("POST", { jsonrpc: "2.0", id: 5, method, params: { ...params, ...(m ? { _meta: m } : {}) } }, { headers: { "mcp-protocol-version": V, "mcp-method": method, ...(params.name || params.uri ? { "mcp-name": params.name || params.uri } : {}), ...h } });
   const d = await modern("server/discover"), R = d.parsed.result;
   ok(d.res.code === 200 && R.supportedVersions[0] === V && R.capabilities.tools && R.resultType === "complete" && R.ttlMs > 0 && R.cacheScope === "public" && R._meta[K + "serverInfo"].name === "com.orlandu/arcade", "server/discover");
-  const l = await modern("tools/list"); ok(l.parsed.result.tools.length === 9 && l.parsed.result.resultType === "complete" && l.parsed.result.ttlMs > 0, "tools/list with cache hints");
+  const l = await modern("tools/list"); ok(l.parsed.result.tools.length === 10 && l.parsed.result.resultType === "complete" && l.parsed.result.ttlMs > 0, "tools/list with cache hints");
   const c = await modern("tools/call", { name: "bkm_cards", arguments: { query: "BKM-129X" } }); ok(c.parsed.result.resultType === "complete" && c.parsed.result.structuredContent.count === 1, "tools/call");
   const b64 = await modern("tools/call", { name: "bkm_cards", arguments: {} }, { "mcp-name": "=?base64?" + Buffer.from("bkm_cards").toString("base64") + "?=" }); ok(b64.res.code === 200, "a Base64-wrapped Mcp-Name is decoded before it is compared");
   const err = async (label, p, http, code) => { const x = await p; ok(x.res.code === http && x.parsed.error && x.parsed.error.code === code && x.parsed.id === 5, label + " → " + http + " / " + code + " (got " + x.res.code + " / " + JSON.stringify(x.parsed.error || x.parsed.result).slice(0, 90) + ")"); return x; };

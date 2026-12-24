@@ -30,6 +30,7 @@ HINTS = {
     "pvm-20l5-buying-guide.html": "checklist pdf inspection",
     "monitors.html": "sony monitors pvm systems professional video monitor dataset",
     "playchoice-10.html": "playchoice games list",
+    "vs-system-library.html": "ppu picture chip dip switches dip switch settings homebrew from below patched roms which ppu need",
     "forsale.html": "buy ebay listings",
     "index.html": "degauss button color bars smpte insert coin press start splash",
     "glossary.html": "degauss color bars smpte bars",
@@ -105,6 +106,7 @@ for p in sorted(root.glob("*.html")):
     if p.name in ("bvm-20e1u-service.html", "big-blue-q-sound-mixer.html"): ent["w"] = 4
     if p.name.startswith("saved-games-"): ent["w"] = -4  # a story about SOMEONE ELSE'S room names dozens of machines; it must not outrank this collection's own hubs and profiles ("arcade cabinets" has to find games.html)
     if p.name == "playchoice-10-ranked.html": ent["w"] = -16  # same reason as the story below: it names all 52 games, so without this it outranks the cart wall for "<title> playchoice-10"
+    if p.name == "vs-system-library.html": ent["w"] = -16  # it names every VS. title in a heading, so without this it outranks signage.html for "<title> instruction card" and the cabinet profiles for "vs system"
     if p.name == "playchoice-10-story.html": ent["w"] = -4  # additive: its H1 words ("Arcade", "You") substring-match two-letter query fragments, so it ranks under the cart wall for "<title> playchoice-10"
     if p.name in HINTS:
         ent["h"] = (ent["h"] + " " + HINTS[p.name]).strip()  # scored like a heading, never displayed

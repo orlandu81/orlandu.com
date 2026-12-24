@@ -1,0 +1,61 @@
+title,maker,year,status,region,cabinet,ppu,ppu_confidence,ppu_note,roms,url
+VS. Balloon Fight,Nintendo,1984,Released,,DualSystem,RP2C04-0003,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-balloon-fight
+VS. Baseball,Nintendo,1984,Released,,DualSystem,RP2C04-0001,checked here,"Read off the board here: RP2C04-0001, one on each side. MAME's driver and John's Arcade name the same chip.","Twelve EPROMs in the main-board sockets, six per side",https://www.orlandu.com/vs-system-library.html#vs-baseball
+VS. Battle City,Namco,1985,Released,Japan,UniSystem,Set by DIP switch,sources differ,"John's Arcade files it under the RC2C03B. MAME's driver has two switches choose among the four RP2C04 chips, with no 2C03 setting. No board here to settle it.",In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-battle-city
+VS. Castlevania,Konami,1987,Released,,UniSystem,RP2C04-0002,checked here,Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.,On a Konami MDS-EXP2-01 daughter card,https://www.orlandu.com/vs-system-library.html#vs-castlevania
+VS. Clu Clu Land,Nintendo,1984,Released,Japan,UniSystem,RP2C04-0004,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-clu-clu-land
+VS. Dr. Mario,Nintendo,1990,Released,,UniSystem,RP2C04-0003,checked here,Read off the board here: RP2C04-0003. MAME's driver and John's Arcade name the same chip.,On a Nintendo MDS-VS1-01 daughter card,https://www.orlandu.com/vs-system-library.html#vs-dr-mario
+VS. Duck Hunt,Nintendo,1985,Released,,UniSystem,RP2C03C,checked here,"Read off a board here: RP2C03C. MAME's driver names the RP2C03B or RC2C03B, and John's Arcade lists the RC2C03B and the RC2C03C. All are 2C03-family chips.",EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-duck-hunt
+VS. Excitebike,Nintendo,1984,Released,,UniSystem,RP2C04-0003,checked here,Read off the board here: RP2C04-0003. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-excitebike
+VS. Freedom Force,Sunsoft,1988,Released,,UniSystem,RP2C04-0001,checked here,Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.,On a Namco/Nintendo 8605194200 daughter card,https://www.orlandu.com/vs-system-library.html#vs-freedom-force
+VS. From Below,Matt Hughson,2020,Homebrew,,UniSystem or DualSystem,"RP2C04-0001 to -0004, 2C03 or 2C05",one source,Everything here is the author's own description.,On the main board,https://www.orlandu.com/vs-system-library.html#vs-from-below
+VS. Golf,Nintendo,1984,Released,,UniSystem,RP2C04-0002,checked here,Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-golf
+VS. The Goonies,Konami,1986,Released,,UniSystem,RP2C04-0003,checked here,Read off the board here: RP2C04-0003. MAME's driver and John's Arcade name the same chip.,On a Konami MDS-EXP1-01 daughter card,https://www.orlandu.com/vs-system-library.html#vs-goonies
+VS. Gradius,Konami,1986,Released,,UniSystem,RP2C04-0001,checked here,Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.,On a Konami MDS-EXP1-01 daughter card,https://www.orlandu.com/vs-system-library.html#vs-gradius
+VS. Gumshoe,Nintendo,1986,Released,,UniSystem,RC2C05-03,checked here,Read off the board here: RC2C05-03. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-gumshoe
+VS. Hogan's Alley,Nintendo,1985,Released,,UniSystem,RP2C04-0001,checked here,Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-hogans-alley
+VS. Ice Climber,Nintendo,1984,Released,,UniSystem,RP2C04-0004,checked here,Read off the board here: RP2C04-0004. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-ice-climber
+VS. Ice Climber Dual,Nintendo,1984,Released,Japan,DualSystem,RP2C04-0004,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-ice-climber-dual
+VS. Ladies Golf,Nintendo,1984,Released,,UniSystem,RP2C04-0002,checked here,Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.,EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-ladies-golf
+VS. Mach Rider,Nintendo,1985,Released,,UniSystem,RP2C04-0002,checked here,Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-mach-rider
+VS. Mahjong,Nintendo,1984,Released,Japan,DualSystem,RP2C03B or RC2C03B,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-mahjong
+VS. Mighty Bomb Jack,Tecmo,1986,Dumped; release not confirmed,Japan,UniSystem,RC2C05-02,two sources agree,MAME's driver and John's Arcade name the same chip.,Not stated,https://www.orlandu.com/vs-system-library.html#vs-mighty-bomb-jack
+VS. Ninja JaJaMaru-kun,Jaleco,1985,Released,Japan,UniSystem,RC2C05-01,two sources agree,MAME's driver and John's Arcade name the same chip.,Not stated,https://www.orlandu.com/vs-system-library.html#vs-ninja-jajamaru-kun
+VS. Pinball,Nintendo,1984,Released,,UniSystem,RP2C04-0001,checked here,Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.,EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-pinball
+VS. Platoon,Sunsoft,1987,Released,,UniSystem,RP2C04-0001,checked here,Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.,On a Sunsoft 2UNI-E01 daughter card,https://www.orlandu.com/vs-system-library.html#vs-platoon
+VS. R.B.I. Baseball,Namco / Atari Games,1986,Released,,UniSystem,RP2C04-0001,checked here,"Read off the board here: RP2C04-0001. That is the chip MAME's driver expects with the selector switches off, and the one John's Arcade lists.",On a daughter card,https://www.orlandu.com/vs-system-library.html#vs-rbi-baseball
+VS. Raid on Bungeling Bay,Nintendo / Broderbund,1985,Released,Japan,UniSystem,RP2C04-0002,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-raid-on-bungeling-bay
+VS. Skate Kids,Two-Bit Score,1988,Hack,,UniSystem,RP2C04-0004,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-skate-kids
+VS. Slalom,Rare,1986,Released,,UniSystem,RP2C04-0002,checked here,Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.,Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-slalom
+VS. Soccer,Nintendo,1985,Released,,UniSystem,RP2C04-0003,checked here,"Read off the board here: RP2C04-0003, with EPROMs labeled MDS-SC4. MAME holds two sets: SC4-3 loads the same palette and SC4-2 A loads the RP2C04-0002. John's Arcade lists the RP2C04-0003.",Six EPROMs in the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-soccer
+VS. Star Luster,Namco,1985,Released,Japan,UniSystem,Set by DIP switch,two sources agree,MAME's driver and John's Arcade agree on the chip it starts on.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-star-luster
+VS. Super Mario Bros.,Nintendo,1986,Released,,UniSystem,RP2C04-0004,two sources agree,"MAME's driver and John's Arcade name the same chip. The board in the UniSystem here is on record with it too, but has not been photographed.",In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-super-mario-bros
+VS. Super Sky Kid,Namco,1985,Released,,UniSystem,RP2C04-0001,checked here,"Read off the board here: RP2C04-0001. That is the chip MAME's driver expects with the selector switches off, and the one John's Arcade lists.",On a Namco/Nintendo 8605194200 daughter card,https://www.orlandu.com/vs-system-library.html#vs-super-sky-kid
+VS. Super Xevious,Namco,1986,Released,Japan,UniSystem,RP2C04-0001,checked here,"Read off the board here: RP2C04-0001. That is the chip MAME's driver expects with the selector switches off, and the one John's Arcade lists.",On a Namco/Nintendo 8605194200 daughter card,https://www.orlandu.com/vs-system-library.html#vs-super-xevious
+VS. T.K.O. Boxing,Namco / Data East USA,1987,Released,,UniSystem,RP2C04-0003,checked here,"Read off the board here: RP2C04-0003. MAME's driver notes that Nintendo's manual names the RP2C04-0004, and loads the 0003 palette because the colors disagree with the manual. John's Arcade lists the RP2C04-0003.",On a daughter card,https://www.orlandu.com/vs-system-library.html#vs-tko-boxing
+VS. Tennis,Nintendo,1984,Released,,DualSystem,RC2C03B,checked here,"Read off the board here: RC2C03B, one on each side. MAME's driver and John's Arcade name the same chip.","Twelve EPROMs in the main-board sockets, six per side",https://www.orlandu.com/vs-system-library.html#vs-tennis
+VS. Tetris,Atari Games,1987,Dumped; release not confirmed,,UniSystem,Set by DIP switch,two sources agree,Both references have more than one chip working. MAME's driver picks the palette with three switches and starts on the RP2C04-0001. John's Arcade files it under the RC2C03B and notes the RP2C04-0001 too.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-tetris
+VS. Top Gun,Konami,1987,Released,,UniSystem,RC2C05-04,checked here,Read off the board here: RC2C05-04. MAME's driver and John's Arcade name the same chip.,On a Konami 351071 daughter card,https://www.orlandu.com/vs-system-library.html#vs-top-gun
+VS. Wrecking Crew,Nintendo,1984,Released,,DualSystem,RP2C04-0002,two sources agree,MAME's driver and John's Arcade name the same chip.,In the main-board sockets,https://www.orlandu.com/vs-system-library.html#vs-wrecking-crew
+VS. Babel no Tou,Namco,1986,Not dumped,,,,,Listed by Wikipedia as VS. Tower of Babel.,,
+VS. Family Boxing,Namco / Wood Place,1987,Not dumped,,,,,The Japan version of T.K.O. Boxing.,,
+VS. Family Stadium '87,Namco,1987,Not dumped,,,,,,,
+VS. Family Stadium '88,Namco,1988,Not dumped,,,,,,,
+VS. Family Tennis,Namco,1987,Not dumped,,,,,"Hamster reissued it in Arcade Archives on January 9, 2025.",,
+VS. Football,Nintendo,,Canceled,,,,,,,
+VS. Great Tennis,Jaleco,,Canceled,,,,,,,
+VS. Head to Head Baseball,Nintendo,1986,Canceled,,,,,MAME asks whether it was ever finished.,,
+VS. Helifighter,Nintendo,,Canceled,,,,,,,
+VS. Lionex,Sunsoft,1986,Prototype,,,,,MAME notes that an unreleased dump exists.,,
+VS. Motocross,Nintendo,,Canceled,,,,,,,
+VS. Nintendo 500,Nintendo,,Canceled,,,,,,,
+VS. Pro Yakyuu Family Stadium,Namco,1986,Not dumped,,,,,The Japan version of R.B.I. Baseball.,,
+VS. The Quest of Ki,Namco,1988,Not dumped,,,,,,,
+VS. Super Chinese,Namco / Culture Brain,1988,Not dumped,,,,,,,
+VS. Toukaidou 53tsugi,Sunsoft,1985,Prototype,,,,,,,
+VS. Trojan,Capcom,1987,Not dumped,,,,,,,
+VS. Urban Champion,Nintendo,1984,Not dumped,,,,,,,
+VS. Volleyball,Nintendo,1986,Not dumped,,,,,,,
+VS. Walkure no Bouken,Namco,1986,Not dumped,,,,,Hamster has reissued it in Arcade Archives.,,
+VS. Wild Gunman,Nintendo,1984,Not dumped,,,,,A light gun game.,,
+VS. The Wing of Madoola,Sunsoft,1987,Prototype,,,,,MAME notes that an unreleased dump exists.,,

@@ -1,0 +1,8511 @@
+{
+ "source": "MAME, src/mame/nintendo/vsnes.cpp",
+ "read": "2026-12-23",
+ "license": "BSD-3-Clause",
+ "copyright": "Pierpaolo Prazzoli, Brad Oliver, Fabio Priuli",
+ "games": [
+  {
+   "set": "btlecity",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Namco",
+   "name": "Vs. Battle City",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "bc.1d",
+    "bc.1c",
+    "bc.1b",
+    "bc.1a",
+    "bc.2b",
+    "bc.2a"
+   ],
+   "notes": [
+    "also compatible with 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 1,
+     "default": 1,
+     "name": "Credits for 2 Players",
+     "loc": "SW1:!1",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1"
+      },
+      {
+       "value": 1,
+       "label": "2"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 2,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 2,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 4,
+     "default": 0,
+     "name": "Demo sounds",
+     "loc": "SW1:!3",
+     "settings": [
+      {
+       "value": 4,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!4",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!5",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 64,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 128,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 192,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "starlstr",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Namco",
+   "name": "Vs. Star Luster",
+   "ppu": "2C03",
+   "rom_files": [
+    "sl_04.1d",
+    "sl_03.1c",
+    "sl_02.1b",
+    "sl_01.1a",
+    "sl_06.2b",
+    "sl_05.2a"
+   ],
+   "notes": [
+    "also compatible with 2C04-0001, 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 2 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 4,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!3",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!4",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!5",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C03"
+      },
+      {
+       "value": 32,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 96,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 160,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 224,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "cstlevna",
+   "parent": null,
+   "year": 1987,
+   "dual": false,
+   "maker": "Konami",
+   "name": "Vs. Castlevania",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-cv.u7"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Bonus points",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Timer x 4, Hearts x 40"
+      },
+      {
+       "value": 32,
+       "label": "Timer x 6, Hearts x 60"
+      },
+      {
+       "value": 16,
+       "label": "Timer x 8, Hearts x 80"
+      },
+      {
+       "value": 48,
+       "label": "Timer x 9, Hearts x 90"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Damage taken"
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": "Manual states Must be Set to \"OFF\""
+    }
+   ]
+  },
+  {
+   "set": "cluclu",
+   "parent": null,
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Clu Clu Land",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "cl.6d",
+    "cl.6c",
+    "cl.6b",
+    "cl.6a",
+    "cl.8b",
+    "cl.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!4",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 16,
+     "name": "Credits for 2 Players",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1"
+      },
+      {
+       "value": 16,
+       "label": "2"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "4"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "drmario",
+   "parent": null,
+   "year": 1990,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Dr. Mario",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "dm-uiprg",
+    "dm-u3chr"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 3,
+     "name": "Drop Rate Increases After",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "7 Pills"
+      },
+      {
+       "value": 1,
+       "label": "8 Pills"
+      },
+      {
+       "value": 2,
+       "label": "9 Pills"
+      },
+      {
+       "value": 3,
+       "label": "10 Pills"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 4,
+     "name": "Virus Level",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1"
+      },
+      {
+       "value": 4,
+       "label": "3"
+      },
+      {
+       "value": 8,
+       "label": "5"
+      },
+      {
+       "value": 12,
+       "label": "7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Drop Speed Up",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 32,
+       "label": "Fast"
+      },
+      {
+       "value": 48,
+       "label": "Fastest"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Free play",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 64,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "excitebk",
+   "parent": null,
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Excitebike (set EB4-3 E)",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "mds-eb4-3e.1d",
+    "mds-eb4-3e.1c",
+    "mds-eb4-3e.1b",
+    "mds-eb4-3e.1a",
+    "mds-eb4-3e.2b",
+    "mds-eb4-3e.2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Bonus Bike",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100k and Every 50k"
+      },
+      {
+       "value": 16,
+       "label": "Every 100k"
+      },
+      {
+       "value": 8,
+       "label": "100k Only"
+      },
+      {
+       "value": 24,
+       "label": "None"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "1st Half Qualifying Time",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 32,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Manual calls this \"Time/Challenge\""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "2nd Half Qualifying Time",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Manual calls this \"Time/Excitebike\""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "excitebko",
+   "parent": "excitebk",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Excitebike (set EB4-3 ?)",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "mds-eb4-3.1d",
+    "mds-eb4-3.1c",
+    "mds-eb4-3.1b",
+    "mds-eb4-3.1a",
+    "mds-eb4-3.2b",
+    "mds-eb4-3.2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Bonus Bike",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100k and Every 50k"
+      },
+      {
+       "value": 16,
+       "label": "Every 100k"
+      },
+      {
+       "value": 8,
+       "label": "100k Only"
+      },
+      {
+       "value": 24,
+       "label": "None"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "1st Half Qualifying Time",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 32,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Manual calls this \"Time/Challenge\""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "2nd Half Qualifying Time",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Manual calls this \"Time/Excitebike\""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "excitebkj",
+   "parent": "excitebk",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Excitebike (set EB4-4 A)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-eb4-4 a.6d",
+    "mds-eb4-4 a.6c",
+    "mds-eb4-4 a.6b",
+    "mds-eb4-4 a.6a",
+    "mds-eb4-4 a.8b",
+    "mds-eb4-4 a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Bonus Bike",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100k and Every 50k"
+      },
+      {
+       "value": 16,
+       "label": "Every 100k"
+      },
+      {
+       "value": 8,
+       "label": "100k Only"
+      },
+      {
+       "value": 24,
+       "label": "None"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "1st Half Qualifying Time",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 32,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Manual calls this \"Time/Challenge\""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "2nd Half Qualifying Time",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Hard"
+      }
+     ],
+     "comment": "Manual calls this \"Time/Excitebike\""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "goonies",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Konami",
+   "name": "Vs. The Goonies (set E)",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "mds-gn prg e.u7",
+    "mds-gn chr e.u4"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "4"
+      },
+      {
+       "value": 8,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "40000"
+      },
+      {
+       "value": 32,
+       "label": "50000"
+      },
+      {
+       "value": 16,
+       "label": "60000"
+      },
+      {
+       "value": 48,
+       "label": "70000"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 64,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "iceclimb",
+   "parent": null,
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Ice Climber (set IC4-4 B-1)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-ic4-4 b.6d",
+    "mds-ic4-4 b.6c",
+    "mds-ic4-4 b-1.6b",
+    "mds-ic4-4 b.6a",
+    "mds-ic4-4 b.8b",
+    "mds-ic4-4 b.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 16,
+       "label": "4"
+      },
+      {
+       "value": 8,
+       "label": "5"
+      },
+      {
+       "value": 24,
+       "label": "7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 32,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Time before bear appears",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Long"
+      },
+      {
+       "value": 64,
+       "label": "Short"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "iceclimba",
+   "parent": "iceclimb",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Ice Climber (set IC4-4 ?)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-ic4-4.1d",
+    "mds-ic4-4.1c",
+    "mds-ic4-4.1b",
+    "mds-ic4-4.1a",
+    "mds-ic4-4 b.8b",
+    "mds-ic4-4 b.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 16,
+       "label": "4"
+      },
+      {
+       "value": 8,
+       "label": "5"
+      },
+      {
+       "value": 24,
+       "label": "7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 32,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Time before bear appears",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Long"
+      },
+      {
+       "value": 64,
+       "label": "Short"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "nvs_machrider",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Mach Rider (Endurance Course Version)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mr-1d",
+    "mr-1c",
+    "mr-1b",
+    "mr-1a",
+    "mr-2b",
+    "mr-2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Time",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "280 (Easy)"
+      },
+      {
+       "value": 16,
+       "label": "250"
+      },
+      {
+       "value": 8,
+       "label": "220"
+      },
+      {
+       "value": 24,
+       "label": "200 (Hard)"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Enemies",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "More"
+      },
+      {
+       "value": 0,
+       "label": "Less"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "nvs_machridera",
+   "parent": "nvs_machrider",
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Mach Rider (Fighting Course Version, set MR4-1 A)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-mr4-1 a.1d or 6d",
+    "mds-mr4-1 a.1c or 6c",
+    "mds-mr4-1 a.1b or 6b",
+    "mds-mr4-1 a.1a or 6a",
+    "mds-mr4-1 a.2b or 8b",
+    "mds-mr4-1 a.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Max Lives After Level 1",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 24,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      },
+      {
+       "value": 16,
+       "label": "5"
+      },
+      {
+       "value": 8,
+       "label": "6"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Enemies",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "More"
+      },
+      {
+       "value": 0,
+       "label": "Less"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "rbibb",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Namco",
+   "name": "Vs. Atari R.B.I. Baseball (set 1)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "rbi-prg",
+    "rbi-cha"
+   ],
+   "notes": [
+    "also compatible with 2C03, 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 2 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 12,
+     "name": "1p/inn, 2p/inn, Time/Min",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 4,
+       "label": "2, 1, 3"
+      },
+      {
+       "value": 12,
+       "label": "2, 2, 4"
+      },
+      {
+       "value": 0,
+       "label": "3, 2, 6"
+      },
+      {
+       "value": 8,
+       "label": "4, 3, 7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Demo sounds",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 16,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 32,
+       "label": "RP2C03"
+      },
+      {
+       "value": 64,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 128,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 192,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "rbibba",
+   "parent": "rbibb",
+   "year": 1986,
+   "dual": false,
+   "maker": "Namco",
+   "name": "Vs. Atari R.B.I. Baseball (set 2)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "rbi-prga",
+    "rbi-cha"
+   ],
+   "notes": [
+    "also compatible with 2C03, 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 2 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 12,
+     "name": "1p/inn, 2p/inn, Time/Min",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 4,
+       "label": "2, 1, 3"
+      },
+      {
+       "value": 12,
+       "label": "2, 2, 4"
+      },
+      {
+       "value": 0,
+       "label": "3, 2, 6"
+      },
+      {
+       "value": 8,
+       "label": "4, 3, 7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Demo sounds",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 16,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 32,
+       "label": "RP2C03"
+      },
+      {
+       "value": 64,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 128,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 192,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "suprmrio",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Super Mario Bros. (set SM4-4 E)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-sm4-4__1dor6d_e.1d or 6d",
+    "mds-sm4-4__1cor6c_e.1c or 6c",
+    "mds-sm4-4__1bor6b_e.1b or 6b",
+    "mds-sm4-4__1aor6a_e.1a or 6a",
+    "mds-sm4-4__2bor8b_e.2b or 8b",
+    "mds-sm4-4__2aor8a_e.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 5,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 3,
+       "label": "1 coin, 5 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 16,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100 Coins"
+      },
+      {
+       "value": 32,
+       "label": "150 Coins"
+      },
+      {
+       "value": 16,
+       "label": "200 Coins"
+      },
+      {
+       "value": 48,
+       "label": "250 Coins"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 64,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Continue Lives",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 128,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "suprmrioa",
+   "parent": "suprmrio",
+   "year": 1986,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Super Mario Bros. (set ?, harder)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-sm4-4__1dor6d_e.1d or 6d",
+    "__suprmrioa,.1c or 6c",
+    "mds-sm4-4__1bor6b_e.1b or 6b",
+    "mds-sm4-4__1aor6a_e.1a or 6a",
+    "mds-sm4-4__2bor8b_e.2b or 8b",
+    "mds-sm4-4__2aor8a_e.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 5,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 3,
+       "label": "1 coin, 5 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 16,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100 Coins"
+      },
+      {
+       "value": 32,
+       "label": "150 Coins"
+      },
+      {
+       "value": 16,
+       "label": "200 Coins"
+      },
+      {
+       "value": 48,
+       "label": "250 Coins"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 64,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Continue Lives",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 128,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "suprmriobl",
+   "parent": "suprmrio",
+   "year": 1986,
+   "dual": false,
+   "maker": "bootleg",
+   "name": "Vs. Super Mario Bros. (bootleg with Z80, set 1)",
+   "ppu": null,
+   "rom_files": [
+    "4.bin",
+    "1.bin",
+    "3.bin",
+    "2.bin",
+    "5.bin",
+    "pal16l8.1",
+    "pal16r6a.2",
+    "pal16r8.3",
+    "pal16l8.4",
+    "pal16r6.5",
+    "pal16r8.6",
+    "pal16r8a.7",
+    "ep1200.bin"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 5,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 3,
+       "label": "1 coin, 5 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 16,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100 Coins"
+      },
+      {
+       "value": 32,
+       "label": "150 Coins"
+      },
+      {
+       "value": 16,
+       "label": "200 Coins"
+      },
+      {
+       "value": 48,
+       "label": "250 Coins"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 64,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Continue Lives",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 128,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "suprmriobl2",
+   "parent": "suprmrio",
+   "year": 1986,
+   "dual": false,
+   "maker": "bootleg",
+   "name": "Vs. Super Mario Bros. (bootleg with Z80, set 2)",
+   "ppu": null,
+   "rom_files": [
+    "4-27256.bin",
+    "1-2764.bin",
+    "3-27256.bin",
+    "2-2764.bin",
+    "5-2764.bin",
+    "pal16l8.1",
+    "pal16r6a.2",
+    "pal16r8.3",
+    "pal16l8.4",
+    "pal16r6.5",
+    "pal16r8.6",
+    "pal16r8a.7",
+    "ep1200.bin"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 5,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 3,
+       "label": "1 coin, 5 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 16,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100 Coins"
+      },
+      {
+       "value": 32,
+       "label": "150 Coins"
+      },
+      {
+       "value": 16,
+       "label": "200 Coins"
+      },
+      {
+       "value": 48,
+       "label": "250 Coins"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 64,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Continue Lives",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 128,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "skatekds",
+   "parent": "suprmrio",
+   "year": 1988,
+   "dual": false,
+   "maker": "hack (Two-Bit Score)",
+   "name": "Vs. Skate Kids. (Graphic hack of Super Mario Bros.)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-sm4-4__1dor6d_e.1d or 6d",
+    "mds-sm4-4__1cor6c_e.1c or 6c",
+    "mds-sm4-4__1bor6b_e.1b or 6b",
+    "mds-sm4-4__1aor6a_e.1a or 6a",
+    "__skatekds,.2b",
+    "__skatekds,.2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 5,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 3,
+       "label": "1 coin, 5 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 16,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100 Coins"
+      },
+      {
+       "value": 32,
+       "label": "150 Coins"
+      },
+      {
+       "value": 16,
+       "label": "200 Coins"
+      },
+      {
+       "value": 48,
+       "label": "250 Coins"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 64,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Continue Lives",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 128,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsskykid",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Namco",
+   "name": "Vs. Super SkyKid",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "sk-prg1",
+    "sk-cha"
+   ],
+   "notes": [
+    "also compatible with 2C03, 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 1,
+     "name": "Difficulty",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 1,
+       "label": "Normal"
+      },
+      {
+       "value": 2,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 4,
+     "default": 4,
+     "name": "Lives",
+     "loc": "SW1:!3",
+     "settings": [
+      {
+       "value": 0,
+       "label": "2"
+      },
+      {
+       "value": 4,
+       "label": "3"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 24,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 16,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 8,
+       "label": "1 coin, 2 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 32,
+       "label": "RP2C03"
+      },
+      {
+       "value": 64,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 128,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 192,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "tkoboxng",
+   "parent": null,
+   "year": 1987,
+   "dual": false,
+   "maker": "Namco / Data East USA",
+   "name": "Vs. T.K.O. Boxing",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "tkoprg.bin",
+    "tkochr.bin"
+   ],
+   "notes": [
+    "also compatible with 2C03 via dipswitches",
+    "Manual clearly states \"RP2C04 0004\" as PPU type, but the palette files argue that this is incorrect"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 2 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 4,
+       "label": "Normal"
+      },
+      {
+       "value": 8,
+       "label": "Hard"
+      },
+      {
+       "value": 12,
+       "label": "Very hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!5",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 224,
+       "label": "RP2C03"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "smgolf",
+   "parent": null,
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Stroke & Match Golf (Men Version, set GF4-2 F)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-gf4-2 f.1d or 6d",
+    "mds-gf4-2 f.1c or 6c",
+    "mds-gf4-2 f.1b or 6b",
+    "mds-gf4-2 f.1a or 6a",
+    "mds-gf4-2 f.2b or 8b",
+    "mds-gf4-2 f.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Hole Size",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 8,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Points per Stroke",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easier"
+      },
+      {
+       "value": 16,
+       "label": "Harder"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 32,
+     "name": "Starting Points",
+     "loc": "SW1:!6,7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "10"
+      },
+      {
+       "value": 64,
+       "label": "13"
+      },
+      {
+       "value": 32,
+       "label": "16"
+      },
+      {
+       "value": 96,
+       "label": "20"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 128,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "smgolfb",
+   "parent": "smgolf",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Stroke & Match Golf (Men Version, set GF4-2 ?)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-gf4-2.1d",
+    "mds-gf4-2.1c",
+    "mds-gf4-2.1b",
+    "mds-gf4-2.1a",
+    "mds-gf4-2 f.2b or 8b",
+    "mds-gf4-2 f.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Hole Size",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 8,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Points per Stroke",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easier"
+      },
+      {
+       "value": 16,
+       "label": "Harder"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 32,
+     "name": "Starting Points",
+     "loc": "SW1:!6,7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "10"
+      },
+      {
+       "value": 64,
+       "label": "13"
+      },
+      {
+       "value": 32,
+       "label": "16"
+      },
+      {
+       "value": 96,
+       "label": "20"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 128,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "smgolfj",
+   "parent": "smgolf",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Stroke & Match Golf (Men Version) (Japan, set GF3 B)",
+   "ppu": "2C03",
+   "rom_files": [
+    "mds-gf3 b.6d",
+    "mds-gf3 b.6c",
+    "mds-gf3 b.6b",
+    "mds-gf3 b.6a",
+    "mds-gf3 b.8b",
+    "mds-gf3 b.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Hole Size",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 8,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Points per Stroke",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easier"
+      },
+      {
+       "value": 16,
+       "label": "Harder"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 32,
+     "name": "Starting Points",
+     "loc": "SW1:!6,7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "300"
+      },
+      {
+       "value": 64,
+       "label": "400"
+      },
+      {
+       "value": 32,
+       "label": "500"
+      },
+      {
+       "value": 96,
+       "label": "600"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 128,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "ladygolfe",
+   "parent": "smgolf",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Stroke & Match Golf (Ladies Version, set LG4 E)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-lg4 e.1d or 6d",
+    "mds-lg4 e.1c or 6c",
+    "mds-lg4 e.1b or 6b",
+    "mds-lg4 e.1a or 6a",
+    "mds-lg4 e.2b or 8b",
+    "mds-lg4 e.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Hole Size",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 8,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Points per Stroke",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easier"
+      },
+      {
+       "value": 16,
+       "label": "Harder"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 32,
+     "name": "Starting Points",
+     "loc": "SW1:!6,7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "10"
+      },
+      {
+       "value": 64,
+       "label": "13"
+      },
+      {
+       "value": 32,
+       "label": "16"
+      },
+      {
+       "value": 96,
+       "label": "20"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 128,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "ladygolf",
+   "parent": "smgolf",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Stroke & Match Golf (Ladies Version, set LG4 ?)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "lg-1d",
+    "lg-1c",
+    "lg-1b",
+    "lg-1a",
+    "mds-lg4 e.2b or 8b",
+    "mds-lg4 e.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Hole Size",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 8,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Points per Stroke",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easier"
+      },
+      {
+       "value": 16,
+       "label": "Harder"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 32,
+     "name": "Starting Points",
+     "loc": "SW1:!6,7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "10"
+      },
+      {
+       "value": 64,
+       "label": "13"
+      },
+      {
+       "value": 32,
+       "label": "16"
+      },
+      {
+       "value": 96,
+       "label": "20"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 128,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vspinbal",
+   "parent": null,
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Pinball (US, set PN4 E-1)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-pn4_1__6d_e.6d",
+    "mds-pn4_1__6c_e.6c",
+    "mds-pn4_1__6b_e.6b",
+    "mds-pn4_1__6a_e.6a",
+    "mds-pn4_1__8b_e.8b",
+    "mds-pn4_1__8a_e.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": null,
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Side Drain Walls",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "High"
+      },
+      {
+       "value": 8,
+       "label": "Low"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "50000"
+      },
+      {
+       "value": 16,
+       "label": "70000"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 0,
+     "name": "Balls",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "4"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Ball speed",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 128,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vspinbalj",
+   "parent": "vspinbal",
+   "year": 1984,
+   "dual": false,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Pinball (Japan, set PN3 B)",
+   "ppu": "2C03",
+   "rom_files": [
+    "mds-pn3 b.6d",
+    "mds-pn3 b.6c",
+    "mds-pn3 b.6b",
+    "mds-pn3 b.6a",
+    "mds-pn3 b.8b",
+    "mds-pn3 b.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": null,
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Side Drain Walls",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "High"
+      },
+      {
+       "value": 8,
+       "label": "Low"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "50000"
+      },
+      {
+       "value": 16,
+       "label": "70000"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 0,
+     "name": "Balls",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "4"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Ball speed",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Slow"
+      },
+      {
+       "value": 128,
+       "label": "Fast"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsslalom",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Rare Coin-It Inc.",
+   "name": "Vs. Slalom",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-sl4.1d",
+    "mds-sl4.1c",
+    "mds-sl4.1b",
+    "mds-sl4.1a",
+    "mds-sl4.2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Freestyle Points",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Left / Right"
+      },
+      {
+       "value": 8,
+       "label": "Hold Time"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 16,
+     "name": "Difficulty",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 16,
+       "label": "Normal"
+      },
+      {
+       "value": 32,
+       "label": "Medium"
+      },
+      {
+       "value": 48,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Allow continue",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "No"
+      },
+      {
+       "value": 0,
+       "label": "Yes"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Inverted input",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": "Manual states Not Used - Must be Set to \"OFF\""
+    }
+   ]
+  },
+  {
+   "set": "vssoccer",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Soccer (set SC4-2 A)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-sc4-2 a.1d or 6d",
+    "mds-sc4-2 a.1c or 6c",
+    "mds-sc4-2 a.1b or 6b",
+    "mds-sc4-2 a.1a or 6a",
+    "mds-sc4-2 a.2b or 8b",
+    "mds-sc4-2 a.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Points Timer",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1000 Pts"
+      },
+      {
+       "value": 16,
+       "label": "1500 Pts"
+      },
+      {
+       "value": 8,
+       "label": "2000 Pts"
+      },
+      {
+       "value": 24,
+       "label": "600 Pts"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 64,
+     "name": "Difficulty",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Normal"
+      },
+      {
+       "value": 32,
+       "label": "Medium"
+      },
+      {
+       "value": 96,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vssoccera",
+   "parent": "vssoccer",
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Soccer (set SC4-3 ?)",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "mds-sc4-3.1d",
+    "mds-sc4-3.1c",
+    "mds-sc4-3.1b",
+    "mds-sc4-3.1a",
+    "mds-sc4-3.2b",
+    "mds-sc4-3.2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 24,
+     "name": "Points Timer",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "600 Pts"
+      },
+      {
+       "value": 16,
+       "label": "800 Pts"
+      },
+      {
+       "value": 8,
+       "label": "1000 Pts"
+      },
+      {
+       "value": 24,
+       "label": "1200 Pts"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 64,
+     "name": "Difficulty",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Normal"
+      },
+      {
+       "value": 32,
+       "label": "Medium"
+      },
+      {
+       "value": 96,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsgradus",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Konami",
+   "name": "Vs. Gradius (US, set GR E)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-gr__prg_e.u7",
+    "mds-gr__chr_e.u4"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Bonus",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "100k"
+      },
+      {
+       "value": 32,
+       "label": "200k"
+      },
+      {
+       "value": 16,
+       "label": "300k"
+      },
+      {
+       "value": 48,
+       "label": "400k"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "nvs_platoon",
+   "parent": null,
+   "year": 1987,
+   "dual": false,
+   "maker": "Ocean Software Limited",
+   "name": "Vs. Platoon",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "prgver0.ic4",
+    "chrver0.ic6"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 1,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!1",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 1,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 2,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 2,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 4,
+     "default": 0,
+     "name": "Demo sounds",
+     "loc": "SW1:!3",
+     "settings": [
+      {
+       "value": 4,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 24,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 192,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 160,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 128,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 96,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 32,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 64,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 224,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vstetris",
+   "parent": null,
+   "year": 1987,
+   "dual": false,
+   "maker": "Academysoft-Elorg",
+   "name": "Vs. Tetris",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "a000.6c",
+    "c000.6b",
+    "e000.6a",
+    "char.8b"
+   ],
+   "notes": [
+    "also compatible with 2C03, 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 1,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!1",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 2,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!2",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 4,
+     "name": "Difficulty",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 4,
+       "label": "Normal"
+      },
+      {
+       "value": 8,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!5",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 32,
+       "label": "RP2C03"
+      },
+      {
+       "value": 64,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 128,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 192,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "nvs_mightybj",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Tecmo",
+   "name": "Vs. Mighty Bomb Jack (Japan)",
+   "ppu": "RC2C05-02",
+   "rom_files": [
+    "1d.bin",
+    "1c.bin",
+    "1b.bin",
+    "1a.bin",
+    "2b.bin"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 16,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 8,
+       "label": "4"
+      },
+      {
+       "value": 24,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!7",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "jajamaru",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Jaleco",
+   "name": "Vs. Ninja Jajamaru Kun (Japan)",
+   "ppu": "RC2C05-01",
+   "rom_files": [
+    "10.bin",
+    "9.bin",
+    "8.bin",
+    "7.bin",
+    "12.bin",
+    "11.bin"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 16,
+       "label": "4"
+      },
+      {
+       "value": 8,
+       "label": "5"
+      },
+      {
+       "value": 24,
+       "label": "6"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!7",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "topgun",
+   "parent": null,
+   "year": 1987,
+   "dual": false,
+   "maker": "Konami",
+   "name": "Vs. Top Gun",
+   "ppu": "RC2C05-04",
+   "rom_files": [
+    "rc-003.u7"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives per Coin",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3 - 12 Max"
+      },
+      {
+       "value": 8,
+       "label": "2 - 9 Max"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "30k and Every 50k"
+      },
+      {
+       "value": 32,
+       "label": "50k and Every 100k"
+      },
+      {
+       "value": 16,
+       "label": "100k and Every 150k"
+      },
+      {
+       "value": 48,
+       "label": "200k and Every 200k"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "bnglngby",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo / Broderbund Software Inc.",
+   "name": "Vs. Raid on Bungeling Bay (RD4-2 B)",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "mds-rb4-2 b.6d",
+    "mds-rb4-2 b.6c",
+    "mds-rb4-2 b.6b",
+    "mds-rb4-2 b.6a",
+    "mds-rb4-2 b.8b",
+    "mds-rb4-2 b.8a",
+    "mds-rb4-2 b.1a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 8,
+       "label": "4"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!5",
+     "settings": [],
+     "comment": "stored in $f5, is it ever used?"
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 64,
+       "label": "Normal"
+      },
+      {
+       "value": 32,
+       "label": "Medium"
+      },
+      {
+       "value": 96,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!8",
+     "settings": [],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "supxevs",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Namco",
+   "name": "Vs. Super Xevious",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "prg2",
+    "prg1",
+    "cha"
+   ],
+   "notes": [
+    "also compatible with 2C04-0002, 2C04-0003, 2C04-0004 via dipswitches"
+   ],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 1,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!1",
+     "settings": [
+      {
+       "value": 0,
+       "label": "50k, 150k, every 150k"
+      },
+      {
+       "value": 1,
+       "label": "70k, 200k, every 200k"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 2,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 2,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 4,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!3",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Hidden Password Screen",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Yes"
+      },
+      {
+       "value": 8,
+       "label": "No"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 48,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 32,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 16,
+       "label": "1 coin, 2 credits"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 0,
+     "name": "PPU Type",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "RP2C04-0001"
+      },
+      {
+       "value": 64,
+       "label": "RP2C04-0002"
+      },
+      {
+       "value": 128,
+       "label": "RP2C04-0003"
+      },
+      {
+       "value": 192,
+       "label": "RP2C04-0004"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "duckhunt",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Duck Hunt (set DH3 E)",
+   "ppu": "2C03",
+   "rom_files": [
+    "mds-dh3 e.1d or 6d",
+    "mds-dh3 e.1c or 6c",
+    "mds-dh3 e.1b or 6b",
+    "mds-dh3 e.1a or 6a",
+    "mds-dh3 e.2b or 8b",
+    "mds-dh3 e.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 8,
+     "name": "Difficulty",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 24,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 32,
+     "name": "Misses per game",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "30000"
+      },
+      {
+       "value": 64,
+       "label": "50000"
+      },
+      {
+       "value": 128,
+       "label": "80000"
+      },
+      {
+       "value": 192,
+       "label": "100000"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "hogalley",
+   "parent": null,
+   "year": 1985,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Hogan's Alley (set HA4-1 E-1)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-ha4-1 e-1.1d or 6d",
+    "mds-ha4-1 e-1.1c or 6c",
+    "mds-ha4-1 e-1.1b or 6b",
+    "mds-ha4-1 e-1.1a or 6a",
+    "mds-ha4-1 e-1.2b or 8b",
+    "mds-ha4-1 e-1.2a or 8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 16,
+     "name": "Difficulty",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 24,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 32,
+     "name": "Misses per game",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "30000"
+      },
+      {
+       "value": 64,
+       "label": "50000"
+      },
+      {
+       "value": 128,
+       "label": "80000"
+      },
+      {
+       "value": 192,
+       "label": "100000"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "hogalleyi",
+   "parent": "hogalley",
+   "year": 1985,
+   "dual": false,
+   "maker": "bootleg (Sipem)",
+   "name": "Vs. Hogan's Alley (Italian bootleg)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-ha4_1d_or_6d.6d",
+    "mds-ha4_1c_or_6c.6c",
+    "mds-ha4_1b_or_6b.6b",
+    "mds-ha4_1a_or_6a.6a",
+    "mds-ha4_2b_or_8b",
+    "mds-ha4_2a_or_8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 16,
+     "name": "Difficulty",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 24,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 32,
+     "name": "Misses per game",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 0,
+     "name": "Bonus life",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "30000"
+      },
+      {
+       "value": 64,
+       "label": "50000"
+      },
+      {
+       "value": 128,
+       "label": "80000"
+      },
+      {
+       "value": 192,
+       "label": "100000"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsgshoe",
+   "parent": null,
+   "year": 1986,
+   "dual": false,
+   "maker": "Nintendo",
+   "name": "Vs. Gumshoe (set GM5)",
+   "ppu": "RC2C05-03",
+   "rom_files": [
+    "mds-gm5.1d",
+    "mds-gm5.1c",
+    "mds-gm5.1b",
+    "mds-gm5.1a",
+    "mds-gm5.2b",
+    "mds-gm5.2a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Hard"
+      },
+      {
+       "value": 24,
+       "label": "Hardest"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 32,
+       "label": "3"
+      },
+      {
+       "value": 0,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Bullets per Balloon",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "2"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Bonus Man Awarded",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "At 50000"
+      },
+      {
+       "value": 128,
+       "label": "None"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsfdf",
+   "parent": null,
+   "year": 1988,
+   "dual": false,
+   "maker": "Sunsoft",
+   "name": "Vs. Freedom Force",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "prg2",
+    "prg1",
+    "cha2.1"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "5 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 16,
+     "name": "Health Awarded At",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "20k/60k"
+      },
+      {
+       "value": 8,
+       "label": "20k/60k/Every 60k"
+      },
+      {
+       "value": 16,
+       "label": "10k/50k"
+      },
+      {
+       "value": 24,
+       "label": "10k/50k/Every 50k"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 96,
+     "default": 0,
+     "name": "Difficulty (Damage)",
+     "loc": "SW1:!6,!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "Easy"
+      },
+      {
+       "value": 0,
+       "label": "Normal"
+      },
+      {
+       "value": 32,
+       "label": "Hard"
+      },
+      {
+       "value": 96,
+       "label": "Hardest"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Difficulty (Enemy)",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Normal"
+      },
+      {
+       "value": 128,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vstennis",
+   "parent": null,
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Tennis (Japan/USA, set TE A-3)",
+   "ppu": "2C03",
+   "rom_files": [
+    "mds-te a-3.1d",
+    "mds-te a-2.1c",
+    "mds-te a-2.1b",
+    "mds-te a-2.1a",
+    "mds-te a.2b",
+    "mds-te a.2a",
+    "mds-te a-3.6d",
+    "mds-te a-2.6c",
+    "mds-te a-2.6b",
+    "mds-te a-2.6a",
+    "mds-te a.8b",
+    "mds-te a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 0,
+     "name": "Difficulty Vs. Player",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Raquet Size",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 16,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Extra Score",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1 Set"
+      },
+      {
+       "value": 32,
+       "label": "1 Game"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Court Color",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Green"
+      },
+      {
+       "value": 64,
+       "label": "Blue"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Copyright",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Japan"
+      },
+      {
+       "value": 128,
+       "label": "USA"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 24,
+     "default": 8,
+     "name": "Game Mode - Credits: 1VsC/2VsC/1Vs1/2Vs2",
+     "loc": "SW2:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "A - 1/1/2/2"
+      },
+      {
+       "value": 16,
+       "label": "B - 1/2/2/2"
+      },
+      {
+       "value": 8,
+       "label": "C - 1/1/2/4"
+      },
+      {
+       "value": 24,
+       "label": "D - 1/2/2/4"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 96,
+     "default": 0,
+     "name": "Rackets Per Game",
+     "loc": "SW2:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "4"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vstennisa",
+   "parent": "vstennis",
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Tennis (Japan/USA, set 2)",
+   "ppu": "2C03",
+   "rom_files": [
+    "mds-te.1d",
+    "mds-te.1c",
+    "mds-te.1b",
+    "mds-te.1a",
+    "mds-te a.2b",
+    "mds-te a.2a",
+    "mds-te.6d",
+    "mds-te.6c",
+    "mds-te.6b",
+    "mds-te.6a",
+    "mds-te a.8b",
+    "mds-te a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 0,
+     "name": "Difficulty Vs. Player",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Raquet Size",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 16,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Extra Score",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1 Set"
+      },
+      {
+       "value": 32,
+       "label": "1 Game"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Court Color",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Green"
+      },
+      {
+       "value": 64,
+       "label": "Blue"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Copyright",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Japan"
+      },
+      {
+       "value": 128,
+       "label": "USA"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 24,
+     "default": 8,
+     "name": "Game Mode - Credits: 1VsC/2VsC/1Vs1/2Vs2",
+     "loc": "SW2:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "A - 1/1/2/2"
+      },
+      {
+       "value": 16,
+       "label": "B - 1/2/2/2"
+      },
+      {
+       "value": 8,
+       "label": "C - 1/1/2/4"
+      },
+      {
+       "value": 24,
+       "label": "D - 1/2/2/4"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 96,
+     "default": 0,
+     "name": "Rackets Per Game",
+     "loc": "SW2:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "4"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vstennisb",
+   "parent": "vstennis",
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Tennis (Japan/USA, set 3)",
+   "ppu": "2C03",
+   "rom_files": [
+    "1d",
+    "1c",
+    "1b",
+    "1a",
+    "2b",
+    "2a",
+    "6d",
+    "6c",
+    "6b",
+    "6a",
+    "8b",
+    "8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Difficulty Vs. Computer",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 0,
+     "name": "Difficulty Vs. Player",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Raquet Size",
+     "loc": "SW1:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Large"
+      },
+      {
+       "value": 16,
+       "label": "Small"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Extra Score",
+     "loc": "SW1:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "1 Set"
+      },
+      {
+       "value": 32,
+       "label": "1 Game"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Court Color",
+     "loc": "SW1:!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Green"
+      },
+      {
+       "value": 64,
+       "label": "Blue"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Copyright",
+     "loc": "SW1:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Japan"
+      },
+      {
+       "value": 128,
+       "label": "USA"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 24,
+     "default": 8,
+     "name": "Game Mode - Credits: 1VsC/2VsC/1Vs1/2Vs2",
+     "loc": "SW2:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "A - 1/1/2/2"
+      },
+      {
+       "value": 16,
+       "label": "B - 1/2/2/2"
+      },
+      {
+       "value": 8,
+       "label": "C - 1/1/2/4"
+      },
+      {
+       "value": 24,
+       "label": "D - 1/2/2/4"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 96,
+     "default": 0,
+     "name": "Rackets Per Game",
+     "loc": "SW2:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "2"
+      },
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 64,
+       "label": "4"
+      },
+      {
+       "value": 32,
+       "label": "5"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "wrecking",
+   "parent": null,
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo",
+   "name": "Vs. Wrecking Crew",
+   "ppu": "RP2C04-0002",
+   "rom_files": [
+    "wr.1d",
+    "wr.1c",
+    "wr.1b",
+    "wr.1a",
+    "wr.2b",
+    "wr.2a",
+    "wr.6d",
+    "wr.6c",
+    "wr.6b",
+    "wr.6a",
+    "wr.8b",
+    "wr.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 2,
+       "label": "4"
+      },
+      {
+       "value": 1,
+       "label": "5"
+      },
+      {
+       "value": 3,
+       "label": "6"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 28,
+     "default": 24,
+     "name": "1st Bonus Life",
+     "loc": "SW1:!3,!4,!5,",
+     "settings": [
+      {
+       "value": 0,
+       "label": "20,000 Pts"
+      },
+      {
+       "value": 16,
+       "label": "30,000 Pts"
+      },
+      {
+       "value": 8,
+       "label": "40,000 Pts"
+      },
+      {
+       "value": 24,
+       "label": "50,000 Pts"
+      },
+      {
+       "value": 4,
+       "label": "70,000 Pts"
+      },
+      {
+       "value": 20,
+       "label": "80,000 Pts"
+      },
+      {
+       "value": 12,
+       "label": "100,000 Pts"
+      },
+      {
+       "value": 28,
+       "label": "None"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 224,
+     "default": 224,
+     "name": "Additional Bonus Lives",
+     "loc": "SW1:!6,!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "20,000 Pts"
+      },
+      {
+       "value": 128,
+       "label": "30,000 Pts"
+      },
+      {
+       "value": 64,
+       "label": "40,000 Pts"
+      },
+      {
+       "value": 192,
+       "label": "50,000 Pts"
+      },
+      {
+       "value": 32,
+       "label": "70,000 Pts"
+      },
+      {
+       "value": 96,
+       "label": "80,000 Pts"
+      },
+      {
+       "value": 160,
+       "label": "100,000 Pts"
+      },
+      {
+       "value": 224,
+       "label": "None"
+      }
+     ],
+     "comment": "Manual shows NONE as Factory Shipment Setting"
+    },
+    {
+     "bank": "DSW1",
+     "mask": 7,
+     "default": 1,
+     "name": "Coins per credit",
+     "loc": "SW2:!1,!2,!3",
+     "settings": [
+      {
+       "value": 7,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 3,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 0,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 24,
+     "default": 8,
+     "name": "Difficulty",
+     "loc": "SW2:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 24,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 32,
+     "default": 0,
+     "name": "Copyright",
+     "loc": "SW2:!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Japan"
+      },
+      {
+       "value": 32,
+       "label": "USA"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 64,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW2:!7",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW2:!8",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    }
+   ]
+  },
+  {
+   "set": "balonfgt",
+   "parent": null,
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo",
+   "name": "Vs. Balloon Fight (set BF4 A-3)",
+   "ppu": "RP2C04-0003",
+   "rom_files": [
+    "mds-bf4 a-3.1d",
+    "mds-bf4 a-3.1c",
+    "mds-bf4 a-3.1b",
+    "mds-bf4 a-3.1a",
+    "mds-bf4 a-3.2b",
+    "mds-bf4 a-3.2a",
+    "mds-bf4 a-3.6d",
+    "mds-bf4 a-3.6c",
+    "mds-bf4 a-3.6b",
+    "mds-bf4 a-3.6a",
+    "mds-bf4 a-3.8b",
+    "mds-bf4 a-3.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!4",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    },
+    {
+     "bank": "DSW0",
+     "mask": 16,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!5",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW1:!7",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    },
+    {
+     "bank": "DSW1",
+     "mask": 3,
+     "default": 0,
+     "name": "Lives",
+     "loc": "SW2:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 2,
+       "label": "4"
+      },
+      {
+       "value": 1,
+       "label": "5"
+      },
+      {
+       "value": 3,
+       "label": "6"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 12,
+     "default": 8,
+     "name": "Difficulty",
+     "loc": "SW2:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Hard"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 16,
+     "default": 0,
+     "name": "Enemy Regeneration",
+     "loc": "SW2:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Low"
+      },
+      {
+       "value": 16,
+       "label": "High"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 96,
+     "default": 64,
+     "name": "Bonus life",
+     "loc": "SW2:!6,!7",
+     "settings": [
+      {
+       "value": 0,
+       "label": "10,000 Pts"
+      },
+      {
+       "value": 64,
+       "label": "20,000 Pts"
+      },
+      {
+       "value": 32,
+       "label": "40,000 Pts"
+      },
+      {
+       "value": 96,
+       "label": "None"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 0,
+     "name": "Unused",
+     "loc": "SW2:!8",
+     "settings": [],
+     "comment": "Manual states this is Unused"
+    }
+   ]
+  },
+  {
+   "set": "vsmahjng",
+   "parent": null,
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Mahjong (Japan)",
+   "ppu": "2C03",
+   "rom_files": [
+    "mj.1c",
+    "mj.1b",
+    "mj.1a",
+    "mj.2b",
+    "mj.6c",
+    "mj.6b",
+    "mj.6a",
+    "mj.8b"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 1,
+     "default": 0,
+     "name": "Rules",
+     "loc": "SW1:!1",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Kansai"
+      },
+      {
+       "value": 1,
+       "label": "Kantou"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 6,
+     "default": 0,
+     "name": "Difficulty",
+     "loc": "SW1:!2,!3",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Easy"
+      },
+      {
+       "value": 4,
+       "label": "Normal"
+      },
+      {
+       "value": 2,
+       "label": "Hard"
+      },
+      {
+       "value": 6,
+       "label": "Hardest"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 8,
+     "default": 0,
+     "name": "Timer",
+     "loc": "SW1:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 0,
+     "name": "Initial Time",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 48,
+       "label": "30"
+      },
+      {
+       "value": 16,
+       "label": "45"
+      },
+      {
+       "value": 32,
+       "label": "60"
+      },
+      {
+       "value": 0,
+       "label": "90"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 0,
+     "name": "Additional Time",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 192,
+       "label": "8"
+      },
+      {
+       "value": 64,
+       "label": "12"
+      },
+      {
+       "value": 128,
+       "label": "15"
+      },
+      {
+       "value": 0,
+       "label": "20"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 8,
+     "default": 0,
+     "name": "Mawashi",
+     "loc": "SW2:!4",
+     "settings": [
+      {
+       "value": 8,
+       "label": "Tonnan"
+      },
+      {
+       "value": 0,
+       "label": "Tonton"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 16,
+     "default": 0,
+     "name": "Dora",
+     "loc": "SW2:!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Genbutsu"
+      },
+      {
+       "value": 16,
+       "label": "Next"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 96,
+     "default": 0,
+     "name": "Starting Points",
+     "loc": "SW2:!6,!7",
+     "settings": [
+      {
+       "value": 96,
+       "label": "15000"
+      },
+      {
+       "value": 32,
+       "label": "20000"
+      },
+      {
+       "value": 64,
+       "label": "25000"
+      },
+      {
+       "value": 0,
+       "label": "30000"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsbball",
+   "parent": null,
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo of America",
+   "name": "Vs. Baseball (US, set BA E-1)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-ba__1d_e-1.1d",
+    "mds-ba__1c_e-1.1c",
+    "mds-ba__1b_e-1.1b",
+    "mds-ba__1a_e-1.1a",
+    "mds-ba__2b_e.2b",
+    "mds-ba__2a_e.2a",
+    "mds-ba__6d_e-1.6d",
+    "mds-ba__6c_e-1.6c",
+    "mds-ba__6b_e-1.6b",
+    "mds-ba__6a_e-1.6a",
+    "mds-ba__8b_e.8b",
+    "mds-ba__8a_e.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 1,
+     "name": "Player Defense Strength",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 4,
+     "name": "Player Offense Strength",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 32,
+     "name": "Computer Defense Strength",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 32,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 48,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 128,
+     "name": "Computer Offense Strength",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 128,
+       "label": "Normal"
+      },
+      {
+       "value": 64,
+       "label": "Medium"
+      },
+      {
+       "value": 192,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 56,
+     "default": 48,
+     "name": "Starting Points",
+     "loc": "SW2:!4,!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "80 Pts"
+      },
+      {
+       "value": 32,
+       "label": "100 Pts"
+      },
+      {
+       "value": 16,
+       "label": "150 Pts"
+      },
+      {
+       "value": 48,
+       "label": "200 Pts"
+      },
+      {
+       "value": 8,
+       "label": "250 Pts"
+      },
+      {
+       "value": 40,
+       "label": "300 Pts"
+      },
+      {
+       "value": 24,
+       "label": "350 Pts"
+      },
+      {
+       "value": 56,
+       "label": "400 Pts"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 64,
+     "default": 0,
+     "name": "Bonus Play",
+     "loc": "SW2:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsbballj",
+   "parent": "vsbball",
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Baseball (Japan, set BA A-3)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-ba a-3.1d",
+    "mds-ba a-3.1c",
+    "mds-ba a-3.1b",
+    "mds-ba a-3.1a",
+    "mds-ba a.2b",
+    "mds-ba a.2a",
+    "mds-ba a-3.6d",
+    "mds-ba a-3.6c",
+    "mds-ba a-3.6b",
+    "mds-ba a-3.6a",
+    "mds-ba a.8b",
+    "mds-ba a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 1,
+     "name": "Player Defense Strength",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 4,
+     "name": "Player Offense Strength",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 32,
+     "name": "Computer Defense Strength",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 32,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 48,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 128,
+     "name": "Computer Offense Strength",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 128,
+       "label": "Normal"
+      },
+      {
+       "value": 64,
+       "label": "Medium"
+      },
+      {
+       "value": 192,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 56,
+     "default": 48,
+     "name": "Starting Points",
+     "loc": "SW2:!4,!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "80 Pts"
+      },
+      {
+       "value": 32,
+       "label": "100 Pts"
+      },
+      {
+       "value": 16,
+       "label": "150 Pts"
+      },
+      {
+       "value": 48,
+       "label": "200 Pts"
+      },
+      {
+       "value": 8,
+       "label": "250 Pts"
+      },
+      {
+       "value": 40,
+       "label": "300 Pts"
+      },
+      {
+       "value": 24,
+       "label": "350 Pts"
+      },
+      {
+       "value": 56,
+       "label": "400 Pts"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 64,
+     "default": 0,
+     "name": "Bonus Play",
+     "loc": "SW2:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsbballja",
+   "parent": "vsbball",
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Baseball (Japan, set BA A-2)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-ba a-2.1d",
+    "mds-ba a-2.1c",
+    "mds-ba a-2.1b",
+    "mds-ba a-2.1a",
+    "mds-ba a.2b",
+    "mds-ba a.2a",
+    "mds-ba a-2.6d",
+    "mds-ba a-2.6c",
+    "mds-ba a-2.6b",
+    "mds-ba a-2.6a",
+    "mds-ba a.8b",
+    "mds-ba a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 1,
+     "name": "Player Defense Strength",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 4,
+     "name": "Player Offense Strength",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 32,
+     "name": "Computer Defense Strength",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 32,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 48,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 128,
+     "name": "Computer Offense Strength",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 128,
+       "label": "Normal"
+      },
+      {
+       "value": 64,
+       "label": "Medium"
+      },
+      {
+       "value": 192,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 56,
+     "default": 48,
+     "name": "Starting Points",
+     "loc": "SW2:!4,!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "80 Pts"
+      },
+      {
+       "value": 32,
+       "label": "100 Pts"
+      },
+      {
+       "value": 16,
+       "label": "150 Pts"
+      },
+      {
+       "value": 48,
+       "label": "200 Pts"
+      },
+      {
+       "value": 8,
+       "label": "250 Pts"
+      },
+      {
+       "value": 40,
+       "label": "300 Pts"
+      },
+      {
+       "value": 24,
+       "label": "350 Pts"
+      },
+      {
+       "value": 56,
+       "label": "400 Pts"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 64,
+     "default": 0,
+     "name": "Bonus Play",
+     "loc": "SW2:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "vsbballjb",
+   "parent": "vsbball",
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo Co., Ltd.",
+   "name": "Vs. Baseball (Japan, set BA A-1)",
+   "ppu": "RP2C04-0001",
+   "rom_files": [
+    "mds-ba a-1.1d",
+    "mds-ba a-1.1c",
+    "mds-ba a-1.1b",
+    "mds-ba a-1.1a",
+    "mds-ba a.2b",
+    "mds-ba a.2a",
+    "mds-ba a-1.6d",
+    "mds-ba a-1.6c",
+    "mds-ba a-1.6b",
+    "mds-ba a-1.6a",
+    "mds-ba a.8b",
+    "mds-ba a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 3,
+     "default": 1,
+     "name": "Player Defense Strength",
+     "loc": "SW1:!1,!2",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 2,
+       "label": "Normal"
+      },
+      {
+       "value": 1,
+       "label": "Medium"
+      },
+      {
+       "value": 3,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 12,
+     "default": 4,
+     "name": "Player Offense Strength",
+     "loc": "SW1:!3,!4",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 8,
+       "label": "Normal"
+      },
+      {
+       "value": 4,
+       "label": "Medium"
+      },
+      {
+       "value": 12,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 48,
+     "default": 32,
+     "name": "Computer Defense Strength",
+     "loc": "SW1:!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 32,
+       "label": "Normal"
+      },
+      {
+       "value": 16,
+       "label": "Medium"
+      },
+      {
+       "value": 48,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 192,
+     "default": 128,
+     "name": "Computer Offense Strength",
+     "loc": "SW1:!7,!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Weak"
+      },
+      {
+       "value": 128,
+       "label": "Normal"
+      },
+      {
+       "value": 64,
+       "label": "Medium"
+      },
+      {
+       "value": 192,
+       "label": "Strong"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 6,
+     "default": 0,
+     "name": "Coins per credit",
+     "loc": "SW2:!2,!3",
+     "settings": [
+      {
+       "value": 2,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 6,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 56,
+     "default": 48,
+     "name": "Starting Points",
+     "loc": "SW2:!4,!5,!6",
+     "settings": [
+      {
+       "value": 0,
+       "label": "80 Pts"
+      },
+      {
+       "value": 32,
+       "label": "100 Pts"
+      },
+      {
+       "value": 16,
+       "label": "150 Pts"
+      },
+      {
+       "value": 48,
+       "label": "200 Pts"
+      },
+      {
+       "value": 8,
+       "label": "250 Pts"
+      },
+      {
+       "value": 40,
+       "label": "300 Pts"
+      },
+      {
+       "value": 24,
+       "label": "350 Pts"
+      },
+      {
+       "value": 56,
+       "label": "400 Pts"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 64,
+     "default": 0,
+     "name": "Bonus Play",
+     "loc": "SW2:!7",
+     "settings": [
+      {
+       "value": 64,
+       "label": "Off"
+      },
+      {
+       "value": 0,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 128,
+     "name": "Demo sounds",
+     "loc": "SW2:!8",
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  },
+  {
+   "set": "iceclmrd",
+   "parent": null,
+   "year": 1984,
+   "dual": true,
+   "maker": "Nintendo",
+   "name": "Vs. Ice Climber Dual (set IC4-4 A-1)",
+   "ppu": "RP2C04-0004",
+   "rom_files": [
+    "mds-ic4-4 a.1d",
+    "mds-ic4-4 a.1c",
+    "mds-ic4-4 a-1.1b",
+    "mds-ic4-4 a.1a",
+    "mds-ic4-4 a.2b",
+    "mds-ic4-4 a.2a",
+    "mds-ic4-4 a.6d",
+    "mds-ic4-4 a.6c",
+    "mds-ic4-4 a.6b",
+    "mds-ic4-4 a.6a",
+    "mds-ic4-4 a.8b",
+    "mds-ic4-4 a.8a"
+   ],
+   "notes": [],
+   "dips": [
+    {
+     "bank": "DSW0",
+     "mask": 7,
+     "default": 0,
+     "name": "Coinage (Left Side)",
+     "loc": "SW1:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 24,
+     "default": 0,
+     "name": "Lives (Left Side)",
+     "loc": "SW1:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 16,
+       "label": "4"
+      },
+      {
+       "value": 8,
+       "label": "5"
+      },
+      {
+       "value": 24,
+       "label": "7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 64,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW1:!7",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW0",
+     "mask": 128,
+     "default": 0,
+     "name": "Service Mode (Left Side)",
+     "loc": null,
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 7,
+     "default": 0,
+     "name": "Coinage (Right Side)",
+     "loc": "SW2:!1,!2,!3",
+     "settings": [
+      {
+       "value": 3,
+       "label": "4 coins, 1 credit"
+      },
+      {
+       "value": 5,
+       "label": "3 coins, 1 credit"
+      },
+      {
+       "value": 1,
+       "label": "2 coins, 1 credit"
+      },
+      {
+       "value": 0,
+       "label": "1 coin, 1 credit"
+      },
+      {
+       "value": 4,
+       "label": "1 coin, 2 credits"
+      },
+      {
+       "value": 2,
+       "label": "1 coin, 3 credits"
+      },
+      {
+       "value": 6,
+       "label": "1 coin, 4 credits"
+      },
+      {
+       "value": 7,
+       "label": "Free play"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 24,
+     "default": 0,
+     "name": "Lives (Right Side)",
+     "loc": "SW2:!4,!5",
+     "settings": [
+      {
+       "value": 0,
+       "label": "3"
+      },
+      {
+       "value": 16,
+       "label": "4"
+      },
+      {
+       "value": 8,
+       "label": "5"
+      },
+      {
+       "value": 24,
+       "label": "7"
+      }
+     ],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 32,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW2:!6",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 64,
+     "default": 0,
+     "name": "Unknown",
+     "loc": "SW2:!7",
+     "settings": [],
+     "comment": ""
+    },
+    {
+     "bank": "DSW1",
+     "mask": 128,
+     "default": 0,
+     "name": "Service Mode (Right Side)",
+     "loc": null,
+     "settings": [
+      {
+       "value": 0,
+       "label": "Off"
+      },
+      {
+       "value": 128,
+       "label": "On"
+      }
+     ],
+     "comment": ""
+    }
+   ]
+  }
+ ]
+}

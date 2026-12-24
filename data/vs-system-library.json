@@ -1,0 +1,8716 @@
+{
+ "dataset": "The VS. System Library — Nintendo VS. UniSystem and DualSystem titles, with the chip each needs",
+ "description": "One entry per Nintendo VS. System title: the cabinet it was built for, the picture chip (PPU) it needs, where its ROMs sit, its DIP switch settings and what has been made for it since. Each chip carries a confidence note: read off a board at Orlandu's Arcade, two references agreeing, references differing, or a single reference. DIP tables are from the MAME driver and have not been tried on hardware here. This is not a count of the games Nintendo released; titles with no documented board are listed apart with a status.",
+ "source": "https://www.orlandu.com/vs-system-library.html",
+ "reference": "John's Arcade, https://www.johnsarcade.com/nintendo_vs_ppu_info.php — manuals, artwork, DIP sheets and conversion notes for the VS. System; none of it is reproduced here.",
+ "credits": [
+  "MAME, src/mame/nintendo/vsnes.cpp (BSD-3-Clause; Pierpaolo Prazzoli, Brad Oliver, Fabio Priuli): sets, palettes and DIP definitions",
+  "John's Arcade: the reference each chip is compared against",
+  "KLOV forums: the patched sets by member 2600"
+ ],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "credit": "Orlandu's Arcade (https://www.orlandu.com)",
+ "rows": [
+  {
+   "id": "balloon-fight",
+   "title": "VS. Balloon Fight",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "DualSystem",
+   "ppu": {
+    "chip": "RP2C04-0003",
+    "display": "RP2C04-0003",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0003",
+    "johns_arcade": [
+     "RP2C04-0003"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Balloon Fight (set BF4 A-3)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     },
+     {
+      "bank": "SW2",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "6"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Enemy Regeneration",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Low",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "High"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "10,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "20,000 Pts",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "40,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "None"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Balloon Fight (set BF4 A-3)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-balloon-fight"
+  },
+  {
+   "id": "baseball",
+   "title": "VS. Baseball",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "DualSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001, one on each side. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "Twelve EPROMs in the main-board sockets, six per side",
+   "dip_switches": {
+    "source": "MAME driver, set Baseball (US, set BA E-1)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Player Defense Strength",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Weak"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Strong"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "Player Offense Strength",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Weak"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Strong"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Computer Defense Strength",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Weak"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Strong"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7,
+         8
+        ],
+        "sets": "Computer Offense Strength",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Weak"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Strong"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "bank": "SW2",
+      "rows": [
+       {
+        "switches": [
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5,
+         6
+        ],
+        "sets": "Starting Points",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "80 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "100 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "150 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "200 Pts",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "250 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "300 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "350 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "400 Pts"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Bonus Play",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "On",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Off"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Baseball (US, set BA E-1)",
+    "VS. Baseball (Japan, set BA A-3)",
+    "VS. Baseball (Japan, set BA A-2)",
+    "VS. Baseball (Japan, set BA A-1)"
+   ],
+   "notes": [
+    "MAME holds a US set and three Japan sets."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-baseball"
+  },
+  {
+   "id": "battle-city",
+   "title": "VS. Battle City",
+   "maker": "Namco",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": null,
+    "display": "Set by DIP switch",
+    "dip_selectable": [
+     "RP2C04-0001",
+     "RP2C04-0002",
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "confidence": "sources differ",
+    "note": "John's Arcade files it under the RC2C03B. MAME's driver has two switches choose among the four RP2C04 chips, with no 2C03 setting. No board here to settle it.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RC2C03B"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Battle City",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1
+        ],
+        "sets": "Credits for 2 Players",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "1"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         2
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "5"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "On",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Off"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0001",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "RP2C04-0003"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "RP2C04-0002"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "RP2C04-0004"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Battle City"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: RP2C04-0001, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-battle-city"
+  },
+  {
+   "id": "castlevania",
+   "title": "VS. Castlevania",
+   "maker": "Konami",
+   "year": 1987,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002"
+    ],
+    "board_here": "RP2C04-0002"
+   },
+   "roms": "On a Konami MDS-EXP2-01 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Castlevania",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Bonus points",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Timer x 4, Hearts x 40",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Timer x 6, Hearts x 60"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Timer x 8, Hearts x 80"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Timer x 9, Hearts x 90"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Castlevania"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "John's notes cover converting this board to another title.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-castlevania"
+  },
+  {
+   "id": "clu-clu-land",
+   "title": "VS. Clu Clu Land",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0004",
+    "display": "RP2C04-0004",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0004",
+    "johns_arcade": [
+     "RP2C04-0004"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Clu Clu Land",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Credits for 2 Players",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "1"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Clu Clu Land"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-clu-clu-land"
+  },
+  {
+   "id": "dr-mario",
+   "title": "VS. Dr. Mario",
+   "maker": "Nintendo",
+   "year": 1990,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0003",
+    "display": "RP2C04-0003",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0003. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0003",
+    "johns_arcade": [
+     "RP2C04-0003"
+    ],
+    "board_here": "RP2C04-0003"
+   },
+   "roms": "On a Nintendo MDS-VS1-01 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Dr. Mario",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Drop Rate Increases After",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "7 Pills"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "9 Pills"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "8 Pills"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "10 Pills",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "Virus Level",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "7"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Drop Speed Up",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Slow",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Fast"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Fastest"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Free play",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Dr. Mario"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-dr-mario"
+  },
+  {
+   "id": "duck-hunt",
+   "title": "VS. Duck Hunt",
+   "maker": "Nintendo",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "light_gun": true,
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C03C",
+    "display": "RP2C03C",
+    "confidence": "checked here",
+    "note": "Read off a board here: RP2C03C. MAME's driver names the RP2C03B or RC2C03B, and John's Arcade lists the RC2C03B and the RC2C03C. All are 2C03-family chips.",
+    "mame": "RP2C03B or RC2C03B",
+    "johns_arcade": [
+     "RC2C03B",
+     "RC2C03C"
+    ],
+    "board_here": "RP2C03C"
+   },
+   "roms": "EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Duck Hunt (set DH3 E)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Misses per game",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "5",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         7,
+         8
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "30000",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "80000"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "50000"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "100000"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Duck Hunt (set DH3 E)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "The set photographed here has a hand-labeled high-score-save and free-play EPROM in the 1D/6D socket.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "The cabinet it runs in",
+     "https://www.orlandu.com/vs-unisystem.html"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-duck-hunt"
+  },
+  {
+   "id": "excitebike",
+   "title": "VS. Excitebike",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0003",
+    "display": "RP2C04-0003",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0003. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0003",
+    "johns_arcade": [
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "board_here": "RP2C04-0003"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Excitebike (set EB4-3 E)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Bonus Bike",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "100k and Every 50k",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Every 100k"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "100k Only"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "None"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "1st Half Qualifying Time",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "2nd Half Qualifying Time",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Excitebike (set EB4-3 E)",
+    "VS. Excitebike (set EB4-3 ?)",
+    "VS. Excitebike (set EB4-4 A)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "MAME also holds a set labeled EB4-4 A that loads the RP2C04-0004 palette; John's Arcade lists a Japan version under the same chip.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "The cabinet it runs in",
+     "https://www.orlandu.com/red-tent.html"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-excitebike"
+  },
+  {
+   "id": "freedom-force",
+   "title": "VS. Freedom Force",
+   "maker": "Sunsoft",
+   "year": 1988,
+   "kind": "game",
+   "status": "Released",
+   "light_gun": true,
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "On a Namco/Nintendo 8605194200 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Freedom Force",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Health Awarded At",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "20k/60k"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "10k/50k",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "20k/60k/Every 60k"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "10k/50k/Every 50k"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Difficulty (Damage)",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Hard"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hardest"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Difficulty (Enemy)",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Freedom Force"
+   ],
+   "notes": [
+    "John's notes cover converting this board to another title."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-freedom-force"
+  },
+  {
+   "id": "from-below",
+   "title": "VS. From Below",
+   "maker": "Matt Hughson",
+   "year": 2020,
+   "kind": "homebrew",
+   "status": "Homebrew",
+   "cabinet": "UniSystem or DualSystem",
+   "ppu": {
+    "chip": null,
+    "display": "RP2C04-0001 to -0004, 2C03 or 2C05",
+    "confidence": "one source",
+    "note": "Everything here is the author's own description.",
+    "sources": [
+     "The author"
+    ]
+   },
+   "roms": "On the main board",
+   "notes": [
+    "A new game written for the VS. System, with coin play, an attract mode and a high-score table. Its author lists support for six chips and for both cabinets, and gives the EPROM files away. A first VS. beta appeared in December 2020; the build offered is Beta 0.10.0, from January 2021."
+   ],
+   "links": [
+    [
+     "The author's page",
+     "https://mhughson.itch.io/from-below"
+    ]
+   ],
+   "dip_switches": null,
+   "mame_sets": [],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-from-below"
+  },
+  {
+   "id": "golf",
+   "title": "VS. Golf",
+   "also_known_as": "VS. Stroke & Match Golf",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002",
+     "RC2C03B"
+    ],
+    "board_here": "RP2C04-0002"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Stroke & Match Golf (Men Version, set GF4-2 F)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "Free play"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Hole Size",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Large",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Small"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Points per Stroke",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easier",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Harder"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Starting Points",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "13"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "10"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "20"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "16",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Difficulty Vs. Computer",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Stroke & Match Golf (Men Version, set GF4-2 F)",
+    "VS. Stroke & Match Golf (Men Version, set GF4-2 ?)",
+    "VS. Stroke & Match Golf (Men Version) (Japan, set GF3 B)"
+   ],
+   "notes": [
+    "MAME's Japan set (GF3 B) loads the 2C03 palette, and John's Arcade lists a Japan version under the RC2C03B."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-golf"
+  },
+  {
+   "id": "goonies",
+   "title": "VS. The Goonies",
+   "maker": "Konami",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0003",
+    "display": "RP2C04-0003",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0003. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0003",
+    "johns_arcade": [
+     "RP2C04-0003"
+    ],
+    "board_here": "RP2C04-0003"
+   },
+   "roms": "On a Konami MDS-EXP1-01 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set The Goonies (set E)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "4",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "3"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "40000",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "50000"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "60000"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "70000"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Timer",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Slow",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Fast"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. The Goonies (set E)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "John's notes cover converting this board to another title.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-goonies"
+  },
+  {
+   "id": "gradius",
+   "title": "VS. Gradius",
+   "maker": "Konami",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "On a Konami MDS-EXP1-01 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Gradius (US, set GR E)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "4",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "3"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Bonus",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "100k",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "200k"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "300k"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "400k"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Gradius (US, set GR E)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "John's notes cover converting this board to another title.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-gradius"
+  },
+  {
+   "id": "gumshoe",
+   "title": "VS. Gumshoe",
+   "maker": "Nintendo",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "light_gun": true,
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RC2C05-03",
+    "display": "RC2C05-03",
+    "confidence": "checked here",
+    "note": "Read off the board here: RC2C05-03. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RC2C05-03",
+    "johns_arcade": [
+     "RC2C05-03"
+    ],
+    "board_here": "RC2C05-03"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Gumshoe (set GM5)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Hard"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hardest"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "5",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "3"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Bullets per Balloon",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Bonus Man Awarded",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "At 50000",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "None"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Gumshoe (set GM5)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-gumshoe"
+  },
+  {
+   "id": "hogans-alley",
+   "title": "VS. Hogan's Alley",
+   "maker": "Nintendo",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "light_gun": true,
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Hogan's Alley (set HA4-1 E-1)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Misses per game",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "5",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         7,
+         8
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "30000",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "80000"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "50000"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "100000"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Hogan's Alley (set HA4-1 E-1)",
+    "VS. Hogan's Alley (Italian bootleg)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "MAME also lists an Italian bootleg on a Nintendo main board; it does not run in MAME.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-hogans-alley"
+  },
+  {
+   "id": "ice-climber",
+   "title": "VS. Ice Climber",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0004",
+    "display": "RP2C04-0004",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0004. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0004",
+    "johns_arcade": [
+     "RP2C04-0004"
+    ],
+    "board_here": "RP2C04-0004"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Ice Climber (set IC4-4 B-1)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "7"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Time before bear appears",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Long",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Short"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Ice Climber (set IC4-4 B-1)",
+    "VS. Ice Climber (set IC4-4 ?)"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-ice-climber"
+  },
+  {
+   "id": "ice-climber-dual",
+   "title": "VS. Ice Climber Dual",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "DualSystem",
+   "ppu": {
+    "chip": "RP2C04-0004",
+    "display": "RP2C04-0004",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0004",
+    "johns_arcade": [
+     "RP2C04-0004"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Ice Climber Dual (set IC4-4 A-1)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coinage (Left Side)",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Lives (Left Side)",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "7"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Service Mode (Left Side)",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "bank": "SW2",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coinage (Right Side)",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Lives (Right Side)",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "7"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Service Mode (Right Side)",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Ice Climber Dual (set IC4-4 A-1)"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-ice-climber-dual"
+  },
+  {
+   "id": "ladies-golf",
+   "title": "VS. Ladies Golf",
+   "also_known_as": "VS. Stroke & Match Golf, Ladies Version",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002"
+    ],
+    "board_here": "RP2C04-0002"
+   },
+   "roms": "EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Stroke & Match Golf (Ladies Version, set LG4 E)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "Free play"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Hole Size",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Large",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Small"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Points per Stroke",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easier",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Harder"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Starting Points",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "13"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "10"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "20"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "16",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Difficulty Vs. Computer",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Stroke & Match Golf (Ladies Version, set LG4 E)",
+    "VS. Stroke & Match Golf (Ladies Version, set LG4 ?)"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-ladies-golf"
+  },
+  {
+   "id": "mach-rider",
+   "title": "VS. Mach Rider",
+   "maker": "Nintendo",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002",
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0002"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Mach Rider (Endurance Course Version)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Time",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "280 (Easy)",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "250"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "220"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "200 (Hard)"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Enemies",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Less",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "More"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Mach Rider (Endurance Course Version)",
+    "VS. Mach Rider (Fighting Course Version, set MR4-1 A)"
+   ],
+   "notes": [
+    "This is the Endurance Course version. MAME's Fighting Course set (MR4-1 A) loads the RP2C04-0001 palette; John's Arcade lists a Japan version under the same chip."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-mach-rider"
+  },
+  {
+   "id": "mahjong",
+   "title": "VS. Mahjong",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "DualSystem",
+   "ppu": {
+    "chip": "RP2C03B or RC2C03B",
+    "display": "RP2C03B or RC2C03B",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C03B or RC2C03B",
+    "johns_arcade": [
+     "RC2C03B"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Mahjong (Japan)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1
+        ],
+        "sets": "Rules",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Kansai",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Kantou"
+         }
+        ]
+       },
+       {
+        "switches": [
+         2,
+         3
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Hard"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hardest"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Timer",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "On",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Off"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Initial Time",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "90",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "60"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "45"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "30"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7,
+         8
+        ],
+        "sets": "Additional Time",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "20",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "15"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "12"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "8"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "bank": "SW2",
+      "rows": [
+       {
+        "switches": [
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Mawashi",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Tonton",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Tonnan"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Dora",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Genbutsu",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Next"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Starting Points",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "30000",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "25000"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "20000"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "15000"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Mahjong (Japan)"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-mahjong"
+  },
+  {
+   "id": "mighty-bomb-jack",
+   "title": "VS. Mighty Bomb Jack",
+   "maker": "Tecmo",
+   "year": 1986,
+   "kind": "game",
+   "status": "Dumped; release not confirmed",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RC2C05-02",
+    "display": "RC2C05-02",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RC2C05-02",
+    "johns_arcade": [
+     "RC2C05-02"
+    ]
+   },
+   "roms": "Not stated",
+   "dip_switches": {
+    "source": "MAME driver, set Mighty Bomb Jack (Japan)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "5 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "2"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "5"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Mighty Bomb Jack (Japan)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "Dumped and in MAME; Wikipedia lists it as canceled before release.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-mighty-bomb-jack"
+  },
+  {
+   "id": "ninja-jajamaru-kun",
+   "title": "VS. Ninja JaJaMaru-kun",
+   "maker": "Jaleco",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RC2C05-01",
+    "display": "RC2C05-01",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RC2C05-01",
+    "johns_arcade": [
+     "RC2C05-01"
+    ]
+   },
+   "roms": "Not stated",
+   "dip_switches": {
+    "source": "MAME driver, set Ninja Jajamaru Kun (Japan)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "6"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Ninja Jajamaru Kun (Japan)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-ninja-jajamaru-kun"
+  },
+  {
+   "id": "pinball",
+   "title": "VS. Pinball",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001",
+     "RC2C03B"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Pinball (US, set PN4 E-1)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "Free play"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Side Drain Walls",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "High",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Low"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "50000",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "70000"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Balls",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Ball speed",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Slow",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Fast"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Pinball (US, set PN4 E-1)",
+    "VS. Pinball (Japan, set PN3 B)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "MAME's Japan set (PN3 B) loads the 2C03 palette, and John's Arcade lists a Japan version under the RC2C03B.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-pinball"
+  },
+  {
+   "id": "platoon",
+   "title": "VS. Platoon",
+   "maker": "Sunsoft",
+   "year": 1987,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "On a Sunsoft 2UNI-E01 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Platoon",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1
+        ],
+        "sets": "Not documented",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On"
+         }
+        ]
+       },
+       {
+        "switches": [
+         2
+        ],
+        "sets": "Not documented",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "On",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Off"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Platoon"
+   ],
+   "notes": [
+    "MAME credits Ocean Software; the daughter card here is Sunsoft's."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-platoon"
+  },
+  {
+   "id": "rbi-baseball",
+   "title": "VS. R.B.I. Baseball",
+   "also_known_as": "VS. Atari R.B.I. Baseball",
+   "maker": "Namco / Atari Games",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "dip_selectable": [
+     "RP2C04-0001",
+     "RP2C03",
+     "RP2C04-0002",
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. That is the chip MAME's driver expects with the selector switches off, and the one John's Arcade lists.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "On a daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Atari R.B.I. Baseball (set 1)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "1p/inn, 2p/inn, Time/Min",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3, 2, 6"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4, 3, 7"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "2, 1, 3"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "2, 2, 4",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "On",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Off"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0001",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "RP2C04-0003"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "RP2C04-0002"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "RP2C04-0004"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "RP2C03"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Atari R.B.I. Baseball (set 1)",
+    "VS. Atari R.B.I. Baseball (set 2)"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: RP2C04-0001, 2C03, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.",
+    "John's notes cover converting this board to another title."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-rbi-baseball"
+  },
+  {
+   "id": "raid-on-bungeling-bay",
+   "title": "VS. Raid on Bungeling Bay",
+   "maker": "Nintendo / Broderbund",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Raid on Bungeling Bay (RD4-2 B)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "4"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Raid on Bungeling Bay (RD4-2 B)"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-raid-on-bungeling-bay"
+  },
+  {
+   "id": "skate-kids",
+   "title": "VS. Skate Kids",
+   "maker": "Two-Bit Score",
+   "year": 1988,
+   "kind": "hack",
+   "status": "Hack",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0004",
+    "display": "RP2C04-0004",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0004",
+    "johns_arcade": [
+     "RP2C04-0004"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Skate Kids. (Graphic hack of Super Mario Bros.)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 5 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "100 Coins"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "150 Coins"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "200 Coins",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "250 Coins"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Timer",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Slow",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Fast"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Continue Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "4",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Super Mario Bros. (set SM4-4 E)",
+    "VS. Super Mario Bros. (set ?, harder)",
+    "VS. Super Mario Bros. (bootleg with Z80, set 1)",
+    "VS. Super Mario Bros. (bootleg with Z80, set 2)",
+    "VS. Skate Kids. (Graphic hack of Super Mario Bros.)"
+   ],
+   "notes": [
+    "A graphics hack of VS. Super Mario Bros."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-skate-kids"
+  },
+  {
+   "id": "slalom",
+   "title": "VS. Slalom",
+   "maker": "Rare",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0002. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002"
+    ],
+    "board_here": "RP2C04-0002"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Slalom",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Freestyle Points",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Left / Right",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hold Time"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Allow continue",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Yes",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "No"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Inverted input",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Slalom"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-slalom"
+  },
+  {
+   "id": "soccer",
+   "title": "VS. Soccer",
+   "maker": "Nintendo",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0003",
+    "display": "RP2C04-0003",
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0003, with EPROMs labeled MDS-SC4. MAME holds two sets: SC4-3 loads the same palette and SC4-2 A loads the RP2C04-0002. John's Arcade lists the RP2C04-0003.",
+    "mame": "RP2C04-0003",
+    "johns_arcade": [
+     "RP2C04-0003"
+    ],
+    "board_here": "RP2C04-0003"
+   },
+   "roms": "Six EPROMs in the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Soccer (set SC4-3 ?)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Points Timer",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "600 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "800 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "1000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "1200 Pts",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Soccer (set SC4-2 A)",
+    "VS. Soccer (set SC4-3 ?)"
+   ],
+   "notes": [],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-soccer"
+  },
+  {
+   "id": "star-luster",
+   "title": "VS. Star Luster",
+   "maker": "Namco",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": null,
+    "display": "Set by DIP switch",
+    "dip_selectable": [
+     "RP2C03",
+     "RP2C04-0001",
+     "RP2C04-0002",
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade agree on the chip it starts on.",
+    "mame": "RP2C03B or RC2C03B",
+    "johns_arcade": [
+     "RC2C03B"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Star Luster",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "RP2C03",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0001"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "RP2C04-0003"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "RP2C04-0002"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "RP2C04-0004"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Star Luster"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: 2C03, RP2C04-0001, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C03B or RC2C03B."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-star-luster"
+  },
+  {
+   "id": "super-mario-bros",
+   "title": "VS. Super Mario Bros.",
+   "maker": "Nintendo",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0004",
+    "display": "RP2C04-0004",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip. The board in the UniSystem here is on record with it too, but has not been photographed.",
+    "mame": "RP2C04-0004",
+    "johns_arcade": [
+     "RP2C04-0004"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Super Mario Bros. (set SM4-4 E)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 5 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "100 Coins"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "150 Coins"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "200 Coins",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "250 Coins"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Timer",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Slow",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Fast"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Continue Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "4",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Super Mario Bros. (set SM4-4 E)",
+    "VS. Super Mario Bros. (set ?, harder)",
+    "VS. Super Mario Bros. (bootleg with Z80, set 1)",
+    "VS. Super Mario Bros. (bootleg with Z80, set 2)",
+    "VS. Skate Kids. (Graphic hack of Super Mario Bros.)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "MAME also holds a harder set and two bootlegs built on Z80 boards. The board in the UniSystem here runs a high-score-save version.",
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "The cabinet it runs in",
+     "https://www.orlandu.com/vs-unisystem.html"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-super-mario-bros"
+  },
+  {
+   "id": "super-sky-kid",
+   "title": "VS. Super Sky Kid",
+   "maker": "Namco",
+   "year": 1985,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "dip_selectable": [
+     "RP2C04-0001",
+     "RP2C03",
+     "RP2C04-0002",
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. That is the chip MAME's driver expects with the selector switches off, and the one John's Arcade lists.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "On a Namco/Nintendo 8605194200 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Super SkyKid",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "2"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "3",
+          "default": true
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0001",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "RP2C04-0003"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "RP2C04-0002"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "RP2C04-0004"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "RP2C03"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Super SkyKid"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: RP2C04-0001, 2C03, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.",
+    "John's notes cover converting this board to another title."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-super-sky-kid"
+  },
+  {
+   "id": "super-xevious",
+   "title": "VS. Super Xevious",
+   "maker": "Namco",
+   "year": 1986,
+   "kind": "game",
+   "status": "Released",
+   "region": "Japan",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0001",
+    "display": "RP2C04-0001",
+    "dip_selectable": [
+     "RP2C04-0001",
+     "RP2C04-0002",
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0001. That is the chip MAME's driver expects with the selector switches off, and the one John's Arcade lists.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RP2C04-0001"
+    ],
+    "board_here": "RP2C04-0001"
+   },
+   "roms": "On a Namco/Nintendo 8605194200 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Super Xevious",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "50k, 150k, every 150k",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "70k, 200k, every 200k"
+         }
+        ]
+       },
+       {
+        "switches": [
+         2
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "5"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Hidden Password Screen",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Yes",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "No"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0001",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "RP2C04-0003"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "RP2C04-0002"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "RP2C04-0004"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Super Xevious"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: RP2C04-0001, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.",
+    "John's notes cover converting this board to another title."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-super-xevious"
+  },
+  {
+   "id": "tko-boxing",
+   "title": "VS. T.K.O. Boxing",
+   "maker": "Namco / Data East USA",
+   "year": 1987,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RP2C04-0003",
+    "display": "RP2C04-0003",
+    "dip_selectable": [
+     "RP2C04-0003",
+     "RP2C03"
+    ],
+    "confidence": "checked here",
+    "note": "Read off the board here: RP2C04-0003. MAME's driver notes that Nintendo's manual names the RP2C04-0004, and loads the 0003 palette because the colors disagree with the manual. John's Arcade lists the RP2C04-0003.",
+    "mame": "RP2C04-0003",
+    "johns_arcade": [
+     "RP2C04-0003"
+    ],
+    "board_here": "RP2C04-0003"
+   },
+   "roms": "On a daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set T.K.O. Boxing",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "3 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Hard"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Very hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0003",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "RP2C03"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. T.K.O. Boxing"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: RP2C04-0003 or RP2C03. It starts on the RP2C04-0003.",
+    "John's notes cover converting this board to another title."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-tko-boxing"
+  },
+  {
+   "id": "tennis",
+   "title": "VS. Tennis",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "DualSystem",
+   "ppu": {
+    "chip": "RC2C03B",
+    "display": "RC2C03B",
+    "confidence": "checked here",
+    "note": "Read off the board here: RC2C03B, one on each side. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C03B or RC2C03B",
+    "johns_arcade": [
+     "RC2C03B"
+    ],
+    "board_here": "RC2C03B"
+   },
+   "roms": "Twelve EPROMs in the main-board sockets, six per side",
+   "dip_switches": {
+    "source": "MAME driver, set Tennis (Japan/USA, set TE A-3)",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Difficulty Vs. Computer",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "Difficulty Vs. Player",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Normal"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Raquet Size",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Large",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Small"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Extra Score",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "1 Set",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "1 Game"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Court Color",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Green",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Blue"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Copyright",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Japan",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "USA"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "bank": "SW2",
+      "rows": [
+       {
+        "switches": [
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Game Mode - Credits: 1VsC/2VsC/1Vs1/2Vs2",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "A - 1/1/2/2"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "B - 1/2/2/2"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "C - 1/1/2/4",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "D - 1/2/2/4"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7
+        ],
+        "sets": "Rackets Per Game",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "2"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Tennis (Japan/USA, set TE A-3)",
+    "VS. Tennis (Japan/USA, set 2)",
+    "VS. Tennis (Japan/USA, set 3)"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-tennis"
+  },
+  {
+   "id": "tetris",
+   "title": "VS. Tetris",
+   "maker": "Atari Games",
+   "year": 1987,
+   "kind": "game",
+   "status": "Dumped; release not confirmed",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": null,
+    "display": "Set by DIP switch",
+    "dip_selectable": [
+     "RP2C04-0001",
+     "RP2C03",
+     "RP2C04-0002",
+     "RP2C04-0003",
+     "RP2C04-0004"
+    ],
+    "confidence": "two sources agree",
+    "note": "Both references have more than one chip working. MAME's driver picks the palette with three switches and starts on the RP2C04-0001. John's Arcade files it under the RC2C03B and notes the RP2C04-0001 too.",
+    "mame": "RP2C04-0001",
+    "johns_arcade": [
+     "RC2C03B"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Tetris",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         2
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         3,
+         4
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "PPU Type",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "RP2C04-0001",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "RP2C04-0003"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "RP2C04-0002"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "RP2C04-0004"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "RP2C03"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Tetris"
+   ],
+   "notes": [
+    "MAME's driver has DIP switches choose the chip: RP2C04-0001, 2C03, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.",
+    "MAME credits Academysoft-Elorg; John's Arcade credits Tengen. Wikipedia lists it as canceled before release."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-tetris"
+  },
+  {
+   "id": "top-gun",
+   "title": "VS. Top Gun",
+   "maker": "Konami",
+   "year": 1987,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "UniSystem",
+   "ppu": {
+    "chip": "RC2C05-04",
+    "display": "RC2C05-04",
+    "confidence": "checked here",
+    "note": "Read off the board here: RC2C05-04. MAME's driver and John's Arcade name the same chip.",
+    "mame": "RC2C05-04",
+    "johns_arcade": [
+     "RC2C05-04"
+    ],
+    "board_here": "RC2C05-04"
+   },
+   "roms": "On a Konami 351071 daughter card",
+   "dip_switches": {
+    "source": "MAME driver, set Top Gun",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "5 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "Free play"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4
+        ],
+        "sets": "Lives per Coin",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "3 - 12 Max",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "2 - 9 Max"
+         }
+        ]
+       },
+       {
+        "switches": [
+         5,
+         6
+        ],
+        "sets": "Bonus life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "30k and Every 50k",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "50k and Every 100k"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "100k and Every 150k"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "200k and Every 200k"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Easy",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Demo sounds",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Off"
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "On",
+          "default": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Top Gun"
+   ],
+   "notes": [
+    "John's notes cover converting this board to another title."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ],
+    [
+     "Instruction card",
+     "https://www.orlandu.com/signage.html#cards"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-top-gun"
+  },
+  {
+   "id": "wrecking-crew",
+   "title": "VS. Wrecking Crew",
+   "maker": "Nintendo",
+   "year": 1984,
+   "kind": "game",
+   "status": "Released",
+   "cabinet": "DualSystem",
+   "ppu": {
+    "chip": "RP2C04-0002",
+    "display": "RP2C04-0002",
+    "confidence": "two sources agree",
+    "note": "MAME's driver and John's Arcade name the same chip.",
+    "mame": "RP2C04-0002",
+    "johns_arcade": [
+     "RP2C04-0002"
+    ]
+   },
+   "roms": "In the main-board sockets",
+   "dip_switches": {
+    "source": "MAME driver, set Wrecking Crew",
+    "tried_here": false,
+    "banks": [
+     {
+      "bank": "SW1",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2
+        ],
+        "sets": "Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "3",
+          "default": true
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "4"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "5"
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "6"
+         }
+        ]
+       },
+       {
+        "switches": [
+         3,
+         4,
+         5
+        ],
+        "sets": "1st Bonus Life",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "20,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "30,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "40,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "50,000 Pts",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "70,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "80,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "100,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "None"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6,
+         7,
+         8
+        ],
+        "sets": "Additional Bonus Lives",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "20,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "30,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "40,000 Pts"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "50,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "70,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "100,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "80,000 Pts"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "None",
+          "default": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "bank": "SW2",
+      "rows": [
+       {
+        "switches": [
+         1,
+         2,
+         3
+        ],
+        "sets": "Coins per credit",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off",
+           "off"
+          ],
+          "value": "Free play"
+         },
+         {
+          "positions": [
+           "off",
+           "off",
+           "on"
+          ],
+          "value": "1 coin, 4 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "off"
+          ],
+          "value": "1 coin, 3 credits"
+         },
+         {
+          "positions": [
+           "off",
+           "on",
+           "on"
+          ],
+          "value": "1 coin, 2 credits"
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "off"
+          ],
+          "value": "1 coin, 1 credit",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "off",
+           "on"
+          ],
+          "value": "2 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "off"
+          ],
+          "value": "3 coins, 1 credit"
+         },
+         {
+          "positions": [
+           "on",
+           "on",
+           "on"
+          ],
+          "value": "4 coins, 1 credit"
+         }
+        ]
+       },
+       {
+        "switches": [
+         4,
+         5
+        ],
+        "sets": "Difficulty",
+        "options": [
+         {
+          "positions": [
+           "off",
+           "off"
+          ],
+          "value": "Easy"
+         },
+         {
+          "positions": [
+           "off",
+           "on"
+          ],
+          "value": "Medium"
+         },
+         {
+          "positions": [
+           "on",
+           "off"
+          ],
+          "value": "Normal",
+          "default": true
+         },
+         {
+          "positions": [
+           "on",
+           "on"
+          ],
+          "value": "Hard"
+         }
+        ]
+       },
+       {
+        "switches": [
+         6
+        ],
+        "sets": "Copyright",
+        "options": [
+         {
+          "positions": [
+           "off"
+          ],
+          "value": "Japan",
+          "default": true
+         },
+         {
+          "positions": [
+           "on"
+          ],
+          "value": "USA"
+         }
+        ]
+       },
+       {
+        "switches": [
+         7
+        ],
+        "sets": "Not documented",
+        "options": []
+       },
+       {
+        "switches": [
+         8
+        ],
+        "sets": "Not documented",
+        "options": []
+       }
+      ]
+     }
+    ]
+   },
+   "mame_sets": [
+    "VS. Wrecking Crew"
+   ],
+   "patched_for_other_ppus": true,
+   "notes": [
+    "KLOV member 2600 has made a set patched to run on other chips."
+   ],
+   "links": [
+    [
+     "This title at John's Arcade",
+     "https://www.johnsarcade.com/nintendo_vs_ppu_info.php"
+    ]
+   ],
+   "url": "https://www.orlandu.com/vs-system-library.html#vs-wrecking-crew"
+  }
+ ],
+ "titles_without_a_documented_board": [
+  {
+   "title": "VS. Babel no Tou",
+   "maker": "Namco",
+   "year": 1986,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "Listed by Wikipedia as VS. Tower of Babel."
+  },
+  {
+   "title": "VS. Family Boxing",
+   "maker": "Namco / Wood Place",
+   "year": 1987,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "The Japan version of T.K.O. Boxing."
+  },
+  {
+   "title": "VS. Family Stadium '87",
+   "maker": "Namco",
+   "year": 1987,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Family Stadium '88",
+   "maker": "Namco",
+   "year": 1988,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Family Tennis",
+   "maker": "Namco",
+   "year": 1987,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "Hamster reissued it in Arcade Archives on January 9, 2025."
+  },
+  {
+   "title": "VS. Football",
+   "maker": "Nintendo",
+   "status": "Canceled",
+   "source": "Wikipedia"
+  },
+  {
+   "title": "VS. Great Tennis",
+   "maker": "Jaleco",
+   "status": "Canceled",
+   "source": "Wikipedia"
+  },
+  {
+   "title": "VS. Head to Head Baseball",
+   "maker": "Nintendo",
+   "year": 1986,
+   "status": "Canceled",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "MAME asks whether it was ever finished."
+  },
+  {
+   "title": "VS. Helifighter",
+   "maker": "Nintendo",
+   "status": "Canceled",
+   "source": "Wikipedia"
+  },
+  {
+   "title": "VS. Lionex",
+   "maker": "Sunsoft",
+   "year": 1986,
+   "status": "Prototype",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "MAME notes that an unreleased dump exists."
+  },
+  {
+   "title": "VS. Motocross",
+   "maker": "Nintendo",
+   "status": "Canceled",
+   "source": "Wikipedia"
+  },
+  {
+   "title": "VS. Nintendo 500",
+   "maker": "Nintendo",
+   "status": "Canceled",
+   "source": "Wikipedia"
+  },
+  {
+   "title": "VS. Pro Yakyuu Family Stadium",
+   "maker": "Namco",
+   "year": 1986,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "The Japan version of R.B.I. Baseball."
+  },
+  {
+   "title": "VS. The Quest of Ki",
+   "maker": "Namco",
+   "year": 1988,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Super Chinese",
+   "maker": "Namco / Culture Brain",
+   "year": 1988,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Toukaidou 53tsugi",
+   "maker": "Sunsoft",
+   "year": 1985,
+   "status": "Prototype",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Trojan",
+   "maker": "Capcom",
+   "year": 1987,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Urban Champion",
+   "maker": "Nintendo",
+   "year": 1984,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Volleyball",
+   "maker": "Nintendo",
+   "year": 1986,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants"
+  },
+  {
+   "title": "VS. Walkure no Bouken",
+   "maker": "Namco",
+   "year": 1986,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "Hamster has reissued it in Arcade Archives."
+  },
+  {
+   "title": "VS. Wild Gunman",
+   "maker": "Nintendo",
+   "year": 1984,
+   "status": "Not dumped",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "A light gun game."
+  },
+  {
+   "title": "VS. The Wing of Madoola",
+   "maker": "Sunsoft",
+   "year": 1987,
+   "status": "Prototype",
+   "source": "MAME's list of ROMs it still wants",
+   "note": "MAME notes that an unreleased dump exists."
+  }
+ ]
+}

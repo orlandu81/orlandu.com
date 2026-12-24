@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "com.orlandu/arcade",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "title": "Orlandu's Arcade",
   "description": "Sony PVM and BVM monitors, BKM cards, console connections, PlayChoice-10 and orlandu.com's pages.",
   "websiteUrl": "https://www.orlandu.com/mcp.html",

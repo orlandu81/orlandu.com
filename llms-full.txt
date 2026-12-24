@@ -1592,6 +1592,8 @@ Change the board, swap the card. It is paper, so it could go back in the drawer 
 
 ***PlayChoice***
 
+The picture chip and DIP switches for each of these games: the VS. System library → (https://www.orlandu.com/vs-system-library.html)
+
 ---
 
 # The PlayChoice-10 Cart Wall
@@ -3306,6 +3308,8 @@ Changing the game is a board and a marquee. Two that have had a turn:
 [Photo: The VS. UniSystem running VS. Castlevania, with the Castlevania marquee lit]
 
 ***VS. Castlevania***
+
+Which picture chip each VS. game needs, and its DIP switches: the VS. System library → (https://www.orlandu.com/vs-system-library.html)
 
 ## Work log
 
@@ -6132,6 +6136,783 @@ How to cite: Orlandu’s Arcade (“Orlandu81”), *Sony BKM Cards: Which Card F
 
 ---
 
+# Nintendo VS. System Games: PPUs & DIP Switches
+
+URL: https://www.orlandu.com/vs-system-library.html
+
+Nintendo VS. UniSystem and DualSystem games by title: the picture chip (PPU) each needs, DIP switches, patched sets and homebrew. Chips read off real boards.
+
+Reference
+
+# The VS. System Library
+
+A VS. cabinet became a different game when its board was changed, and each game wanted one particular picture chip. One entry per title: the cabinet it was built for, the chip it needs, its DIP switches, and what has been made for it since.
+ The reference for this system
+
+John’s Arcade (https://www.johnsarcade.com/nintendo_vs_ppu_info.php) is where VS. owners have gone for this for more than a decade. John’s page has the manuals, the artwork, a DIP sheet for nearly every title, his notes on converting one game to another, and the videos that show how. Every entry for a title he covers links to it.
+
+This page adds three things to that: the same facts as data a program can read, chips read off the boards in this collection, and what has appeared since John’s page was last updated in 2014.
+
+## The library
+
+### VS. Balloon Fight
+Nintendo · 1984**Built for**DualSystem**Picture chip**RP2C04-0003**ROMs**In the main-board sockets
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Balloon Fight (set BF4 A-3) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4 | Not documented | Not documented |
+| 5 | Not documented | Not documented |
+| 6 | Not documented | Not documented |
+| 7 | Not documented | Not documented |
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Lives | off off 3 off on 4 on off 5 on on 6 |
+| 3–4 | Difficulty | off off Easy off on Normal on off Medium on on Hard |
+| 5 | Enemy Regeneration | Off: Low. On: High. |
+| 6–7 | Bonus life | off off 10,000 Pts off on 20,000 Pts on off 40,000 Pts on on None |
+| 8 | Not documented | Not documented |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Baseball
+Nintendo · 1984**Built for**DualSystem**Picture chip**RP2C04-0001**ROMs**Twelve EPROMs in the main-board sockets, six per side
+
+MAME holds a US set and three Japan sets.
+DIP switches MAME driver, set Baseball (US, set BA E-1) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Player Defense Strength | off off Weak off on Normal on off Medium on on Strong |
+| 3–4 | Player Offense Strength | off off Weak off on Normal on off Medium on on Strong |
+| 5–6 | Computer Defense Strength | off off Weak off on Normal on off Medium on on Strong |
+| 7–8 | Computer Offense Strength | off off Weak off on Normal on off Medium on on Strong |
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 2–3 | Coins per credit | off off 1 coin, 1 credit off on 1 coin, 2 credits on off 2 coins, 1 credit on on Free play |
+| 4–6 | Starting Points | off off off 80 Pts off off on 100 Pts off on off 150 Pts off on on 200 Pts on off off 250 Pts on off on 300 Pts on on off 350 Pts on on on 400 Pts |
+| 7 | Bonus Play | Off: On. On: Off. |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Checked here*Read off the board here: RP2C04-0001, one on each side. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Battle City
+Namco · 1985 · Japan**Built for**UniSystem**Picture chip**Set by DIP switch**ROMs**In the main-board sockets
+
+MAME’s driver has DIP switches choose the chip: RP2C04-0001, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.
+DIP switches MAME driver, set Battle City · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1 | Credits for 2 Players | Off: 1. On: 2. |
+| 2 | Lives | Off: 3. On: 5. |
+| 3 | Demo sounds | Off: On. On: Off. |
+| 4 | Not documented | Not documented |
+| 5 | Not documented | Not documented |
+| 6 | Not documented | Not documented |
+| 7–8 | PPU Type | off off RP2C04-0001 off on RP2C04-0003 on off RP2C04-0002 on on RP2C04-0004 |
+*Sources differ*John’s Arcade files it under the RC2C03B. MAME’s driver has two switches choose among the four RP2C04 chips, with no 2C03 setting. No board here to settle it.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Castlevania
+Konami · 1987**Built for**UniSystem**Picture chip**RP2C04-0002**ROMs**On a Konami MDS-EXP2-01 daughter card
+
+John’s notes cover converting this board to another title.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Castlevania · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4 | Lives | Off: 3. On: 2. |
+| 5–6 | Bonus points | off off Timer x 4, Hearts x 40 off on Timer x 6, Hearts x 60 on off Timer x 8, Hearts x 80 on on Timer x 9, Hearts x 90 |
+| 7 | Difficulty | Off: Easy. On: Hard. |
+| 8 | Not documented | Not documented |
+*Checked here*Read off the board here: RP2C04-0002. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Clu Clu Land
+Nintendo · 1984 · Japan**Built for**UniSystem**Picture chip**RP2C04-0004**ROMs**In the main-board socketsDIP switches MAME driver, set Clu Clu Land · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4 | Not documented | Not documented |
+| 5 | Credits for 2 Players | Off: 1. On: 2. |
+| 6–7 | Lives | off off 3 off on 4 on off 5 on on 2 |
+| 8 | Not documented | Not documented |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Dr. Mario
+Nintendo · 1990**Built for**UniSystem**Picture chip**RP2C04-0003**ROMs**On a Nintendo MDS-VS1-01 daughter card
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Dr. Mario · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Drop Rate Increases After | off off 7 Pills off on 9 Pills on off 8 Pills on on 10 Pills |
+| 3–4 | Virus Level | off off 1 off on 5 on off 3 on on 7 |
+| 5–6 | Drop Speed Up | off off Slow off on Fast on off Medium on on Fastest |
+| 7 | Free play | Off: Off. On: On. |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Checked here*Read off the board here: RP2C04-0003. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Duck Hunt
+Nintendo · 1985 · light gun**Built for**UniSystem**Picture chip**RP2C03C**ROMs**EPROMs in the main-board sockets
+
+The set photographed here has a hand-labeled high-score-save and free-play EPROM in the 1D/6D socket.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Duck Hunt (set DH3 E) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4–5 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 6 | Misses per game | Off: 3. On: 5. |
+| 7–8 | Bonus life | off off 30000 off on 80000 on off 50000 on on 100000 |
+*Checked here*Read off a board here: RP2C03C. MAME’s driver names the RP2C03B or RC2C03B, and John’s Arcade lists the RC2C03B and the RC2C03C. All are 2C03-family chips.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)The cabinet it runs in → (https://www.orlandu.com/vs-unisystem.html)
+
+### VS. Excitebike
+Nintendo · 1984**Built for**UniSystem**Picture chip**RP2C04-0003**ROMs**Six EPROMs in the main-board sockets
+
+MAME also holds a set labeled EB4-4 A that loads the RP2C04-0004 palette; John’s Arcade lists a Japan version under the same chip.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Excitebike (set EB4-3 E) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Bonus Bike | off off 100k and Every 50k off on Every 100k on off 100k Only on on None |
+| 6 | 1st Half Qualifying Time | Off: Easy. On: Hard. |
+| 7 | 2nd Half Qualifying Time | Off: Easy. On: Hard. |
+| 8 | Not documented | Not documented |
+*Checked here*Read off the board here: RP2C04-0003. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)The cabinet it runs in → (https://www.orlandu.com/red-tent.html)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Freedom Force
+Sunsoft · 1988 · light gun**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**On a Namco/Nintendo 8605194200 daughter card
+
+John’s notes cover converting this board to another title.
+DIP switches MAME driver, set Freedom Force · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4–5 | Health Awarded At | off off 20k/60k off on 10k/50k on off 20k/60k/Every 60k on on 10k/50k/Every 50k |
+| 6–7 | Difficulty (Damage) | off off Normal off on Easy on off Hard on on Hardest |
+| 8 | Difficulty (Enemy) | Off: Normal. On: Hard. |
+*Checked here*Read off the board here: RP2C04-0001. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. From Below
+Matt Hughson · 2020 · homebrew**Built for**UniSystem or DualSystem**Picture chip**RP2C04-0001 to -0004, 2C03 or 2C05**ROMs**On the main board
+
+A new game written for the VS. System, with coin play, an attract mode and a high-score table. Its author lists support for six chips and for both cabinets, and gives the EPROM files away. A first VS. beta appeared in December 2020; the build offered is Beta 0.10.0, from January 2021.
+*One source*Everything here is the author’s own description.
+
+The author’s page → (https://mhughson.itch.io/from-below)
+
+### VS. Golf
+Nintendo · 1984
+
+Also listed as VS. Stroke & Match Golf.
+**Built for**UniSystem**Picture chip**RP2C04-0002**ROMs**Six EPROMs in the main-board sockets
+
+MAME’s Japan set (GF3 B) loads the 2C03 palette, and John’s Arcade lists a Japan version under the RC2C03B.
+DIP switches MAME driver, set Stroke & Match Golf (Men Version, set GF4-2 F) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off Free play off off on 1 coin, 4 credits off on off 1 coin, 3 credits off on on 1 coin, 2 credits on off off 1 coin, 1 credit on off on 2 coins, 1 credit on on off 3 coins, 1 credit on on on 4 coins, 1 credit |
+| 4 | Hole Size | Off: Large. On: Small. |
+| 5 | Points per Stroke | Off: Easier. On: Harder. |
+| 6–7 | Starting Points | off off 13 off on 10 on off 20 on on 16 |
+| 8 | Difficulty Vs. Computer | Off: Easy. On: Hard. |
+*Checked here*Read off the board here: RP2C04-0002. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. The Goonies
+Konami · 1986**Built for**UniSystem**Picture chip**RP2C04-0003**ROMs**On a Konami MDS-EXP1-01 daughter card
+
+John’s notes cover converting this board to another title.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set The Goonies (set E) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4 | Lives | Off: 4. On: 3. |
+| 5–6 | Bonus life | off off 40000 off on 50000 on off 60000 on on 70000 |
+| 7 | Timer | Off: Slow. On: Fast. |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Checked here*Read off the board here: RP2C04-0003. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Gradius
+Konami · 1986**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**On a Konami MDS-EXP1-01 daughter card
+
+John’s notes cover converting this board to another title.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Gradius (US, set GR E) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4 | Lives | Off: 4. On: 3. |
+| 5–6 | Bonus | off off 100k off on 200k on off 300k on on 400k |
+| 7 | Difficulty | Off: Easy. On: Hard. |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Checked here*Read off the board here: RP2C04-0001. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Gumshoe
+Nintendo · 1986 · light gun**Built for**UniSystem**Picture chip**RC2C05-03**ROMs**Six EPROMs in the main-board sockets
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Gumshoe (set GM5) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4–5 | Difficulty | off off Easy off on Hard on off Normal on on Hardest |
+| 6 | Lives | Off: 5. On: 3. |
+| 7 | Bullets per Balloon | Off: 3. On: 2. |
+| 8 | Bonus Man Awarded | Off: At 50000. On: None. |
+*Checked here*Read off the board here: RC2C05-03. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Hogan’s Alley
+Nintendo · 1985 · light gun**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**Six EPROMs in the main-board sockets
+
+MAME also lists an Italian bootleg on a Nintendo main board; it does not run in MAME.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Hogan's Alley (set HA4-1 E-1) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4–5 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 6 | Misses per game | Off: 3. On: 5. |
+| 7–8 | Bonus life | off off 30000 off on 80000 on off 50000 on on 100000 |
+*Checked here*Read off the board here: RP2C04-0001. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Ice Climber
+Nintendo · 1984**Built for**UniSystem**Picture chip**RP2C04-0004**ROMs**Six EPROMs in the main-board socketsDIP switches MAME driver, set Ice Climber (set IC4-4 B-1) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Lives | off off 3 off on 4 on off 5 on on 7 |
+| 6 | Difficulty | Off: Easy. On: Hard. |
+| 7 | Time before bear appears | Off: Long. On: Short. |
+| 8 | Not documented | Not documented |
+*Checked here*Read off the board here: RP2C04-0004. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Ice Climber Dual
+Nintendo · 1984 · Japan**Built for**DualSystem**Picture chip**RP2C04-0004**ROMs**In the main-board socketsDIP switches MAME driver, set Ice Climber Dual (set IC4-4 A-1) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coinage (Left Side) | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Lives (Left Side) | off off 3 off on 4 on off 5 on on 7 |
+| 6 | Not documented | Not documented |
+| 7 | Not documented | Not documented |
+| 8 | Service Mode (Left Side) | Off: Off. On: On. |
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coinage (Right Side) | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Lives (Right Side) | off off 3 off on 4 on off 5 on on 7 |
+| 6 | Not documented | Not documented |
+| 7 | Not documented | Not documented |
+| 8 | Service Mode (Right Side) | Off: Off. On: On. |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Ladies Golf
+Nintendo · 1984
+
+Also listed as VS. Stroke & Match Golf, Ladies Version.
+**Built for**UniSystem**Picture chip**RP2C04-0002**ROMs**EPROMs in the main-board socketsDIP switches MAME driver, set Stroke & Match Golf (Ladies Version, set LG4 E) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off Free play off off on 1 coin, 4 credits off on off 1 coin, 3 credits off on on 1 coin, 2 credits on off off 1 coin, 1 credit on off on 2 coins, 1 credit on on off 3 coins, 1 credit on on on 4 coins, 1 credit |
+| 4 | Hole Size | Off: Large. On: Small. |
+| 5 | Points per Stroke | Off: Easier. On: Harder. |
+| 6–7 | Starting Points | off off 13 off on 10 on off 20 on on 16 |
+| 8 | Difficulty Vs. Computer | Off: Easy. On: Hard. |
+*Checked here*Read off the board here: RP2C04-0002. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Mach Rider
+Nintendo · 1985**Built for**UniSystem**Picture chip**RP2C04-0002**ROMs**Six EPROMs in the main-board sockets
+
+This is the Endurance Course version. MAME’s Fighting Course set (MR4-1 A) loads the RP2C04-0001 palette; John’s Arcade lists a Japan version under the same chip.
+DIP switches MAME driver, set Mach Rider (Endurance Course Version) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Time | off off 280 (Easy) off on 250 on off 220 on on 200 (Hard) |
+| 6 | Not documented | Not documented |
+| 7 | Enemies | Off: Less. On: More. |
+| 8 | Not documented | Not documented |
+*Checked here*Read off the board here: RP2C04-0002. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Mahjong
+Nintendo · 1984 · Japan**Built for**DualSystem**Picture chip**RP2C03B or RC2C03B**ROMs**In the main-board socketsDIP switches MAME driver, set Mahjong (Japan) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1 | Rules | Off: Kansai. On: Kantou. |
+| 2–3 | Difficulty | off off Easy off on Normal on off Hard on on Hardest |
+| 4 | Timer | Off: On. On: Off. |
+| 5–6 | Initial Time | off off 90 off on 60 on off 45 on on 30 |
+| 7–8 | Additional Time | off off 20 off on 15 on off 12 on on 8 |
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 2–3 | Coins per credit | off off 1 coin, 1 credit off on 1 coin, 2 credits on off 2 coins, 1 credit on on Free play |
+| 4 | Mawashi | Off: Tonton. On: Tonnan. |
+| 5 | Dora | Off: Genbutsu. On: Next. |
+| 6–7 | Starting Points | off off 30000 off on 25000 on off 20000 on on 15000 |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Mighty Bomb Jack
+Tecmo · 1986 · Japan**Built for**UniSystem**Picture chip**RC2C05-02**ROMs**Not stated
+
+Dumped and in MAME; Wikipedia lists it as canceled before release.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Mighty Bomb Jack (Japan) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on 5 coins, 1 credit |
+| 4–5 | Lives | off off 3 off on 2 on off 4 on on 5 |
+| 6 | Not documented | Not documented |
+| 7 | Not documented | Not documented |
+| 8 | Not documented | Not documented |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Ninja JaJaMaru-kun
+Jaleco · 1985 · Japan**Built for**UniSystem**Picture chip**RC2C05-01**ROMs**Not stated
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Ninja Jajamaru Kun (Japan) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Lives | off off 3 off on 4 on off 5 on on 6 |
+| 6 | Not documented | Not documented |
+| 7 | Not documented | Not documented |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Pinball
+Nintendo · 1984**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**EPROMs in the main-board sockets
+
+MAME’s Japan set (PN3 B) loads the 2C03 palette, and John’s Arcade lists a Japan version under the RC2C03B.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Pinball (US, set PN4 E-1) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off Free play off off on 1 coin, 4 credits off on off 1 coin, 3 credits off on on 1 coin, 2 credits on off off 1 coin, 1 credit on off on 2 coins, 1 credit on on off 3 coins, 1 credit on on on 4 coins, 1 credit |
+| 4 | Side Drain Walls | Off: High. On: Low. |
+| 5 | Bonus life | Off: 50000. On: 70000. |
+| 6–7 | Balls | off off 3 off on 4 on off 5 on on 2 |
+| 8 | Ball speed | Off: Slow. On: Fast. |
+*Checked here*Read off the board here: RP2C04-0001. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Platoon
+Sunsoft · 1987**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**On a Sunsoft 2UNI-E01 daughter card
+
+MAME credits Ocean Software; the daughter card here is Sunsoft’s.
+DIP switches MAME driver, set Platoon · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1 | Not documented | Off: Off. On: On. |
+| 2 | Not documented | Off: Off. On: On. |
+| 3 | Demo sounds | Off: On. On: Off. |
+| 4–5 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 6–8 | Coins per credit | off off off 1 coin, 1 credit off off on 3 coins, 1 credit off on off 1 coin, 3 credits off on on 5 coins, 1 credit on off off 1 coin, 2 credits on off on 4 coins, 1 credit on on off 2 coins, 1 credit on on on Free play |
+*Checked here*Read off the board here: RP2C04-0001. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. R.B.I. Baseball
+Namco / Atari Games · 1986
+
+Also listed as VS. Atari R.B.I. Baseball.
+**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**On a daughter card
+
+MAME’s driver has DIP switches choose the chip: RP2C04-0001, 2C03, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.
+
+John’s notes cover converting this board to another title.
+DIP switches MAME driver, set Atari R.B.I. Baseball (set 1) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Coins per credit | off off 1 coin, 1 credit off on 2 coins, 1 credit on off 1 coin, 2 credits on on 3 coins, 1 credit |
+| 3–4 | 1p/inn, 2p/inn, Time/Min | off off 3, 2, 6 off on 4, 3, 7 on off 2, 1, 3 on on 2, 2, 4 |
+| 5 | Demo sounds | Off: On. On: Off. |
+| 6–8 | PPU Type | off off off RP2C04-0001 off off on RP2C04-0003 off on off RP2C04-0002 off on on RP2C04-0004 on off off RP2C03 |
+*Checked here*Read off the board here: RP2C04-0001. That is the chip MAME’s driver expects with the selector switches off, and the one John’s Arcade lists.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Raid on Bungeling Bay
+Nintendo / Broderbund · 1985 · Japan**Built for**UniSystem**Picture chip**RP2C04-0002**ROMs**In the main-board socketsDIP switches MAME driver, set Raid on Bungeling Bay (RD4-2 B) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4 | Lives | Off: 3. On: 4. |
+| 5 | Not documented | Not documented |
+| 6–7 | Difficulty | off off Easy off on Normal on off Medium on on Hard |
+| 8 | Not documented | Not documented |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Skate Kids
+Two-Bit Score · 1988 · hack**Built for**UniSystem**Picture chip**RP2C04-0004**ROMs**In the main-board sockets
+
+A graphics hack of VS. Super Mario Bros.
+DIP switches MAME driver, set Skate Kids. (Graphic hack of Super Mario Bros.) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 2 coins, 1 credit off on off 3 coins, 1 credit off on on 1 coin, 2 credits on off off 1 coin, 3 credits on off on 1 coin, 4 credits on on off 1 coin, 5 credits on on on Free play |
+| 4 | Lives | Off: 3. On: 2. |
+| 5–6 | Bonus life | off off 100 Coins off on 150 Coins on off 200 Coins on on 250 Coins |
+| 7 | Timer | Off: Slow. On: Fast. |
+| 8 | Continue Lives | Off: 4. On: 3. |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Slalom
+Rare · 1986**Built for**UniSystem**Picture chip**RP2C04-0002**ROMs**Six EPROMs in the main-board socketsDIP switches MAME driver, set Slalom · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4 | Freestyle Points | Off: Left / Right. On: Hold Time. |
+| 5–6 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 7 | Allow continue | Off: Yes. On: No. |
+| 8 | Inverted input | Off: Off. On: On. |
+*Checked here*Read off the board here: RP2C04-0002. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Soccer
+Nintendo · 1985**Built for**UniSystem**Picture chip**RP2C04-0003**ROMs**Six EPROMs in the main-board socketsDIP switches MAME driver, set Soccer (set SC4-3 ?) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 1 coin, 4 credits on off off 2 coins, 1 credit on off on 3 coins, 1 credit on on off 4 coins, 1 credit on on on Free play |
+| 4–5 | Points Timer | off off 600 Pts off on 800 Pts on off 1000 Pts on on 1200 Pts |
+| 6–7 | Difficulty | off off Easy off on Normal on off Medium on on Hard |
+| 8 | Not documented | Not documented |
+*Checked here*Read off the board here: RP2C04-0003, with EPROMs labeled MDS-SC4. MAME holds two sets: SC4-3 loads the same palette and SC4-2 A loads the RP2C04-0002. John’s Arcade lists the RP2C04-0003.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Star Luster
+Namco · 1985 · Japan**Built for**UniSystem**Picture chip**Set by DIP switch**ROMs**In the main-board sockets
+
+MAME’s driver has DIP switches choose the chip: 2C03, RP2C04-0001, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C03B or RC2C03B.
+DIP switches MAME driver, set Star Luster · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Coins per credit | off off 1 coin, 1 credit off on 1 coin, 2 credits on off 2 coins, 1 credit on on 3 coins, 1 credit |
+| 3 | Not documented | Not documented |
+| 4 | Not documented | Not documented |
+| 5 | Not documented | Not documented |
+| 6–8 | PPU Type | off off off RP2C03 on off off RP2C04-0001 on off on RP2C04-0003 on on off RP2C04-0002 on on on RP2C04-0004 |
+*Two sources agree*MAME’s driver and John’s Arcade agree on the chip it starts on.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Super Mario Bros.
+Nintendo · 1986**Built for**UniSystem**Picture chip**RP2C04-0004**ROMs**In the main-board sockets
+
+MAME also holds a harder set and two bootlegs built on Z80 boards. The board in the UniSystem here runs a high-score-save version.
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Super Mario Bros. (set SM4-4 E) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 2 coins, 1 credit off on off 3 coins, 1 credit off on on 1 coin, 2 credits on off off 1 coin, 3 credits on off on 1 coin, 4 credits on on off 1 coin, 5 credits on on on Free play |
+| 4 | Lives | Off: 3. On: 2. |
+| 5–6 | Bonus life | off off 100 Coins off on 150 Coins on off 200 Coins on on 250 Coins |
+| 7 | Timer | Off: Slow. On: Fast. |
+| 8 | Continue Lives | Off: 4. On: 3. |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip. The board in the UniSystem here is on record with it too, but has not been photographed.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)The cabinet it runs in → (https://www.orlandu.com/vs-unisystem.html)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Super Sky Kid
+Namco · 1985**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**On a Namco/Nintendo 8605194200 daughter card
+
+MAME’s driver has DIP switches choose the chip: RP2C04-0001, 2C03, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.
+
+John’s notes cover converting this board to another title.
+DIP switches MAME driver, set Super SkyKid · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 3 | Lives | Off: 2. On: 3. |
+| 4–5 | Coins per credit | off off 1 coin, 1 credit off on 2 coins, 1 credit on off 1 coin, 2 credits on on 3 coins, 1 credit |
+| 6–8 | PPU Type | off off off RP2C04-0001 off off on RP2C04-0003 off on off RP2C04-0002 off on on RP2C04-0004 on off off RP2C03 |
+*Checked here*Read off the board here: RP2C04-0001. That is the chip MAME’s driver expects with the selector switches off, and the one John’s Arcade lists.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Super Xevious
+Namco · 1986 · Japan**Built for**UniSystem**Picture chip**RP2C04-0001**ROMs**On a Namco/Nintendo 8605194200 daughter card
+
+MAME’s driver has DIP switches choose the chip: RP2C04-0001, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.
+
+John’s notes cover converting this board to another title.
+DIP switches MAME driver, set Super Xevious · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1 | Bonus life | Off: 50k, 150k, every 150k. On: 70k, 200k, every 200k. |
+| 2 | Lives | Off: 3. On: 5. |
+| 3 | Not documented | Not documented |
+| 4 | Hidden Password Screen | Off: Yes. On: No. |
+| 5–6 | Coins per credit | off off 1 coin, 1 credit off on 2 coins, 1 credit on off 1 coin, 2 credits on on 3 coins, 1 credit |
+| 7–8 | PPU Type | off off RP2C04-0001 off on RP2C04-0003 on off RP2C04-0002 on on RP2C04-0004 |
+*Checked here*Read off the board here: RP2C04-0001. That is the chip MAME’s driver expects with the selector switches off, and the one John’s Arcade lists.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. T.K.O. Boxing
+Namco / Data East USA · 1987**Built for**UniSystem**Picture chip**RP2C04-0003**ROMs**On a daughter card
+
+MAME’s driver has DIP switches choose the chip: RP2C04-0003 or RP2C03. It starts on the RP2C04-0003.
+
+John’s notes cover converting this board to another title.
+DIP switches MAME driver, set T.K.O. Boxing · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Coins per credit | off off 1 coin, 1 credit off on 2 coins, 1 credit on off 1 coin, 2 credits on on 3 coins, 1 credit |
+| 3–4 | Difficulty | off off Easy off on Hard on off Normal on on Very hard |
+| 5 | Not documented | Not documented |
+| 6–8 | PPU Type | off off off RP2C04-0003 on on on RP2C03 |
+*Checked here*Read off the board here: RP2C04-0003. MAME’s driver notes that Nintendo’s manual names the RP2C04-0004, and loads the 0003 palette because the colors disagree with the manual. John’s Arcade lists the RP2C04-0003.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Tennis
+Nintendo · 1984**Built for**DualSystem**Picture chip**RC2C03B**ROMs**Twelve EPROMs in the main-board sockets, six per side
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Tennis (Japan/USA, set TE A-3) · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Difficulty Vs. Computer | off off Easy off on Normal on off Medium on on Hard |
+| 3–4 | Difficulty Vs. Player | off off Easy off on Normal on off Medium on on Hard |
+| 5 | Raquet Size | Off: Large. On: Small. |
+| 6 | Extra Score | Off: 1 Set. On: 1 Game. |
+| 7 | Court Color | Off: Green. On: Blue. |
+| 8 | Copyright | Off: Japan. On: USA. |
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 2–3 | Coins per credit | off off 1 coin, 1 credit off on 1 coin, 2 credits on off 2 coins, 1 credit on on Free play |
+| 4–5 | Game Mode - Credits: 1VsC/2VsC/1Vs1/2Vs2 | off off A - 1/1/2/2 off on B - 1/2/2/2 on off C - 1/1/2/4 on on D - 1/2/2/4 |
+| 6–7 | Rackets Per Game | off off 3 off on 4 on off 5 on on 2 |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Checked here*Read off the board here: RC2C03B, one on each side. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Tetris
+Atari Games · 1987**Built for**UniSystem**Picture chip**Set by DIP switch**ROMs**In the main-board sockets
+
+MAME’s driver has DIP switches choose the chip: RP2C04-0001, 2C03, RP2C04-0002, RP2C04-0003 or RP2C04-0004. It starts on the RP2C04-0001.
+
+MAME credits Academysoft-Elorg; John’s Arcade credits Tengen. Wikipedia lists it as canceled before release.
+DIP switches MAME driver, set Tetris · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1 | Not documented | Not documented |
+| 2 | Not documented | Not documented |
+| 3–4 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 5 | Not documented | Not documented |
+| 6–8 | PPU Type | off off off RP2C04-0001 off off on RP2C04-0003 off on off RP2C04-0002 off on on RP2C04-0004 on off off RP2C03 |
+*Two sources agree*Both references have more than one chip working. MAME’s driver picks the palette with three switches and starts on the RP2C04-0001. John’s Arcade files it under the RC2C03B and notes the RP2C04-0001 too.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+### VS. Top Gun
+Konami · 1987**Built for**UniSystem**Picture chip**RC2C05-04**ROMs**On a Konami 351071 daughter card
+
+John’s notes cover converting this board to another title.
+DIP switches MAME driver, set Top Gun · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off 1 coin, 1 credit off off on 1 coin, 2 credits off on off 1 coin, 3 credits off on on 2 coins, 1 credit on off off 3 coins, 1 credit on off on 4 coins, 1 credit on on off 5 coins, 1 credit on on on Free play |
+| 4 | Lives per Coin | Off: 3 - 12 Max. On: 2 - 9 Max. |
+| 5–6 | Bonus life | off off 30k and Every 50k off on 50k and Every 100k on off 100k and Every 150k on on 200k and Every 200k |
+| 7 | Difficulty | Off: Easy. On: Hard. |
+| 8 | Demo sounds | Off: Off. On: On. |
+*Checked here*Read off the board here: RC2C05-04. MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)Instruction card → (https://www.orlandu.com/signage.html#cards)
+
+### VS. Wrecking Crew
+Nintendo · 1984**Built for**DualSystem**Picture chip**RP2C04-0002**ROMs**In the main-board sockets
+
+KLOV member 2600 has made a set patched to run on other chips.
+DIP switches MAME driver, set Wrecking Crew · not tried here
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–2 | Lives | off off 3 off on 4 on off 5 on on 6 |
+| 3–5 | 1st Bonus Life | off off off 20,000 Pts off off on 30,000 Pts off on off 40,000 Pts off on on 50,000 Pts on off off 70,000 Pts on off on 80,000 Pts on on off 100,000 Pts on on on None |
+| 6–8 | Additional Bonus Lives | off off off 20,000 Pts off off on 30,000 Pts off on off 40,000 Pts off on on 50,000 Pts on off off 70,000 Pts on off on 100,000 Pts on on off 80,000 Pts on on on None |
+
+| Switch | Sets | Positions |
+|---|---|---|
+| 1–3 | Coins per credit | off off off Free play off off on 1 coin, 4 credits off on off 1 coin, 3 credits off on on 1 coin, 2 credits on off off 1 coin, 1 credit on off on 2 coins, 1 credit on on off 3 coins, 1 credit on on on 4 coins, 1 credit |
+| 4–5 | Difficulty | off off Easy off on Medium on off Normal on on Hard |
+| 6 | Copyright | Off: Japan. On: USA. |
+| 7 | Not documented | Not documented |
+| 8 | Not documented | Not documented |
+*Two sources agree*MAME’s driver and John’s Arcade name the same chip.
+
+This title at John’s Arcade → (https://www.johnsarcade.com/nintendo_vs_ppu_info.php)
+
+## Titles without a board on record
+
+These are named in MAME’s driver or on Wikipedia’s list, but no reference used here documents their hardware.
+
+| Title | Maker | Status | Named by |
+|---|---|---|---|
+| VS. Babel no Tou | Namco · 1986 | Not dumped | MAME’s list of ROMs it still wants. Listed by Wikipedia as VS. Tower of Babel. |
+| VS. Family Boxing | Namco / Wood Place · 1987 | Not dumped | MAME’s list of ROMs it still wants. The Japan version of T.K.O. Boxing. |
+| VS. Family Stadium ’87 | Namco · 1987 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Family Stadium ’88 | Namco · 1988 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Family Tennis | Namco · 1987 | Not dumped | MAME’s list of ROMs it still wants. Hamster reissued it in Arcade Archives on January 9, 2025. |
+| VS. Football | Nintendo | Canceled | Wikipedia |
+| VS. Great Tennis | Jaleco | Canceled | Wikipedia |
+| VS. Head to Head Baseball | Nintendo · 1986 | Canceled | MAME’s list of ROMs it still wants. MAME asks whether it was ever finished. |
+| VS. Helifighter | Nintendo | Canceled | Wikipedia |
+| VS. Lionex | Sunsoft · 1986 | Prototype | MAME’s list of ROMs it still wants. MAME notes that an unreleased dump exists. |
+| VS. Motocross | Nintendo | Canceled | Wikipedia |
+| VS. Nintendo 500 | Nintendo | Canceled | Wikipedia |
+| VS. Pro Yakyuu Family Stadium | Namco · 1986 | Not dumped | MAME’s list of ROMs it still wants. The Japan version of R.B.I. Baseball. |
+| VS. The Quest of Ki | Namco · 1988 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Super Chinese | Namco / Culture Brain · 1988 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Toukaidou 53tsugi | Sunsoft · 1985 | Prototype | MAME’s list of ROMs it still wants |
+| VS. Trojan | Capcom · 1987 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Urban Champion | Nintendo · 1984 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Volleyball | Nintendo · 1986 | Not dumped | MAME’s list of ROMs it still wants |
+| VS. Walkure no Bouken | Namco · 1986 | Not dumped | MAME’s list of ROMs it still wants. Hamster has reissued it in Arcade Archives. |
+| VS. Wild Gunman | Nintendo · 1984 | Not dumped | MAME’s list of ROMs it still wants. A light gun game. |
+| VS. The Wing of Madoola | Sunsoft · 1987 | Prototype | MAME’s list of ROMs it still wants. MAME notes that an unreleased dump exists. |
+
+## Since 2014
+
+- **A new game.** VS. From Below reached the hardware as a beta in December 2020, written for the system, with coin play and an attract mode.
+- **Sets patched for other chips.** A list posted on the KLOV forums in May 2016 collects ROM sets by member 2600, each changed so that a game runs on a chip other than its own. Fifteen titles have one, and each is marked in its entry.
+- **A multi-game board.** The same member built the MultiVS, which runs the games that need no daughter card.
+- **A flash cart.** In September 2015 KLOV member nazerine announced UniVersus, a daughter card programmed over USB that keeps its DIP settings on the card and is meant to let one chip serve every game.
+- **Reissues.** Hamster’s Arcade Archives series has reissued VS. titles, among them Namco games MAME still has no dump of. VS. Family Tennis (https://hamster.co.jp/en/release/2922) arrived there on January 9, 2025.
+
+## How sure
+ *Checked here*The chip marking was read off a board in this collection. *Two sources agree*Two independent references say the same thing. No board here to check. *Sources differ*The references disagree. Both are given, and neither is picked. *One source*A single reference, named in the entry.
+
+The DIP switch tables come from MAME’s driver. Their on and off positions match the community sheets on the Museum of the Game for the three titles compared, but no table has been tried in a cabinet here yet.
+
+## Quick answers
+
+### Which PPU does VS. Super Mario Bros. need?
+
+The RP2C04-0004. MAME’s driver and John’s Arcade both name it.
+
+### Do all VS. games use the same picture chip?
+
+No. The boards on record here carry eight different chips: the RP2C04-0001 through -0004, the RC2C03B, the RP2C03C and the RC2C05-03 and -04. A few games let DIP switches choose among several.
+
+### Which VS. games need a DualSystem?
+
+The two-screen games: VS. Balloon Fight, VS. Baseball, VS. Ice Climber Dual, VS. Mahjong, VS. Tennis and VS. Wrecking Crew. The rest run on one screen.
+
+### Is there new software for the VS. System?
+
+Yes. VS. From Below, first out as a beta in 2020, is a new game written for it, and its author gives the EPROM files away. Fifteen original titles also have sets patched to run on other chips.
+
+## Sources
+
+John’s Arcade (https://www.johnsarcade.com/nintendo_vs_ppu_info.php), the reference each chip is compared against; none of its text, tables or files are reproduced. The MAME project’s VS. System driver (https://github.com/mamedev/mame/blob/master/src/mame/nintendo/vsnes.cpp) (BSD-3-Clause) for sets, palettes and DIP definitions. Wikipedia’s list of VS. System games for release status. The KLOV forums for the patched sets and the flash cart. Boards in this collection for the chips marked Checked here. No ROM files are hosted or linked here, apart from a homebrew author’s own page.
+
+This library as open data: JSON (https://www.orlandu.com/data/vs-system-library.json) · CSV (https://www.orlandu.com/data/vs-system-library.csv) — CC BY 4.0, credit Orlandu’s Arcade. For AI agents → (https://www.orlandu.com/mcp.html)
+
+---
+
 # Why Retro Games Look Wrong on a Modern TV
 
 URL: https://www.orlandu.com/why-old-games-look-wrong.html
@@ -8125,12 +8906,12 @@ Everything on this site is readable by an AI assistant, and now callable by one.
 ## Three ways in
 
 - **llms.txt** — a one-page index of the site for agents: https://www.orlandu.com/llms.txt (https://www.orlandu.com/llms.txt)
-- **llms-full.txt** — the whole site's text in one Markdown file, about 111,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
+- **llms-full.txt** — the whole site's text in one Markdown file, about 120,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
 - **The MCP server** — tools an agent can call: https://www.orlandu.com/api/mcp
 
 ## The MCP server
 
-Endpoint https://www.orlandu.com/api/mcp — Streamable HTTP, read-only, no authentication. Nine tools:
+Endpoint https://www.orlandu.com/api/mcp — Streamable HTTP, read-only, no authentication. Ten tools:
 
 - search — a plain question or a few words, answered with the pages, cards, glossary terms and photos that match
 - fetch — one page as Markdown, whole, by section or in parts
@@ -8140,6 +8921,7 @@ Endpoint https://www.orlandu.com/api/mcp — Streamable HTTP, read-only, no auth
 - registry_census — the Orlandu Registry (https://www.orlandu.com/registry.html), live: survivors per model, the records, and any model's registered entries with their masked serials
 - console_video_out — how each console here reaches the glass
 - playchoice_10_library — the fifty-two PlayChoice-10 games, each with its board photo
+- vs_system_library — Nintendo VS. System titles: the picture chip each needs and how well that is sourced, DIP switches, and what has been made since
 - list_orlandu_pages — every page with its description
 
 Every page and dataset is also there as an MCP resource, at its own web address.
@@ -8183,6 +8965,7 @@ Seven tables from the site as open data, CC BY 4.0 — use them, credit Orlandu'
 | Sony monitor specs | Eight models, fourteen columns: display, size, resolution, formats, inputs, option slots, weight, dimensions, era — the fleet table (https://www.orlandu.com/monitors.html#specs) | JSON (https://www.orlandu.com/data/sony-monitor-specs.json) · CSV (https://www.orlandu.com/data/sony-monitor-specs.csv) |
 | Sony BVM and PVM catalog | Ninety-six chassis and their regional badges: size, TV lines, tube, inputs, production years, with the confidence and sources for each — every model (https://www.orlandu.com/registry-models.html) | JSON (https://www.orlandu.com/data/registry-models.json) |
 | PlayChoice-10 library | The fifty-two games Nintendo released, each with a photo of its original board — the cart wall (https://www.orlandu.com/playchoice-10.html) | JSON (https://www.orlandu.com/data/playchoice-10-library.json) · CSV (https://www.orlandu.com/data/playchoice-10-library.csv) |
+| VS. System library | Nintendo VS. titles: cabinet, picture chip with a confidence note, DIP switches, hacks and homebrew — the library (https://www.orlandu.com/vs-system-library.html) | JSON (https://www.orlandu.com/data/vs-system-library.json) · CSV (https://www.orlandu.com/data/vs-system-library.csv) |
 | Sony BKM cards | Thirty-four option cards and controllers across the BVM-D, E/F/G, A and LCD-era lines: what each does, which chassis it fits (in words and as a list), the Sony source — the reference (https://www.orlandu.com/bkm-cards.html) | JSON (https://www.orlandu.com/data/bkm-cards.json) · CSV (https://www.orlandu.com/data/bkm-cards.csv) |
 | Console video out | Eleven consoles: the modification, the video output, the chain to the monitor — the console table (https://www.orlandu.com/consoles.html#mods) | JSON (https://www.orlandu.com/data/console-video-out.json) · CSV (https://www.orlandu.com/data/console-video-out.csv) |
 | The Orlandu Registry | Every monitor registered by its owner, live: model, masked serial, plate date, hours, condition, note, where it came from and what it cost, with a link to each entry — the census (https://www.orlandu.com/registry.html). Serials stay masked and emails never leave the server. | JSON (https://www.orlandu.com/api/registry?export=json) · CSV (https://www.orlandu.com/api/registry?export=csv) |
