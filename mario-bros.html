@@ -159,6 +159,23 @@
    "inLanguage": "en-US",
    "articleSection": "Coin-Op Games",
    "image": "https://www.orlandu.com/media/og/og-mario-bros.jpg"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://www.orlandu.com/mario-bros.html#video-mariobros",
+   "name": "The Mario Bros. widebody running its attract mode",
+   "description": "The Mario Bros. widebody with its marquee lit, running the game's attract mode: the title logo, then the two-player demo.",
+   "thumbnailUrl": "https://www.orlandu.com/media/2026/mariobros-attract-poster.webp",
+   "contentUrl": "https://www.orlandu.com/media/video/mariobros-attract-loop.mp4",
+   "uploadDate": "2026-12-23",
+   "duration": "PT0M19S",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://www.orlandu.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.orlandu.com/mario-bros.html#webpage"
+   }
   }
  ]
 }
@@ -170,6 +187,28 @@ h1.page{background:linear-gradient(180deg,#baf5c4,#3ecf5e 55%,#137a2e);-webkit-b
 h2.sec{color:#6fdc8c}
 .card .sub{color:#6fdc8c}
 main.profile{--acc:#3ecf5e}
+/* Attract-mode clips: the cabinet cut out on the page's dark, the game running on its own screen */
+.shot.attract{margin:0 0 .7rem;background:#0c0c16}
+.shot.attract video{display:block;width:100%;height:auto}
+.shot.attract figcaption{background:var(--panel)}
+.attract-go{margin:0}
+.attract-go .btn{display:block;text-align:center;font-size:.72rem;letter-spacing:.06em;padding-left:.4rem;padding-right:.4rem}
+.attract-row{display:grid;grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;gap:1.2rem 1.6rem;margin:1.5rem 0 1.6rem}
+.attract-row .aclip{min-width:0}
+.beside{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:1.1rem 1.4rem;margin:0 0 1.1rem}
+.beside>.btext{flex:1.6 1 260px;min-width:0}
+.beside>.btext>.shot:last-child,.beside>.btext>p:last-child{margin-bottom:0!important}
+.beside>.bfig{flex:1 1 190px;max-width:340px;min-width:0;margin:0}
+@media(max-width:560px){
+  .attract-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+  .attract-row figcaption{font-size:.88rem;padding:.5rem .65rem}
+  .attract-go .btn{white-space:normal}
+  .beside>.bfig{max-width:72%}
+}
+dialog.demo{border:1px solid rgba(94,233,255,.35);border-radius:12px;background:#0a0a14;padding:.7rem;margin:auto;max-width:calc(100vw - 1.5rem);max-height:calc(100dvh - 1.5rem);overflow:hidden}
+dialog.demo::backdrop{background:rgba(4,4,10,.88)}
+dialog.demo .btn{display:block;margin:0 0 .6rem auto}
+dialog.demo video{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 6.5rem);border-radius:8px}
 </style>
 </head>
 <body>
@@ -199,8 +238,42 @@ main.profile{--acc:#3ecf5e}
 
     <h2 class="sec">What it looks like running</h2>
 
+    <div class="beside">
+      <div class="btext">
     <p style="margin-bottom:1.1rem">Unlike Donkey Kong beside it, Mario Bros. runs on a horizontal monitor &mdash; the action is lateral, four platforms wide, and the whole level is on screen at once. Flip the POW block, knock the Sidesteppers onto their backs, and kick them off before they right themselves.</p>
     <figure class="shot"><img src="media/thumbs/mariobros-screen-v2.webp" data-full="media/2026/mariobros-screen-v2.webp" alt="The Mario Bros. screen mid-game with the full-width control panel below it, showing the four-platform sewer level" loading="lazy" width="800" height="600" decoding="async"><figcaption><b>Lit and running</b> &mdash; four platforms, two plumbers, one POW block</figcaption></figure>
+      </div>
+      <div class="bfig">
+      <div class="aclip">
+      <figure class="shot attract"><video poster="media/2026/mariobros-attract-poster.webp" muted loop playsinline preload="metadata" data-autoplay width="720" height="1280" aria-label="The Mario Bros. widebody running its attract mode: the title logo, then the two-player demo"><source src="media/video/mariobros-attract-loop.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="media/video/mariobros-attract-loop.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/mariobros-attract-loop.mp4" type="video/mp4"></video><figcaption><b>Attract mode</b></figcaption></figure>
+      <p class="attract-go"><a class="btn cy full-demo" data-demo="demo-mariobros" href="media/video/mariobros-attract-full.mp4">&#9654; Watch the full demo &middot; 45 sec</a></p>
+      </div>
+      </div>
+    </div>
+    <dialog class="demo" id="demo-mariobros" aria-label="The full Mario Bros. attract cycle: title, how to play, high scores and the demo">
+      <button type="button" class="btn cy" autofocus>Close</button>
+      <video controls muted playsinline preload="none" poster="media/2026/mariobros-attract-poster.webp" width="608" height="1080"><source src="media/video/mariobros-attract-full.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/mariobros-attract-full.mp4" type="video/mp4"></video>
+    </dialog>
+    <script>
+    // Each "full demo" link opens its clip over the page; without <dialog> the link just opens the file.
+    (function(){
+      document.querySelectorAll('a.full-demo').forEach(function(a){
+        var d=document.getElementById(a.getAttribute('data-demo')); if(!d||!d.showModal)return;
+        var v=d.querySelector('video'),loop=a.closest('.aclip').querySelector('video');
+        a.addEventListener('click',function(e){
+          if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+          e.preventDefault();loop._autoPausing=!loop.paused;loop.pause();d.showModal();
+          var p=v.play();if(p)p.catch(function(){});
+        });
+        d.querySelector('button').addEventListener('click',function(){d.close();});
+        d.addEventListener('click',function(e){if(e.target===d)d.close();});
+        d.addEventListener('close',function(){
+          v.pause();
+          if(!loop._userPaused&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var p=loop.play();if(p)p.catch(function(){});}
+        });
+      });
+    })();
+    </script>
 
 
     <h2 class="sec">How it arrived</h2>

@@ -103,9 +103,18 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   with a `codecs` type. `tools/encode-video.sh media/video/<clip>.mp4` makes the siblings and prints SSIM (keep ≥ 0.97).
   H.264 stays canonical (VideoObject `contentUrl`, sitemap `video:content_loc`). Playwright's Chromium cannot decode
   H.264 or AV1 here — check playback in the browser pane.
-- **Attract-mode clips on profiles** (David, 12-22: opened after a decline): Big Blue has a 19 s silent autoplay loop in
-  `figure.shot.attract` and a click-to-play full demo in `<dialog id="demo">`. Silent on purpose. Keep color-strobing
-  scenes out of any autoplay loop. The full demo has no AV1 (it came out as large as the H.264). The cabinet and marquee were white-balanced; the game screen was masked out of that.
+- **Attract-mode clips on profiles** (David, 12-22: opened after a decline; 12-23: "we should do it with all my games"): Big Blue, Donkey Kong
+  (two clips: Donkey Kong, Donkey Kong Jr.), VS. UniSystem (two: VS. Super Mario Bros., VS. Duck Hunt) and Mario Bros. Each clip is a ~19 s
+  silent autoplay loop in `figure.shot.attract` plus a click-to-play full attract cycle in `<dialog class="demo">`, opened by its
+  `a.full-demo[data-demo]` (one script serves any number of clips on a page). A page with two clips shows them side by side in `.attract-row`
+  (two across on phones too); a lone clip sits beside its text (`.beside`). Silent on purpose. Keep color-strobing scenes out of any autoplay
+  loop. Full demos carry no AV1 (it comes out as large as the H.264).
+  **The look (12-23, his words: no "blotchy", no "washed out", no shadows on the cabinet):** the cabinet is CUT OUT onto the dark backdrop and
+  is a graded still; only the game screen is live footage. From a tripod take: average the frames into a noise-free plate, take the camera's
+  raised black off first (the iPhone's black sits near 14/255; lifting it is what washes a cabinet out), even out soft shadows and blotches
+  inside each painted panel (a plain lower front is painted to ONE even tone: the VS. cabinet's white-gray, Donkey Kong's blue), lift by AREA (a smooth map, never per-pixel tone, which flattens contrast), keep the lit marquee at the camera's own exposure (mask its whole rectangle, not just its bright parts) and level its backlight where it is uneven (the Super Mario Bros. marquee), keep
+  the tube's surround black, then lay the live screen in through one feathered rectangle. Big Blue's orange room light is neutralized on the
+  granite panel. Recipe and cut points: `claude/attract-clips-2026-12-23.md`. A new clip gets this treatment or it will not match.
 - **Fonts are self-hosted** in `assets/fonts/` (Orbitron, Rajdhani, Barlow Condensed, Press Start 2P) with
   metric-matched `"… Fallback"` faces. Never add a Google Fonts link; copy an existing `<head>`.
 - **First-screen images:** not lazy; the top one has `fetchpriority="high"` and a matching `<link rel="preload"

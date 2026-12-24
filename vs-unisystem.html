@@ -159,6 +159,40 @@
    "inLanguage": "en-US",
    "articleSection": "Coin-Op Games",
    "image": "https://www.orlandu.com/media/og/og-vs-unisystem.jpg"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://www.orlandu.com/vs-unisystem.html#video-unisystem-vs-smb",
+   "name": "The VS. UniSystem running VS. Super Mario Bros. in attract mode",
+   "description": "The VS. UniSystem upright with its Super Mario Bros. marquee lit, running the game's attract mode: the title screen, then the demo run.",
+   "thumbnailUrl": "https://www.orlandu.com/media/2026/unisystem-vs-smb-attract-poster.webp",
+   "contentUrl": "https://www.orlandu.com/media/video/unisystem-vs-smb-attract-loop.mp4",
+   "uploadDate": "2026-12-23",
+   "duration": "PT0M19S",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://www.orlandu.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.orlandu.com/vs-unisystem.html#webpage"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://www.orlandu.com/vs-unisystem.html#video-unisystem-vs-duck-hunt",
+   "name": "The VS. UniSystem running VS. Duck Hunt in attract mode",
+   "description": "The same cabinet switched to VS. Duck Hunt, running its attract mode: the title screen, then the dog and the first ducks.",
+   "thumbnailUrl": "https://www.orlandu.com/media/2026/unisystem-vs-duck-hunt-attract-poster.webp",
+   "contentUrl": "https://www.orlandu.com/media/video/unisystem-vs-duck-hunt-attract-loop.mp4",
+   "uploadDate": "2026-12-23",
+   "duration": "PT0M17S",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://www.orlandu.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.orlandu.com/vs-unisystem.html#webpage"
+   }
   }
  ]
 }
@@ -171,6 +205,28 @@ h2.sec{color:#ff8f7a}
 .card .sub{color:#ff8f7a}
 main.profile{--acc:#f0503c}
 .arr{display:flex;gap:1rem;align-items:flex-start;margin:1.5rem 0}.arr figure{margin:0;min-width:0}.arr figure:first-child{flex:573}.arr figure:last-child{flex:750}@media(max-width:560px){.arr{display:block}.arr figure+figure{margin-top:1rem}}
+/* Attract-mode clips: the cabinet cut out on the page's dark, the game running on its own screen */
+.shot.attract{margin:0 0 .7rem;background:#0c0c16}
+.shot.attract video{display:block;width:100%;height:auto}
+.shot.attract figcaption{background:var(--panel)}
+.attract-go{margin:0}
+.attract-go .btn{display:block;text-align:center;font-size:.72rem;letter-spacing:.06em;padding-left:.4rem;padding-right:.4rem}
+.attract-row{display:grid;grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;gap:1.2rem 1.6rem;margin:1.5rem 0 1.6rem}
+.attract-row .aclip{min-width:0}
+.beside{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:1.1rem 1.4rem;margin:0 0 1.1rem}
+.beside>.btext{flex:1.6 1 260px;min-width:0}
+.beside>.btext>.shot:last-child,.beside>.btext>p:last-child{margin-bottom:0!important}
+.beside>.bfig{flex:1 1 190px;max-width:340px;min-width:0;margin:0}
+@media(max-width:560px){
+  .attract-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+  .attract-row figcaption{font-size:.88rem;padding:.5rem .65rem}
+  .attract-go .btn{white-space:normal}
+  .beside>.bfig{max-width:72%}
+}
+dialog.demo{border:1px solid rgba(94,233,255,.35);border-radius:12px;background:#0a0a14;padding:.7rem;margin:auto;max-width:calc(100vw - 1.5rem);max-height:calc(100dvh - 1.5rem);overflow:hidden}
+dialog.demo::backdrop{background:rgba(4,4,10,.88)}
+dialog.demo .btn{display:block;margin:0 0 .6rem auto}
+dialog.demo video{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 6.5rem);border-radius:8px}
 </style>
 </head>
 <body>
@@ -197,6 +253,45 @@ main.profile{--acc:#f0503c}
     <p style="margin-bottom:1.1rem">In 1984 Nintendo put NES-grade hardware into arcade cabinets a full year before the NES itself reached American living rooms. The VS. System let operators swap games by changing a board, and it let Nintendo test what American players would pay a quarter for before betting a console launch on it.</p>
     <p style="margin-bottom:1.1rem">This is the dedicated single-screen UniSystem. A VS. Interchanger switcher means it runs two titles without opening the cabinet &mdash; VS. Super Mario Bros. and VS. Duck Hunt &mdash; with more boards in storage to rotate in. Super Mario Bros. is what is usually up. And that game deserves a warning: it is not the Super Mario Bros. you finished as a child. It is a deliberately harder arcade edition built to eat quarters, with levels lifted from what became The Lost Levels, narrower platforms, and fewer places to rest.</p>
     <figure class="shot" style="max-width:520px;margin:1.5rem 0"><img fetchpriority="high" src="media/thumbs/unisystem-screen.webp?v=2" srcset="media/thumbs/unisystem-screen-400.webp 400w, media/thumbs/unisystem-screen-600.webp 600w, media/thumbs/unisystem-screen.webp?v=2 800w" sizes="(max-width:400px) 360px, 518px" data-full="media/2026/unisystem-screen.webp?v=2" alt="The VS. Super Mario Bros. title screen on the UniSystem monitor with the control panel below" width="800" height="600" decoding="async"><figcaption><b>Attract mode</b> &mdash; the arcade Super Mario Bros., not the one you know</figcaption></figure>
+    <p style="margin-bottom:1.1rem">The switcher&rsquo;s two games, each running its own attract mode:</p>
+    <div class="attract-row">
+      <div class="aclip">
+      <figure class="shot attract"><video poster="media/2026/unisystem-vs-smb-attract-poster.webp" muted loop playsinline preload="metadata" data-autoplay width="720" height="1280" aria-label="The VS. UniSystem running VS. Super Mario Bros. in attract mode: the title screen, then the demo run"><source src="media/video/unisystem-vs-smb-attract-loop.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="media/video/unisystem-vs-smb-attract-loop.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/unisystem-vs-smb-attract-loop.mp4" type="video/mp4"></video><figcaption><b>VS. Super Mario Bros.</b></figcaption></figure>
+      <p class="attract-go"><a class="btn cy full-demo" data-demo="demo-unisystem-vs-smb" href="media/video/unisystem-vs-smb-attract-full.mp4">&#9654; Watch the full demo &middot; 35 sec</a></p>
+      </div>
+      <div class="aclip">
+      <figure class="shot attract"><video poster="media/2026/unisystem-vs-duck-hunt-attract-poster.webp" muted loop playsinline preload="metadata" data-autoplay width="720" height="1280" aria-label="The VS. UniSystem switched to VS. Duck Hunt in attract mode: the title screen, then the dog and the first ducks"><source src="media/video/unisystem-vs-duck-hunt-attract-loop.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="media/video/unisystem-vs-duck-hunt-attract-loop.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/unisystem-vs-duck-hunt-attract-loop.mp4" type="video/mp4"></video><figcaption><b>VS. Duck Hunt</b></figcaption></figure>
+      <p class="attract-go"><a class="btn cy full-demo" data-demo="demo-unisystem-vs-duck-hunt" href="media/video/unisystem-vs-duck-hunt-attract-full.mp4">&#9654; Watch the full demo &middot; 1 min</a></p>
+      </div>
+    </div>
+    <dialog class="demo" id="demo-unisystem-vs-smb" aria-label="The full VS. Super Mario Bros. attract cycle: title, the demo run and the high score table">
+      <button type="button" class="btn cy" autofocus>Close</button>
+      <video controls muted playsinline preload="none" poster="media/2026/unisystem-vs-smb-attract-poster.webp" width="608" height="1080"><source src="media/video/unisystem-vs-smb-attract-full.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/unisystem-vs-smb-attract-full.mp4" type="video/mp4"></video>
+    </dialog>
+    <dialog class="demo" id="demo-unisystem-vs-duck-hunt" aria-label="The full VS. Duck Hunt attract cycle: title, high scores, clay shooting and the duck round">
+      <button type="button" class="btn cy" autofocus>Close</button>
+      <video controls muted playsinline preload="none" poster="media/2026/unisystem-vs-duck-hunt-attract-poster.webp" width="608" height="1080"><source src="media/video/unisystem-vs-duck-hunt-attract-full.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L93.90"'><source src="media/video/unisystem-vs-duck-hunt-attract-full.mp4" type="video/mp4"></video>
+    </dialog>
+    <script>
+    // Each "full demo" link opens its clip over the page; without <dialog> the link just opens the file.
+    (function(){
+      document.querySelectorAll('a.full-demo').forEach(function(a){
+        var d=document.getElementById(a.getAttribute('data-demo')); if(!d||!d.showModal)return;
+        var v=d.querySelector('video'),loop=a.closest('.aclip').querySelector('video');
+        a.addEventListener('click',function(e){
+          if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+          e.preventDefault();loop._autoPausing=!loop.paused;loop.pause();d.showModal();
+          var p=v.play();if(p)p.catch(function(){});
+        });
+        d.querySelector('button').addEventListener('click',function(){d.close();});
+        d.addEventListener('click',function(e){if(e.target===d)d.close();});
+        d.addEventListener('close',function(){
+          v.pause();
+          if(!loop._userPaused&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var p=loop.play();if(p)p.catch(function(){});}
+        });
+      });
+    })();
+    </script>
 
     <h2 class="sec">The house rules</h2>
 

@@ -56,7 +56,7 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-side-art.webp</image:loc><image:title>The Dynamo Big Blue seen from the front left, the yellow Capcom logo decal running down the side of the cabinet</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-audio-installed.webp</image:loc><image:title>Inside the Big Blue cabinet from the back, the mixer box on the left wall and the Q-Sound amplifier low on the right</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-interior-coindoor.webp</image:loc><image:title>The interior of the Big Blue cabinet viewed through the coin door, showing the transformer, wiring harness and amplifier board</image:title></image:image>
-    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/big-blue-attract-poster.webp</video:thumbnail_loc><video:title>Big Blue running the Marvel vs. Capcom attract mode</video:title><video:description>The Dynamo Big Blue cabinet with its Marvel vs. Capcom marquee lit, running the game&#x27;s attract mode: the title, the cast and a demo fight.</video:description><video:content_loc>https://www.orlandu.com/media/video/big-blue-attract-loop.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/big-blue-attract-poster-v2.webp</video:thumbnail_loc><video:title>Big Blue running the Marvel vs. Capcom attract mode</video:title><video:description>The Dynamo Big Blue cabinet with its Marvel vs. Capcom marquee lit, running the game&#x27;s attract mode: the title, the cast and a demo fight.</video:description><video:content_loc>https://www.orlandu.com/media/video/big-blue-attract-loop-v2.mp4</video:content_loc></video:video>
   </url>
   <url>
     <loc>https://www.orlandu.com/crt-field-guide.html</loc>
@@ -224,11 +224,13 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/donkey-kong.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-portrait.webp</image:loc><image:title>Nintendo Donkey Kong upright cabinet in blue plywood, marquee lit</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-screen.webp</image:loc><image:title>The Donkey Kong screen mid-game showing the girder stage, barrels rolling, score on the board</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-detail.webp</image:loc><image:title>Close view of the Donkey Kong cabinet side art showing Donkey Kong, Pauline and Mario on the blue cabinet</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/dk-operation-manual-dk.webp</image:loc><image:title>Nintendo Donkey Kong operation manual, cover with the line-drawn Donkey Kong</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/dk-attract-poster.webp</video:thumbnail_loc><video:title>The Donkey Kong cabinet running Donkey Kong in attract mode</video:title><video:description>The blue Donkey Kong upright with its marquee lit, running the game&#x27;s attract mode: the title screen, then the demo on the girders.</video:description><video:content_loc>https://www.orlandu.com/media/video/dk-attract-loop.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/dk-jr-attract-poster.webp</video:thumbnail_loc><video:title>The Donkey Kong cabinet running Donkey Kong Jr. in attract mode</video:title><video:description>The same cabinet switched to its Donkey Kong Jr. board, running that game&#x27;s attract mode: the title screen, then the demo on the vines.</video:description><video:content_loc>https://www.orlandu.com/media/video/dk-jr-attract-loop.mp4</video:content_loc></video:video>
   </url>
   <url>
     <loc>https://www.orlandu.com/forsale.html</loc>
@@ -360,13 +362,14 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/mario-bros.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-portrait.webp</image:loc><image:title>Nintendo Mario Bros. widebody arcade cabinet, marquee lit</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-context.webp</image:loc><image:title>The Mario Bros. widebody cabinet beside the glass-bottle Coca-Cola cooler</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-screen-v2.webp</image:loc><image:title>The Mario Bros. screen mid-game with the full-width control panel below it, showing the four-platform sewer level</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-arrival-front.webp</image:loc><image:title>The Mario Bros. cabinet as it arrived, seen from the front with the screen off, standing on a blue tarp</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-arrival-side.webp</image:loc><image:title>The orange side of the Mario Bros. cabinet as it arrived, with its original side art</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/mariobros-arrival-panel-out.webp</image:loc><image:title>The Mario Bros. cabinet with its control panel removed and the game running on screen</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/mariobros-attract-poster.webp</video:thumbnail_loc><video:title>The Mario Bros. widebody running its attract mode</video:title><video:description>The Mario Bros. widebody with its marquee lit, running the game&#x27;s attract mode: the title logo, then the two-player demo.</video:description><video:content_loc>https://www.orlandu.com/media/video/mariobros-attract-loop.mp4</video:content_loc></video:video>
   </url>
   <url>
     <loc>https://www.orlandu.com/mini-cute.html</loc>
@@ -608,13 +611,15 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/vs-unisystem.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-portrait.webp</image:loc><image:title>Nintendo VS. UniSystem dedicated arcade cabinet with the VS. Super Mario Bros. marquee lit</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-screen.webp</image:loc><image:title>The VS. Super Mario Bros. title screen on the UniSystem monitor with the control panel below</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-arrival.webp</image:loc><image:title>The VS. UniSystem cabinet before it came home, screen off, with a VS. Super Mario Bros. marquee</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-side-art.webp</image:loc><image:title>The original VS. UniSystem side art, the Nintendo name stepping across a pink grid</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-dr-mario-v2.webp</image:loc><image:title>The VS. UniSystem running VS. Dr. Mario, with the Dr. Mario marquee lit</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/unisystem-castlevania.webp</image:loc><image:title>The VS. UniSystem running VS. Castlevania, with the Castlevania marquee lit</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/unisystem-vs-smb-attract-poster.webp</video:thumbnail_loc><video:title>The VS. UniSystem running VS. Super Mario Bros. in attract mode</video:title><video:description>The VS. UniSystem upright with its Super Mario Bros. marquee lit, running the game&#x27;s attract mode: the title screen, then the demo run.</video:description><video:content_loc>https://www.orlandu.com/media/video/unisystem-vs-smb-attract-loop.mp4</video:content_loc></video:video>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/unisystem-vs-duck-hunt-attract-poster.webp</video:thumbnail_loc><video:title>The VS. UniSystem running VS. Duck Hunt in attract mode</video:title><video:description>The same cabinet switched to VS. Duck Hunt, running its attract mode: the title screen, then the dog and the first ducks.</video:description><video:content_loc>https://www.orlandu.com/media/video/unisystem-vs-duck-hunt-attract-loop.mp4</video:content_loc></video:video>
   </url>
   <url>
     <loc>https://www.orlandu.com/wanted.html</loc>

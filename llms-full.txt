@@ -3275,6 +3275,12 @@ This is the dedicated single-screen UniSystem. A VS. Interchanger switcher means
 
 ***Attract mode** — the arcade Super Mario Bros., not the one you know*
 
+The switcher’s two games, each running its own attract mode:
+
+***VS. Super Mario Bros.***
+
+***VS. Duck Hunt***
+
 ## The house rules
 
 Every slot on the high score board is initialed DK, and every run on it went to 8-4. That is not a boast about the machine so much as an admission about the person who owns it.
@@ -3384,6 +3390,12 @@ Its history comes secondhand. The story that came with it is that it stood in a 
 
 Donkey Kong's monitor is mounted *vertically*, which is why the screen is taller than it is wide. That was a deliberate choice: the whole game is about climbing, and a portrait screen gives you more girders to climb. Almost every arcade conversion of the era got this wrong; the original never did.
 
+Both games in the cabinet, each running its own attract mode:
+
+***Donkey Kong***
+
+***Donkey Kong Jr.***
+
 ## The manual
 
 [Photo: Nintendo Donkey Kong operation manual, cover with the line-drawn Donkey Kong]
@@ -3444,6 +3456,8 @@ Unlike Donkey Kong beside it, Mario Bros. runs on a horizontal monitor — the a
 [Photo: The Mario Bros. screen mid-game with the full-width control panel below it, showing the four-platform sewer level]
 
 ***Lit and running** — four platforms, two plumbers, one POW block*
+
+***Attract mode***
 
 ## How it arrived
 
