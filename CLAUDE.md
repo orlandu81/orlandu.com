@@ -284,7 +284,12 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   `claude/big-two-build-2026-11-10.md`. **Console pass 12-23** (doc `claude/console-photo-pass-2026-12-23.md`): `consoles-gba-sp-v2-dk` was
   rebuilt from `IMG_4009` (David: "really screwed up"): the lid's top edge rebuilt where glare had eaten it, white fringe gone,
   blotches on the shell evened out, screen reflections flattened, one stop of exposure; `consoles-gameboy-dmg-v2-dk` lost its
-  white fringe. The other eighteen were viewed at full size and left alone. A cut-out from a white-backdrop photo is checked
+  white fringe. The other eighteen were viewed at full size and left alone. **Glare pass the same evening** (David: "lots of glare"; same doc): eight tiles renamed `-v2-dk`
+  (genesis-model1, genesis-cdx, gamecube, saturn, xeye, nomad, turbo-express, 3ds-black). On dark plastic the tone is split into a smooth base and
+  fine detail, the base is pulled down toward the plastic's own unlit level and the detail kept; light parts (logos, buttons, ports, the GameCube's
+  silver panel, glass stands) are named BY HAND per console and left alone, because no threshold tells a hot spot from a light part (two automatic
+  tries left pixelated patches). Screens that are off (New 3DS XL, Nomad, TurboExpress) are evened toward their own median. Left alone on purpose:
+  N64 and TurboGrafx-16 (almost no glare to remove), PS2 (its top is matte gray, not glare; the method crushed it), every light-colored console. A cut-out from a white-backdrop photo is checked
   ON THE DARK BACKDROP at full size before it ships: white fringe and a too-dark object only show there. consoles.html sorts by the PLATFORM's original release within each maker;
   years are North American releases. Six consoles have profiles (nes-top-loader, nintendo-64, gba-sp, genesis-cdx,
   pc-engine-duo-r, ps2-slim); the rest stay card-only by his choice. Each profile has an "At launch" section whose
