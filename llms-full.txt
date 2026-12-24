@@ -3271,10 +3271,6 @@ In 1984 Nintendo put NES-grade hardware into arcade cabinets a full year before 
 
 This is the dedicated single-screen UniSystem. A VS. Interchanger switcher means it runs two titles without opening the cabinet — VS. Super Mario Bros. and VS. Duck Hunt — with more boards in storage to rotate in. Super Mario Bros. is what is usually up. And that game deserves a warning: it is not the Super Mario Bros. you finished as a child. It is a deliberately harder arcade edition built to eat quarters, with levels lifted from what became The Lost Levels, narrower platforms, and fewer places to rest.
 
-[Photo: The VS. Super Mario Bros. title screen on the UniSystem monitor with the control panel below]
-
-***Attract mode** — the arcade Super Mario Bros., not the one you know*
-
 The switcher’s two games, each running its own attract mode:
 
 ***VS. Super Mario Bros.***
@@ -3445,10 +3441,6 @@ Mario Bros. is where Mario stopped being “Jumpman from the Donkey Kong game”
 
 The widebody cabinet exists for exactly that reason: one control panel built wide enough for two, close enough that the elbowing is physical as well as digital. It is the orange cabinet in the row, and it is the one people gravitate to in pairs.
 
-[Photo: The Mario Bros. widebody cabinet beside the glass-bottle Coca-Cola cooler]
-
-***In place** — next to the Coke cooler, where it belongs*
-
 ## What it looks like running
 
 Unlike Donkey Kong beside it, Mario Bros. runs on a horizontal monitor — the action is lateral, four platforms wide, and the whole level is on screen at once. Flip the POW block, knock the Sidesteppers onto their backs, and kick them off before they right themselves.
@@ -3458,6 +3450,10 @@ Unlike Donkey Kong beside it, Mario Bros. runs on a horizontal monitor — the a
 ***Lit and running** — four platforms, two plumbers, one POW block*
 
 ***Attract mode***
+
+[Photo: The Mario Bros. widebody cabinet beside the glass-bottle Coca-Cola cooler]
+
+***In place** — next to the Coke cooler, where it belongs*
 
 ## How it arrived
 
