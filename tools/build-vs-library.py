@@ -13,6 +13,7 @@ DIP tables come from MAME's definitions. No DIP table has been tried on hardware
 The page never states how many VS. games exist: each entry carries a status instead.
 """
 import csv, html, io, json, pathlib, re
+from PIL import Image
 
 root = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://www.orlandu.com/"
@@ -62,6 +63,8 @@ JOHN = {
 }
 CARDS = {"baseball", "castlevania", "excitebike", "golf", "goonies", "gumshoe", "hogans-alley", "ice-climber", "mach-rider", "pinball",
          "rbi-baseball", "super-sky-kid", "soccer", "super-mario-bros", "tennis", "tko-boxing", "top-gun"}          # on signage.html#cards
+# David, 12/24: the instruction card sits beside every entry that has one (thumbs are the signage.html#cards cut-outs).
+CARD_IMG = {c: "vscard-" + {"ice-climber": "ice-climber-v2", "super-sky-kid": "sky-kid"}.get(c, c) + "-cut" for c in CARDS}
 PATCHED = {"balloon-fight", "gumshoe", "super-mario-bros", "pinball", "tennis", "wrecking-crew", "excitebike", "mighty-bomb-jack",
            "ninja-jajamaru-kun", "hogans-alley", "duck-hunt", "gradius", "dr-mario", "goonies", "castlevania"}     # 2600's list on KLOV, 05/01/2016
 CONV = {"freedom-force", "gradius", "super-xevious", "rbi-baseball", "super-sky-kid", "castlevania", "goonies", "tko-boxing", "top-gun"}
@@ -276,7 +279,13 @@ def entry(r):
     aka = f'<p class="aka">Also listed as {esc(r["also_known_as"])}.</p>' if r.get("also_known_as") else ""
     notes = "".join(f"<p>{esc(n)}</p>" for n in r["notes"])
     links = "".join(f'<a href="{h}">{esc(t)}&nbsp;→</a>' for t, h in r["links"])
-    return (f'<article class="entry" id="vs-{r["id"]}" data-tags="{tags}"><h3>{esc(r["title"])}</h3><div class="sub">{sub}</div>{aka}{facts}{notes}{dip_html(r)}'
+    card = ""
+    if r["id"] in CARD_IMG:
+        f = "media/thumbs/" + CARD_IMG[r["id"]]
+        w, h = Image.open(root / (f + "-400.webp")).size
+        card = (f'<a class="cardpic" href="signage.html#cards"><img src="{f}-400.webp" srcset="{f}-400.webp 400w, {f}-600.webp 600w" sizes="(max-width:560px) 104px, 168px" '
+                f'alt="{esc(r["title"])} instruction card" width="{w}" height="{h}" loading="lazy" decoding="async"></a>')
+    return (f'<article class="entry" id="vs-{r["id"]}" data-tags="{tags}">{card}<h3>{esc(r["title"])}</h3><div class="sub">{sub}</div>{aka}{facts}{notes}{dip_html(r)}'
             f'<div class="sure"><i class="{cls}">{label}</i><span>{esc(r["ppu"]["note"])}</span></div>' + (f'<p class="links">{links}</p>' if links else "") + "</article>")
 lib = "\n".join(entry(r) for r in rows)
 oth = "\n".join(f'<tr><th scope="row">{esc(o["title"])}</th><td>{esc(o["maker"])}{" · " + str(o["year"]) if o.get("year") else ""}</td><td>{esc(o["status"])}</td><td>{esc(o["source"])}{". " + esc(o["note"]) if o.get("note") else ""}</td></tr>' for o in others)

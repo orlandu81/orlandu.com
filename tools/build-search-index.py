@@ -88,11 +88,20 @@ for p in sorted(root.glob("*.html")):
     lede_t = text(lede.group(1)) if lede else ""
     heads = [strip_small(h) for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body_html, re.S)]
     heads = [h for h in heads if h and len(h) < 120]
+    if p.name == "vs-system-library.html":  # one h3 per VS. title: as headings they outrank signage.html for "<title> instruction card", so only its h2s count as headings
+        heads = [strip_small(h) for h in re.findall(r"<h2[^>]*>(.*?)</h2>", body_html, re.S)]
     if p.name in HEADINGS_ONLY:
         body = " ".join(heads)
     else:
         body = text(body_html)
         body = re.sub(r"\bSkip to content\b", "", body)
+    if p.name == "vs-system-library.html":
+        # The page is 46,000 characters and the first 6,000 are three games' DIP tables. Index what a search is for instead:
+        # every title with its chip (as body text, never as headings), then the sections after the entries.
+        ents = re.findall(r'<article class="entry"[^>]*>.*?<h3>(.*?)</h3>.*?<b>Picture chip</b>(.*?)</div>', body_html, re.S)
+        assert len(ents) > 30, "vs-system-library entry markup changed"
+        tail = body_html[body_html.index("<!-- vs-library:end -->"):]
+        body = "DIP switches and PPU for " + "; ".join(text(t) + " " + text(c) for t, c in ents) + ". " + text(tail)
     url = "/" if p.name == "index.html" else p.name
     # Rank weight: profiles, stories and guides (main.profile or a reading time) and the three big hubs sit
     # above plain pages, which sit above glossary terms (5), cards (4) and photos (2) — so a model number finds
@@ -106,7 +115,7 @@ for p in sorted(root.glob("*.html")):
     if p.name in ("bvm-20e1u-service.html", "big-blue-q-sound-mixer.html"): ent["w"] = 4
     if p.name.startswith("saved-games-"): ent["w"] = -4  # a story about SOMEONE ELSE'S room names dozens of machines; it must not outrank this collection's own hubs and profiles ("arcade cabinets" has to find games.html)
     if p.name == "playchoice-10-ranked.html": ent["w"] = -16  # same reason as the story below: it names all 52 games, so without this it outranks the cart wall for "<title> playchoice-10"
-    if p.name == "vs-system-library.html": ent["w"] = -16  # it names every VS. title in a heading, so without this it outranks signage.html for "<title> instruction card" and the cabinet profiles for "vs system"
+    if p.name == "vs-system-library.html": ent["w"] = 8  # just under the cabinet profiles (10), so "vs system" still finds the UniSystem first; its titles are body text, not headings (see above)
     if p.name == "playchoice-10-story.html": ent["w"] = -4  # additive: its H1 words ("Arcade", "You") substring-match two-letter query fragments, so it ranks under the cart wall for "<title> playchoice-10"
     if p.name in HINTS:
         ent["h"] = (ent["h"] + " " + HINTS[p.name]).strip()  # scored like a heading, never displayed

@@ -365,6 +365,11 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   no board photos or card thumbnails on entries; no ROM links except a homebrew author's own page; no serials or values
   from the Vault. "Checked here" means the chip marking was read off a photographed board, so a board on record without a
   photo (VS. Super Mario Bros.) is not marked. DIP tables are untried on hardware until David tries them.
+  David's 12-24 rulings: "Checked here" stays on all 24 entries (the no-title-by-title rule is about the console library);
+  the two high-score-save lines stay; quiet release (no Stories card, no home card, no KLOV post). He asked for the
+  instruction card beside every entry that has one (`CARD_IMG`, the signage.html#cards cut-outs, linked to the wall):
+  never drop them because only some titles have a card. In the search index the page's entry titles are body text, not
+  headings, and its body is built from the titles and the closing sections (see `build-search-index.py`).
 - **llms.txt** is hand-kept (add new pages); llms-full.txt + `data/pages.json` are generated. **Datasets** under
   `data/` are CC BY 4.0 (prose and photos stay ©); each owning page carries a Dataset node.
 - **`api/mcp.js`** — read-only MCP server, version 2.2 (12-23), ten tools; mcp.html and llms.txt state the counts. Ledger:
