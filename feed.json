@@ -8,6 +8,16 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://www.orlandu.com/lmd-9050-repair.html",
+   "url": "https://www.orlandu.com/lmd-9050-repair.html",
+   "title": "Gray screen, flashing lamp",
+   "summary": "An LMD-9050 that lit its backlight and did nothing else, the two boards that were ruled out, and the donor pair that fixed it. Read the story →",
+   "tags": [
+    "New story"
+   ],
+   "date_published": "2026-12-24T17:00:00Z"
+  },
+  {
    "id": "https://www.orlandu.com/saved-games-pinge.html",
    "url": "https://www.orlandu.com/saved-games-pinge.html",
    "title": "Saved Games: Pinge",
@@ -33,7 +43,7 @@
    "title": "Saved Games: Drop In Quarters",
    "summary": "A San Diego collector restored more than a hundred machines, sold nearly all of them and left the hobby for seven years. A water-damaged Robotron brought him back, and the arcade was built a second time. Read the story →",
    "tags": [
-    "New story"
+    "Saved Games"
    ],
    "date_published": "2026-12-10T17:00:00Z"
   },
@@ -90,10 +100,10 @@
   {
    "id": "https://www.orlandu.com/mario-before-super.html",
    "url": "https://www.orlandu.com/mario-before-super.html",
-   "title": "Mario before he was Super",
-   "summary": "A carpenter with no name, then a plumber with a brother, then the character who lands on things: Mario’s arcade years, told by the three cabinets in the row. Read the story →",
+   "title": "Mario Before He Was Super",
+   "summary": "Before the castle and the flag, Mario spent four years in arcades: a nameless carpenter in Donkey Kong, a plumber with a brother in Mario Bros., and only then the character who lands on things. Three cabinets in one row tell the origin story in order.",
    "tags": [
-    "Did You Know?"
+    "Story"
    ],
    "date_published": "2026-11-21T17:00:00Z"
   },
@@ -141,7 +151,7 @@
    "id": "https://www.orlandu.com/connect-console-to-pvm.html",
    "url": "https://www.orlandu.com/connect-console-to-pvm.html",
    "title": "How to Connect a Retro Console to a Sony PVM or BVM",
-   "summary": "A PVM has no SCART socket and no HDMI. The cable, the switcher, the SCART to 4 BNC breakout, sync, termination, audio — and the one box you do not need. Then the whole chain as it is wired here: eight consoles, fifteen Sony monitors, no scaler in the path.",
+   "summary": "A PVM has no SCART socket and no HDMI. The cable, the switcher, the SCART to 4 BNC breakout, sync, termination, audio — and the one box you do not need. Then the whole chain as it is wired here: eight consoles, fourteen Sony monitors, no scaler in the path.",
    "tags": [
     "Story"
    ],
@@ -221,7 +231,7 @@
    "id": "https://www.orlandu.com/pvm-vs-bvm.html",
    "url": "https://www.orlandu.com/pvm-vs-bvm.html",
    "title": "The Best Screen for Retro Games Was Never Sold to Gamers",
-   "summary": "PVM vs. BVM: what Sony's professional monitors actually were, why RGB changes everything, and which one to buy today — answered from a fleet of fifteen.",
+   "summary": "PVM vs. BVM: what Sony's professional monitors actually were, why RGB changes everything, and which one to buy today — answered from a fleet of fourteen.",
    "tags": [
     "Story"
    ],

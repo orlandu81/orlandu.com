@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/mcp.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/bkm-cards.html</loc>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/connect-console-to-pvm.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/media/pvm-20l5-checklist-v2.pdf</loc>
@@ -352,7 +352,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/indiana-jones.html</loc>
@@ -491,6 +491,22 @@
     <image:image><image:loc>https://www.orlandu.com/media/2026/savonpat-loupe.webp</image:loc><image:title>SavonPat at his workbench, looking through a loupe at a dot pattern on a small Sony monitor</image:title></image:image>
   </url>
   <url>
+    <loc>https://www.orlandu.com/lmd-9050-repair.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video><video:thumbnail_loc>https://www.orlandu.com/media/2026/lmd-9050-repair-running-poster.webp</video:thumbnail_loc><video:title>The repaired LMD-9050 running with video</video:title><video:description>The Sony LMD-9050 after its board swap, on test with a game&apos;s title screen playing.</video:description><video:content_loc>https://www.orlandu.com/media/video/lmd-9050-repair-running.mp4</video:content_loc></video:video>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-running.webp</image:loc><image:title>A Sony LMD-9050 monitor showing the title screen of The Legend of Zelda: Ocarina of Time, its green power light on</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-parts-unit.webp</image:loc><image:title>The front half of an LMD-9050 with its back removed, showing the backlight inverter under a clear cover, one mounted fan, one loose fan and the green front-panel button board</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-rear-panel.webp</image:loc><image:title>The metal rear panel of an LMD-9050, face up on a blue towel, with its BNC inputs, a parallel remote jack and a 12-volt DC socket; the serial number is covered</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-g1-original.webp</image:loc><image:title>The G1 power board tilted out from under the rear panel, crowded with round capacitors and coils, with a wide white plug and a bundle of gray wires at the near edge</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-g1-donor.webp</image:loc><image:title>A G1 power board on its metal plate, seen from above, with three cables plugged in at its edges</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-donor-boards.webp</image:loc><image:title>Two blue circuit boards side by side inside an open LMD-9050, joined by a long white connector, with bundles of gray cable across them</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-donor-pair.webp</image:loc><image:title>The joined pair of blue circuit boards on a black mat with their cable harness spread out below</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-original-boards.webp</image:loc><image:title>The faulty monitor open on a blue towel with its original boards in place, two small green capacitors visible near the lower edge</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-empty.webp</image:loc><image:title>The same monitor with the boards gone, leaving a black perforated plate and a few loose cables</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-plugs.webp</image:loc><image:title>A hand holding up a bundle of cables over the newly fitted donor boards</image:title></image:image>
+    <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-9050-repair-first-start.webp</image:loc><image:title>A Sony LMD-9050 on a terrazzo floor showing a plain blue screen, a green power light and one lit input button</image:title></image:image>
+  </url>
+  <url>
     <loc>https://www.orlandu.com/big-blue-q-sound-mixer.html</loc>
     <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/big-blue-audio-module.webp</image:loc><image:title>A black project box held open, showing a four-channel stereo mixer, a speaker-to-line converter board and RCA jacks through the walls</image:title></image:image>
@@ -518,7 +534,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/lmd-wall.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/monitors-lmd-wall-dk.webp</image:loc><image:title>Three Sony LMD professional LCD monitors side by side, all showing the same cartoon frame</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/lmd-metroid.webp</image:loc><image:title>A Sony 8.4-inch LMD monitor on its stand showing the Metroid title screen, with the front-panel knobs and input buttons below</image:title></image:image>
   </url>
@@ -528,7 +544,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/monitors.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/monitors-bvm-20e1u-dk.webp</image:loc><image:title>Sony BVM-20E1U broadcast monitor lit, with an AMS-100 audio monitor speaker on top</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/monitors-bvm-a14f5u-dk.webp</image:loc><image:title>Sony BVM-A14F5U broadcast monitor with its full control panel and an AMS-100 speaker above</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/monitors-pvm-2950q-dk.webp</image:loc><image:title>Sony PVM-2950Q 29-inch Trinitron production monitor lit at night running Super Mario World</image:title></image:image>
@@ -541,7 +557,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/projects.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/ams-3-heatsinks.webp</image:loc><image:title>Rear view of a Sony AMS-3 showing full-width heatsink fins running down both sides of the chassis</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/bvm-20e1u-crosshatch.webp</image:loc><image:title>Sony BVM-20E1U broadcast monitor displaying a crosshatch calibration pattern with an AMS-100 speaker on top</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/2026/garage-wide.webp</image:loc><image:title>The garage arcade mid-project: cabinets, pro monitors on the floor, decks overhead, and work in progress everywhere</image:title></image:image>
@@ -555,7 +571,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/pvm-vs-bvm.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/2026/bvm-sonic-knuckles.webp</image:loc><image:title>Sonic and Knuckles running on two Sony BVM broadcast monitors, an AMS-100 audio monitor riding on top of each</image:title></image:image>
   </url>
   <url>
@@ -580,7 +596,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/stories.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.orlandu.com/orlandu-100.html</loc>
@@ -600,7 +616,7 @@
   </url>
   <url>
     <loc>https://www.orlandu.com/trinitron-fleet-vol1.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://www.orlandu.com/media/fleet/5307e927c8.webp</image:loc><image:title>PVM-2950Q</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/fleet/4da9853661.webp</image:loc><image:title>PVM-20L5</image:title></image:image>
     <image:image><image:loc>https://www.orlandu.com/media/fleet/545d7bc047.webp</image:loc><image:title>BVM-20E1U</image:title></image:image>

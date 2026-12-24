@@ -8,7 +8,7 @@
 
 ## For agents
 
-- [Full text in one file](https://www.orlandu.com/llms-full.txt): every page as Markdown, about 120,000 words.
+- [Full text in one file](https://www.orlandu.com/llms-full.txt): every page as Markdown, about 122,000 words.
 - [MCP server](https://www.orlandu.com/api/mcp): ten read-only tools, no key — search and fetch any page, specs and production years for 96 Sony PVM and BVM chassis (sony_monitor_specs), the BKM cards that fit a monitor (bkm_cards), a console-to-monitor connection planner (plan_connection), the live Sony BVM/PVM survivor census (registry_census), console video out, the PlayChoice-10 library and the VS. System library (vs_system_library). How to connect: https://www.orlandu.com/mcp.html
 - [What's new](https://www.orlandu.com/feed.xml): RSS of new pages, stories, tools and arrivals (also https://www.orlandu.com/feed.json); new registry entries at https://www.orlandu.com/api/registry?feed=rss
 - [Open datasets, CC BY 4.0](https://www.orlandu.com/mcp.html#the-datasets): sony-monitor-specs, playchoice-10-library, vs-system-library, console-video-out, bkm-cards as JSON and CSV, registry-models (the 96-chassis BVM and PVM catalog) and connect (the Will-it-connect rules) as JSON under https://www.orlandu.com/data/; the Orlandu Registry entries (masked serials) live at https://www.orlandu.com/api/registry?export=json and ?export=csv
@@ -21,7 +21,7 @@
 - [Sony PVM-20L5](https://www.orlandu.com/pvm-20l5.html): the multiformat 20-inch PVM — profile, inputs, work log.
 - [Sony BVM-20E1U](https://www.orlandu.com/bvm-20e1u.html): the 1000-TVL 20-inch broadcast monitor — profile, cards, work log.
 - [Sony BVM-A14F5U](https://www.orlandu.com/bvm-a14f5u.html): the last-generation 14-inch BVM — profile, cards, work log.
-- [The LMD wall](https://www.orlandu.com/lmd-wall.html): the four LMD models and eleven units behind the tubes.
+- [The LMD wall](https://www.orlandu.com/lmd-wall.html): the four LMD models and ten units behind the tubes.
 - [The Consoles](https://www.orlandu.com/consoles.html): Nintendo, Sega, NEC and Sony hardware, nearly all of it RGB-ready.
 - [NES Top Loader](https://www.orlandu.com/nes-top-loader.html): the NES-101 with an NESRGB board — profile, signal path, work log.
 - [Nintendo 64](https://www.orlandu.com/nintendo-64.html): the RGB-modded N64 — profile, signal path, work log.
@@ -45,6 +45,7 @@
 - [How to Read a Playfield](https://www.orlandu.com/how-to-read-a-playfield.html): a beginner's guide to reading a pinball machine — lanes, shots, what lit and flashing inserts mean, the rules card, modes and multiball — taught on Indiana Jones, Ghostbusters, Total Nuclear Annihilation and Rick and Morty.
 - [Two Capcom Boards, One Q-Sound Amp](https://www.orlandu.com/big-blue-q-sound-mixer.html): how Big Blue's Darksoft CPS-2 and CPS-1.5 multis, and any JAMMA board, reach one original Capcom Q-Sound amplifier through a mixer box built by @maticarcade.
 - [Thirty More Years](https://www.orlandu.com/bvm-20e1u-service.html): the BVM-20E1U's full service by SavonPat, a former Sony technician — every board recapped, tube serviced, calibrated, shell cleaned and sanded.
+- [Gray Screen, Flashing Lamp](https://www.orlandu.com/lmd-9050-repair.html): a Sony LMD-9050 that lit its backlight and would not start — external supply and G1 power board ruled out, a donor's B main board and BHS SDI board fitted as a pair, which fixed it (ten restarts, two cold starts and an hour with video).
 - [Nintendo VS. UniSystem](https://www.orlandu.com/vs-unisystem.html)
 - [Donkey Kong](https://www.orlandu.com/donkey-kong.html): the blue plywood upright made in Japan.
 - [Mario Bros. Widebody](https://www.orlandu.com/mario-bros.html)

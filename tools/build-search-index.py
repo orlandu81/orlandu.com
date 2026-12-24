@@ -23,6 +23,7 @@ HEADINGS_ONLY = {"ams-100-monograph.html", "trinitron-fleet-vol1.html", "orlandu
 # Search-only hints (2026-10-30): the words people type for a page that the page itself never uses in a heading.
 # Scored like headings, never shown; tools/eval-search.mjs is the check — keep only hints that move a battery query.
 HINTS = {
+    "lmd-9050-repair.html": "repair fix won't start not starting no picture board swap donor",
     "through-the-mask.html": "simulator scanlines up close aperture grille shadow mask phosphor",
     "sony-model-numbers.html": "stand for meaning suffix decoder model number letters",
     "bkm-10r.html": "bkm-10r bkm-15r remote control unit menu",
@@ -110,9 +111,10 @@ for p in sorted(root.glob("*.html")):
     profile = bool(re.search(r'<main[^>]*class="[^"]*\bprofile\b', src) or re.search(r'<div class="rt"', body_html))
     # A story ABOUT a machine must not outrank that machine's profile for the bare model number ("bvm 20e1u" has to
     # find bvm-20e1u.html first): such stories are listed here and rank at card weight (4), below the profile (10).
-    if p.name in ("bvm-20e1u-service.html", "big-blue-q-sound-mixer.html", "playchoice-10-story.html", "playchoice-10-ranked.html"): profile = False
+    if p.name in ("bvm-20e1u-service.html", "big-blue-q-sound-mixer.html", "lmd-9050-repair.html", "playchoice-10-story.html", "playchoice-10-ranked.html"): profile = False
     ent = {"u": url, "t": h1t, "k": kind, "s": lede_t[:180], "h": " ".join(heads)[:1200], "b": body[:BODY_CAP.get(p.name, 6000)], "w": 10 if (profile or kind in ("Machine", "Monitors", "Coin-Op") or kind.startswith("Tool")) else -10 if (kind == "Registry" and p.name not in KIND) else 6}  # the 96 generated registry model pages rank below every real page (a model number must find its profile first; they still answer when nothing else has the model), so "pvm-20l5" still finds the profile first
     if p.name in ("bvm-20e1u-service.html", "big-blue-q-sound-mixer.html"): ent["w"] = 4
+    if p.name == "lmd-9050-repair.html": ent["w"] = -10  # its <title> leads with the model number, so at card weight it outranked the wall for "lmd 9050"; its own symptom queries still find it
     if p.name.startswith("saved-games-"): ent["w"] = -4  # a story about SOMEONE ELSE'S room names dozens of machines; it must not outrank this collection's own hubs and profiles ("arcade cabinets" has to find games.html)
     if p.name == "playchoice-10-ranked.html": ent["w"] = -16  # same reason as the story below: it names all 52 games, so without this it outranks the cart wall for "<title> playchoice-10"
     if p.name == "vs-system-library.html": ent["w"] = 8  # just under the cabinet profiles (10), so "vs system" still finds the UniSystem first; its titles are body text, not headings (see above)

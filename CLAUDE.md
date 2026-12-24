@@ -5,7 +5,7 @@
 > push on "now". This applies to one-line and docs-only commits too, unless his request already said "push now". If he
 > says hold, leave the commit local, save a bundle in `_pending-deploy\`, and say plainly what is held.
 
-Static site for Orlandu's Arcade: a garage arcade + game room, ~10 machines, 15 Sony professional monitors,
+Static site for Orlandu's Arcade: a garage arcade + game room, ~10 machines, 14 Sony professional monitors,
 ~25 consoles. Owner: David (GitHub `orlandu81`). No build step — plain HTML/CSS/JS served from the repo root, plus
 Vercel functions under `api/`. Organized by topic, not by date. Rewritten 2026-11-27 (73 KB → about half); the
 round-by-round text it replaced is in git history, and the long recipes live in the Project docs named below
@@ -31,7 +31,7 @@ python3 tools/stamp-assets.py        # ?v=<hash> on every style.css / site.js / 
 python3 tools/update-lastmod.py      # sitemap <lastmod> = the Pacific day each page's <main> last changed
 python3 tools/build-static-footer.py # after any footer/NAV change in site.js, and after build-registry-pages
 node tools/test-mcp.mjs              # must print "0 failed"
-node tools/eval-search.mjs           # 990 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
+node tools/eval-search.mjs           # 1,005 queries, both search paths; top-1 ≥ 90 %, top-3 ≥ 97 % — read BOTH `ALL` lines
 ```
 
 - Generators that write pages (registry builder, timeline, the magazine `build_page.py` scripts) emit bare asset
@@ -298,8 +298,8 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   also used on the five monitor profiles, the buying guide, timeline, gallery/filmstrip and his registry entries.
   Recipe: `claude/monitors-dark-backdrop-2026-11-20.md`. The old `pvm-2950q` / `pvm-20l5` / `bvm-20e1u-lit` / `bvm-a14f5u-lit` files
   were deleted 12-04 (the FIXUPS in lib/registry.js still map their URLs). **The fleet is
-  FIFTEEN units across EIGHT models** (two more LMD-9050s arrived 12-12: four 9050s, eleven LMDs; the two new ones are not wired in, so the amp copy says it feeds eight OF the 8.4-inch units); a count change is swept across index, monitors, stories,
-  connect-console-to-pvm, pvm-vs-bvm and Trinitron Fleet Vol. 1. `#specs` is condensed from the magazine's `DATA`
+  FOURTEEN units across EIGHT models** (David, 12-24: three LMD-9050s, five 9030s, one 9020, one 940W, so ten LMDs; the 12-12 count of four 9050s was one too many once a donor gave up its boards; the amp copy still says it feeds eight OF the 8.4-inch units); a count change is swept across index, monitors, stories,
+  connect-console-to-pvm, pvm-vs-bvm, lmd-wall, llms.txt and Trinitron Fleet Vol. 1 (its static fleet numbers are recomputed with the page's own formula: 388 lb, ≈990 W, 1120 sq in; wall draw about 270 W). `#specs` is condensed from the magazine's `DATA`
   (change both); `#scale` SVGs come from `tools/build-fleet-scale.py`. Weights and dimensions are Sony's figures.
 - **playchoice-10.html:** 52 board tiles (title-only, alphabetical ignoring "The") + 10 conversions + anatomy. Slugs
   `pc10-cart-*` / `pc10-conv-*`; toppers own `pc10-<slug>` and stay on signage.html.
@@ -467,6 +467,18 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   `reading-a-sony-plate.html` (480 px photos at native size; most J-suffix monitors carry no plate date);
   `how-to-read-a-playfield.html`; `mario-before-super.html`; `ocarina-of-time-switch-2.html`; `jvc-xeye.html`;
   `connect-console-to-pvm.html` (holds the merged Signal Chain as `#chain`); Trinitron Fleet Vol. 1 (kept, not merged).
+- **`lmd-9050-repair.html`** ("Gray Screen, Flashing Lamp", 12-24; built from David's bench handoff, eleven of his own photos and a
+  6 s silent clip): one LMD-9050 that would not start, now running on a donor 9050's G1, B and BHS boards. **Fixed, on David's word the
+  same day**: ten restarts in a row, two starts from cold and an hour of running with video. Claim those tests and no others (no
+  next-day start). If the fault comes back, the status changes together in the Status tile, the hero caption, the First start paragraph,
+  the Tested work-log line and the "What fixed it?" answer on the page, the Stories card, the home Latest card, the Projects card
+  (Completed; it returns to "On the bench now") and the llms.txt line. Fixed points: which of B / BHS failed is NOT known and no part
+  was found; the two green capacitors are a visible difference, never a cause; the manual does not say what the flashing tally lamp
+  means; the donor is "complete, with some screen fading" (his words, never "burned"). Part numbers are quoted as the service manual
+  lists them (G1 A-1086-033-A) and the page notes that both G1 boards in the photos are printed A-1086-033-B. No bench dates or clock
+  times in the copy (the September 2006 plate is evidence and stays as "2006"). The serial on the rear-panel photo is covered; the
+  pinball logo was painted out of three backgrounds. Bench shots stay on the story, not in the gallery. In search it sits at -10 with
+  hint words, because its `<title>` leads with the model number and "lmd 9050" must find lmd-wall.html.
 - **HELD, not on main (bundles in `_pending-deploy\`, both re-cut on 11-27 against that night's main):**
   "How Big Is Too Big?" (`how-big-is-too-big.html`, the 10-minute cut; reading copy sent 11-27; his 11/21 ruling was "recut
   to 10 mins, then keep holding it") and "Only Ten Games Ever Topped Nintendo Power's NES Chart"

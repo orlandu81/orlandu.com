@@ -26,7 +26,7 @@ More than twenty reads, led by Saved Games: the stories behind other collectors�
 
 ### Sony PVM · BVM · LMD
 
-A working museum of Sony professional video — fifteen units across eight models, documented in the Trinitron Fleet magazine.
+A working museum of Sony professional video — fourteen units across eight models, documented in the Trinitron Fleet magazine.
  (https://www.orlandu.com/monitors.html) The Orlandu Registry
 
 ### Sony BVM & PVM Serial Census
@@ -95,6 +95,11 @@ The geometry grid, judging a tube with no hours counter, what to pay — and why
 ## Latest from the arcade
  New story
 
+### Gray screen, flashing lamp
+
+An LMD-9050 that lit its backlight and did nothing else, the two boards that were ruled out, and the donor pair that fixed it. Read the story → (https://www.orlandu.com/lmd-9050-repair.html)
+ New story
+
 ### Saved Games: Pinge
 
 A collector in Sweden who imported a row of Nintendo cabinets, plays close to two hundred original boards live every week, and once built a crate for a cabinet going to someone he had never met. Read the story → (https://www.orlandu.com/saved-games-pinge.html)
@@ -103,7 +108,7 @@ A collector in Sweden who imported a row of Nintendo cabinets, plays close to tw
 ### Two Capcom boards, one Q-Sound amp
 
 Big Blue now holds two Darksoft multis, and a small mixer box built by a friend sends every game on both through one original Q-Sound amplifier. Read the story → (https://www.orlandu.com/big-blue-q-sound-mixer.html)
- New story
+ Saved Games
 
 ### Saved Games: Drop In Quarters
 
@@ -133,11 +138,6 @@ Ten games, one clock, and a second screen that taught you how to play: how the P
 ### What the plate tells you
 
 A model number gives a span of years, the plate on the back gives a month, and a BVM counts its own hours: how to read a Sony monitor’s age from the monitor itself. Read the story → (https://www.orlandu.com/reading-a-sony-plate.html)
- Did You Know?
-
-### Mario before he was Super
-
-A carpenter with no name, then a plumber with a brother, then the character who lands on things: Mario’s arcade years, told by the three cabinets in the row. Read the story → (https://www.orlandu.com/mario-before-super.html)
 
 ---
 
@@ -328,7 +328,7 @@ Sony Professional Video
 
 # The Monitor Fleet
 
-A working museum of Sony professional displays — broadcast BVMs, production PVMs, and the LMD generation that followed. Fifteen units across eight models.
+A working museum of Sony professional displays — broadcast BVMs, production PVMs, and the LMD generation that followed. Fourteen units across eight models.
 
 The magazine · Vol. 1
 
@@ -383,12 +383,12 @@ The full profile → (https://www.orlandu.com/bvm-a14f5u.html) · Feature in Vol
 
 [Photo: Three Sony LMD professional LCD monitors side by side, all showing the same cartoon frame]
 
- LMD · Four models · Eleven units
+ LMD · Four models · Ten units
 
 ### The LMD wall
 
 The flat-panel side of the fleet, and the confidence layer behind the tubes — one shared 8.4-inch chassis family, one manual, one job: keep every signal honest before it reaches glass that matters.
- **LMD-940W** · widescreen 9-inch, HDMI to 3G**LMD-9020** · the analog corner**LMD-9030 ×5** · the rack squadron**LMD-9050 ×4** · HD-SDI
+ **LMD-940W** · widescreen 9-inch, HDMI to 3G**LMD-9020** · the analog corner**LMD-9030 ×5** · the rack squadron**LMD-9050 ×3** · HD-SDI
 
 The full profile → (https://www.orlandu.com/lmd-wall.html) · Feature in Vol. 1 → (https://www.orlandu.com/trinitron-fleet-vol1.html#f4)
 
@@ -416,7 +416,7 @@ See these two through the mask — scan lines, grille and resolution simulated f
 | LMD-940W (https://www.orlandu.com/lmd-wall.html)LMD · LCD | TFT LCD (super-wide aperture) | 9" wide | 800×480 WVGA | SD + HD to 1080p | Yes | — | Standard | 3G-SDI + HDMI | None | ≈4.4 lb | 222 × 166 × 70 mm | 2011– | 1 |
 | LMD-9020 (https://www.orlandu.com/lmd-wall.html)LMD · LCD | TFT LCD | 8.4" | 640×480 VGA | SD | No | Component + RGB | — | — | None | ≈6.6 lb | 216 × 230 × 160 mm | 2005–2011 | 1 |
 | LMD-9030 (https://www.orlandu.com/lmd-wall.html)LMD · LCD | TFT LCD | 8.4" | 640×480 VGA | SD + HD (component) | Yes | Component + RGB | Standard | — | None | ≈6.8 lb | 216 × 230 × 160 mm | 2005–2011 | 5 |
-| LMD-9050 (https://www.orlandu.com/lmd-wall.html)LMD · LCD | TFT LCD | 8.4" | 1024×768 XGA | SD + HD | Yes | Component + RGB | Standard | HD-SDI | None | ≈7.1 lb | 216 × 230 × 160 mm | 2005–2011 | 4 |
+| LMD-9050 (https://www.orlandu.com/lmd-wall.html)LMD · LCD | TFT LCD | 8.4" | 1024×768 XGA | SD + HD | Yes | Component + RGB | Standard | HD-SDI | None | ≈7.1 lb | 216 × 230 × 160 mm | 2005–2011 | 3 |
 
 This table as open data: JSON (https://www.orlandu.com/data/sony-monitor-specs.json) · CSV (https://www.orlandu.com/data/sony-monitor-specs.csv) — CC BY 4.0, credit Orlandu’s Arcade. For AI agents → (https://www.orlandu.com/mcp.html)
 
@@ -706,29 +706,29 @@ The full 28-line spec sheet and its sources are in Trinitron Fleet, Vol. 1 (http
 
 URL: https://www.orlandu.com/lmd-wall.html
 
-Mission control. Four LMD models, eleven units, one job: keep every signal honest before it reaches the tubes.
+Mission control. Four LMD models, ten units, one job: keep every signal honest before it reaches the tubes.
 
 [Photo: Three Sony LMD professional LCD monitors side by side, all showing the same cartoon frame]
 
 ***In the fleet** — the confidence layer behind the tubes*
 
- FamilySony LMDModelsFourUnitsElevenPanels8.4" and 9" LCD Sony · 2005
+ FamilySony LMDModelsFourUnitsTenPanels8.4" and 9" LCD Sony · 2005
 
 # The LMD Wall
 
-Mission control. Four LMD models, eleven units, one job: keep every signal honest before it reaches the tubes.
+Mission control. Four LMD models, ten units, one job: keep every signal honest before it reaches the tubes.
 
-Behind the tubes stands mission control. Four LMD models, eleven units, one job: keep every signal honest before it touches the glass that matters. Five 9030s form the wall, four 9050s extend it into HD, a 9020 holds the analog corner, and a lone 940W speaks every modern format down to HDMI.
+Behind the tubes stands mission control. Four LMD models, ten units, one job: keep every signal honest before it touches the glass that matters. Five 9030s form the wall, three 9050s extend it into HD, a 9020 holds the analog corner, and a lone 940W speaks every modern format down to HDMI.
 
-Flip the wall on and the appeal is immediate — identical faces lighting in sequence, one instrument with eleven eyes. The 8.4-inch family shares a chassis, a menu system and a single manual, so the whole array behaves like one machine with three signal grades. Run all eleven at once and the wall draws about 300 watts, less than the two 20-inch tubes draw together.
+Flip the wall on and the appeal is immediate — identical faces lighting in sequence, one instrument with ten eyes. The 8.4-inch family shares a chassis, a menu system and a single manual, so the whole array behaves like one machine with three signal grades. Run all ten at once and the wall draws about 270 watts, less than the two 20-inch tubes draw together.
 
 The 940W is the future-proofing move: ChromaTRU color in 10-bit, one BNC that auto-detects everything from SD through 3G, HDMI for anything made this decade, waveform and audio meters built in, and a tally lamp up top — a broadcast truck condensed into four and a half pounds. In a collection built around glass, this is the crew that keeps the show running.
 
-> Eleven screens, one job: keep the signal honest before it reaches a tube.
+> Ten screens, one job: keep the signal honest before it reaches a tube.
 
 [Photo: A Sony 8.4-inch LMD monitor on its stand showing the Metroid title screen, with the front-panel knobs and input buttons below]
 
-***One of the eleven** — an 8.4-inch LMD on its stand, RGB input lit. On screen: *Metroid*, 1986*
+***One of the ten** — an 8.4-inch LMD on its stand, RGB input lit. On screen: *Metroid*, 1986*
 
 ## Inputs, formats, and what it takes
 
@@ -741,12 +741,13 @@ The 940W is the future-proofing move: ChromaTRU color in 10-bit, one BNC that au
 
 What has been done to it since it arrived.
 
+- **LMD-9050 board swap** — One 9050 that stopped starting got the power, main and SDI boards from a donor, and runs again. The story → (https://www.orlandu.com/lmd-9050-repair.html)
 - **LMD-9050 stands fitted** — The HD-SDI units on their desk stands rather than rack ears.
 - **Distribution amp behind the wall** — A CE Labs AV901-HD feeds eight of the 8.4-inch units the same frame at the same instant, and the 940W takes HDMI straight from the source — the whole path is in The Signal Chain (https://www.orlandu.com/connect-console-to-pvm.html#chain).
 
 - **Family**: **Sony LMD** — TFT LCD, 8.4-inch chassis family plus the 9-inch 940W.
 - **Era**: **2005 onward** — Scaled and deinterlaced — confidence monitors, not the reference glass.
-- **Status**: **The wall** — Five LMD-9030s, four LMD-9050s, an LMD-9020 and an LMD-940W.
+- **Status**: **The wall** — Five LMD-9030s, three LMD-9050s, an LMD-9020 and an LMD-940W.
 
 More photos in the gallery → (https://www.orlandu.com/gallery.html#tag=lmd-wall)
 
@@ -3253,6 +3254,137 @@ Pat’s service-before-calibration rule, his capacitor standard and his view on 
 
 ---
 
+# Sony LMD-9050 Gray Screen, Flashing Tally Lamp
+
+URL: https://www.orlandu.com/lmd-9050-repair.html
+
+A Sony LMD-9050 lit its backlight and did nothing else. Not the supply, not the power board: the main and SDI boards from a donor fixed it.
+
+[Photo: A Sony LMD-9050 monitor showing the title screen of The Legend of Zelda: Ocarina of Time, its green power light on]
+
+***Fixed** — running with video again. On screen: *The Legend of Zelda: Ocarina of Time*, 1998*
+
+ MakerSony ModelLMD-9050 Plate2006 StatusFixed Restoration Story
+
+# Gray Screen, Flashing Lamp
+
+An 8.4-inch Sony that lit its backlight and then did nothing else. The external supply was not the cause, and neither was the power board. The main board and the SDI board from a donor with some screen fading fixed it.
+
+The LMD wall (https://www.orlandu.com/lmd-wall.html) is built from 8.4-inch Sony LCDs that share one chassis, and the LMD-9050 is the top of that family: the one with the 1024×768 panel and HD-SDI. One of the 9050s stopped starting. The backlight came on and the screen stayed gray, no front-panel button lit, and the amber tally lamp on top flashed. It started normally once, after sitting unplugged. Then it was switched off, and the fault came straight back.
+
+Sony’s service manual covers the 9050, 9030 and 9020 together, but it does not say what a flashing tally lamp means, and it has no schematic for the main board. That left the oldest method there is: put in boards known to be good, easiest first, and test after each one.
+
+## Two donors, one of them useful
+
+There were two donors on the shelf. One was only the front half of a 9050. It had good spares, but no power board and no main board.
+
+[Photo: The front half of an LMD-9050 with its back removed, showing the backlight inverter under a clear cover, one mounted fan, one loose fan and the green front-panel button board]
+
+***The parts unit** — button board, tally lamp board, backlight inverter and two fans, but neither of the boards that mattered*
+
+The other was complete, with some screen fading. Before anything came out of it, it was switched on and off several times. Its buttons lit every time and its tally lamp never flashed, so its boards were worth moving.
+
+## First suspect: the power
+
+A different external power supply had already made no difference, so the next stop was the power board inside.
+
+[Photo: The metal rear panel of an LMD-9050, face up on a blue towel, with its BNC inputs, a parallel remote jack and a 12-volt DC socket; the serial number is covered]
+
+***The rear panel** — before it came off: analog inputs up top, the SDI row along the bottom, 12-volt power at the right*
+
+Sony calls that board G1. The monitor takes 12 volts at the back, and G1 turns it into the lower voltages the rest of the monitor runs on; the test points along its edge are marked 5, 3.3 and 1.8 volts. It hangs under the rear panel on its own metal plate with its plugs facing the panel, so the plate has to come down before any of them can be reached.
+
+[Photo: The G1 power board tilted out from under the rear panel, crowded with round capacitors and coils, with a wide white plug and a bundle of gray wires at the near edge]
+
+***The original G1** — tilted out from under the rear panel, with its plugs in reach at last*
+
+[Photo: A G1 power board on its metal plate, seen from above, with three cables plugged in at its edges]
+
+***The donor’s G1** — on its plate, the clearest look at the board that feeds everything else*
+
+Reseating every plug on the original changed nothing. The donor’s G1 went in next, and the monitor showed the same gray screen and the same flashing lamp. That cleared the original power board. The donor’s stayed in anyway.
+
+## Down to the main board
+
+What was left was B, the main board. According to the manual it drives both of the things that were misbehaving, the tally lamp and the front buttons. It sits under a perforated metal shield held down with cloth shielding tape. The tape is part of the ground path as well, so it was peeled back and kept.
+
+[Photo: Two blue circuit boards side by side inside an open LMD-9050, joined by a long white connector, with bundles of gray cable across them]
+
+***The donor, shield off** — main board on the right, SDI board on the left, joined by one long connector*
+
+The SDI input board, BHS, plugs into the edge of B through a 100-pin connector. Rather than part them, both came out of the donor as a pair with their cables still attached. One small plug for the tally lamp was missed on the first try.
+
+[Photo: The joined pair of blue circuit boards on a black mat with their cable harness spread out below]
+
+***The donor pair** — free, with the harness that travels with it*
+
+Unlike G1, the main board is not shared across the family. The manual gives the 9050 a B board of its own, and the 9030 and 9020 boards carry different part numbers, so only another 9050 could be the donor.
+
+## Out with the old pair
+
+[Photo: The faulty monitor open on a blue towel with its original boards in place, two small green capacitors visible near the lower edge]
+
+***The original pair** — unplugged and ready to lift*
+
+[Photo: The same monitor with the boards gone, leaving a black perforated plate and a few loose cables]
+
+***Empty** — everything still here belongs to the case*
+
+The original main board has two green capacitors where the donor’s has silver ones. That could be an old repair or a different production run. It is not evidence of what failed.
+
+## The plugs, one at a time
+
+[Photo: A hand holding up a bundle of cables over the newly fitted donor boards]
+
+***Donor boards in** — nothing labeled, so each plug was held up and traced back to its board*
+
+Nothing had been labeled on the way out, so on the way back in each cable was held up, traced to its board and placed one at a time. Two of them matter more than the rest. CN240 carries power and CN712 carries signals, both are wide 14-wire plugs, and they are the two that must never trade places. What tells them apart is a fat black sleeve on the CN712 cable.
+
+## First start
+
+With everything plugged back in and the rear panel closed, the power went in. The power light came up green, an input button lit, the tally lamp stayed dark and the screen went to plain blue.
+
+[Photo: A Sony LMD-9050 on a terrazzo floor showing a plain blue screen, a green power light and one lit input button]
+
+***First good start** — power light green, an input button lit, the tally lamp dark. Plain blue is what it shows with no video connected*
+
+***With video** — the same monitor on test, the title screen running*
+
+One good start proved little, because this monitor had managed one good start before and then failed at the next switch-on. So it went on test: ten restarts in a row, two starts from cold, then an hour of running with video connected. It passed all of them. It is fixed.
+
+What failed is known only to within a pair. The main board and the SDI board were changed together, so either one could be at fault, and the part on it has not been found. The monitor now runs on three boards from the donor: G1, B and BHS.
+
+## What was done
+
+- **External power supply swapped** — No change.
+- **G1 power board plugs reseated** — No change.
+- **G1 power board replaced** — Donor board. No change, and left in place.
+- **B main board and BHS SDI board replaced as a pair** — From the same donor. First start normal.
+- **Donor** — A complete LMD-9050 with some screen fading.
+- **Tested** — Ten restarts in a row, two starts from cold and an hour of running with video. Fixed.
+
+## Quick answers
+
+### What does a flashing amber tally lamp mean on a Sony LMD-9050?
+
+Sony’s service manual for the 9050, 9030 and 9020 does not say. On this monitor it came with a gray, backlit screen and no button lights, and it stopped when the main board and the SDI board were replaced.
+
+### What fixed it?
+
+Replacing the main board (B) and the SDI board (BHS) as a pair, with the pair from a donor LMD-9050. On those boards it passed ten restarts in a row and two starts from cold, then ran for an hour with video without a fault.
+
+### Which board was at fault?
+
+Not known. The main board (B) and the SDI board (BHS) were changed together, so it is one of those two. The power board (G1) and the external supply were both ruled out first.
+
+### Will boards from an LMD-9030 fit an LMD-9050?
+
+By part number, the power board is shared and the main board is not. Sony’s service manual lists one G1, A-1086-033-A, for the 9050, 9030 and 9020. The B main board differs: A-1085-132 in the 9050, A-1203-971 in the 9030 and A-1163-089 in the 9020.
+
+Board names and part numbers are as listed in Sony’s service manual for the LMD-9050, 9030 and 9020. Both G1 boards photographed here are printed A-1086-033-B. The rest is the owner’s account of the bench work.
+
+---
+
 # Nintendo VS. UniSystem Upright
 
 URL: https://www.orlandu.com/vs-unisystem.html
@@ -3781,7 +3913,7 @@ A series on other collectors’ home arcades. Each story gathers one collection�
 Pinge collects in Sweden, where machines like these are hard to come by. He imported a row of Nintendo cabinets, plays close to two hundred original boards live every week, and once crated up a cabinet for someone he had never met.
 
 Read the newest story →
- (https://www.orlandu.com/saved-games-pinge.html) NewSaved Games
+ (https://www.orlandu.com/saved-games-pinge.html) Saved Games
 
 ### The Arcade That Was Built Twice
 
@@ -3798,7 +3930,14 @@ Read the story →
  (https://www.orlandu.com/saved-games-overtime-arcade.html)
 
 ## Monitors & signal The Sony fleet and how a picture reaches it
- Did You Know?
+ NewRestoration Story
+
+### Gray Screen, Flashing Lamp
+
+One of the LMD-9050s lit its backlight and did nothing else. The external supply was not the cause, and neither was the power board. The main board and SDI board from a donor fixed it, though which of the two had failed is still not known.
+
+Read the story →
+ (https://www.orlandu.com/lmd-9050-repair.html) Did You Know?
 
 ### Why Old Games Look Wrong on a New TV
 
@@ -3823,7 +3962,7 @@ Read the story →
 
 ### How to Connect a Retro Console to a Sony PVM or BVM
 
-A PVM has no SCART socket and no HDMI. The cable, the switcher, the SCART to 4 BNC breakout, sync, termination, audio — and the one box you do not need. Then the whole chain as it is wired here: eight consoles, fifteen Sony monitors, no scaler in the path.
+A PVM has no SCART socket and no HDMI. The cable, the switcher, the SCART to 4 BNC breakout, sync, termination, audio — and the one box you do not need. Then the whole chain as it is wired here: eight consoles, fourteen Sony monitors, no scaler in the path.
 
 Read the story →
  (https://www.orlandu.com/connect-console-to-pvm.html) Field Guide
@@ -3844,7 +3983,7 @@ Read the story →
 
 ### The Best Screen for Retro Games Was Never Sold to Gamers
 
-PVM vs. BVM: what Sony's professional monitors actually were, why RGB changes everything, and which one to buy today — answered from a fleet of fifteen.
+PVM vs. BVM: what Sony's professional monitors actually were, why RGB changes everything, and which one to buy today — answered from a fleet of fourteen.
 
 Read the story →
  (https://www.orlandu.com/pvm-vs-bvm.html) Monograph
@@ -5190,7 +5329,7 @@ TRINITRON FLEET · VOL.1 · AUG 2026 Format Vol. 1 · August 2026 · Orange Coun
 
 # TRINITRONFLEET
 
-Eight models, fifteen units, and one tube that can never be replaced.
+Eight models, fourteen units, and one tube that can never be replaced.
  **The grail**
 
 The BVM-20E1U: the only 20-inch 4:3 Sony ever built at 1000 TVL.
@@ -5199,14 +5338,14 @@ The BVM-20E1U: the only 20-inch 4:3 Sony ever built at 1000 TVL.
 Twenty-nine inches of Super Trinitron, and 115 pounds of it.
  **Confidence wall**
 
-Five LMD-9030s and four LMD-9050s, behaving as one instrument.
- Eight models · Fifteen units · Compiled August 2026 · Not for resale
+Five LMD-9030s and three LMD-9050s, behaving as one instrument.
+ Eight models · Fourteen units · Compiled August 2026 · Not for resale
 
 ## In this issue
-** 01 PVM-2950Q*29" production* p.402 PVM-20L5*20" multiformat* p.603 BVM-20E1U*20" 1000 TVL flagship* p.8— Battle of the twenties*PVM-20L5 vs BVM-20E1U · head to head* p.1004 BVM-A14F5U*14" master grade* p.1205 The Confidence Wall*LMD support fleet · four models, eleven units* p.14— Ask the bay*Letters · and how to speak broadcast* p.16 8Models15Units4CRT4LCD1000Peak TVL28Spec lines
+** 01 PVM-2950Q*29" production* p.402 PVM-20L5*20" multiformat* p.603 BVM-20E1U*20" 1000 TVL flagship* p.8— Battle of the twenties*PVM-20L5 vs BVM-20E1U · head to head* p.1004 BVM-A14F5U*14" master grade* p.1205 The Confidence Wall*LMD support fleet · four models, ten units* p.14— Ask the bay*Letters · and how to speak broadcast* p.16 8Models14Units4CRT4LCD1000Peak TVL28Spec lines
 
 ### Fleet by the numbers
- 395*lb*Fleet weightAll fifteen units on one impossible shelf≈1020*W*Everything litEvery screen in the building at once1150*sq in*Total glassViewable area across the whole fleet17*yrs*Engineering spanFrom the 1994 cube to the 2011 panels
+ 388*lb*Fleet weightAll fourteen units on one impossible shelf≈990*W*Everything litEvery screen in the building at once1120*sq in*Total glassViewable area across the whole fleet17*yrs*Engineering spanFrom the 1994 cube to the 2011 panels
 
 ### Three decades of glass
  1968 1980 1990 2000 2010 PVM-2950Q PVM-20L5 BVM-20E1U BVM-A14F5U LMD 90-series Dashed line: Trinitron debuts, 1968 · Bars from each model's production era Trinitron Fleet · Vol.1 · Aug 2026 Trinitron CRT Page 4 01 / 05
@@ -5296,19 +5435,19 @@ And this one is nearly there. Two of the three option slots are filled: HD-SDI, 
  Resolution800 TVLSize (viewable)14" (13" viewable)Horizontal sync range15–45 kHzGrade / seriesBVM-A broadcast, final CRT generationOption slots3 (68X clone + 62HS installed; one open)Current draw≈1.0–1.5 A @ 120 V est. (110–175 W class; A-series spec unverified)Weight (approx)57 lb (26 kg, Sony spec)Production era2006–c.2009 Picture**9Rarity**8Versatility**9Livability**8 THE FINALE, PERFECTED. Full specification — all 28 lines DisplayTechnologyHR Trinitron CRTSize (viewable)14" (13" viewable)Grade / seriesBVM-A broadcast, final CRT generationNative aspect4:3 (16:9 switch)Resolution800 TVLTube / panel detail0.25 mm-class AG pitchPhosphors / color scienceSMPTE-C (U spec; EBU on A14F5M)Color temperatureD65 + user, BKM-14L auto probe, digital uniformityFormats & syncSupported formats240p, 480i/p, 576i/p, 720p, 1080i, 1080/24PsFHorizontal sync range15–45 kHzHD capableYes240p handlingNative scanInputs & modularityCompositeVia option boardsY/C (S-Video)Via BKM-61D (slot open)Analog RGB / componentVia BKM-68X (clone installed)SD-SDIVia BKM-61D (slot open)HD-SDI / 3GVia BKM-62HS (installed)HDMI—Option slots3 (68X clone + 62HS installed; one open)Control, power, physicalControl systemBuilt-in panel; Ethernet remote; Memory Stick setup save; RS-485 (32 monitors)PowerAC onlyCurrent draw≈1.0–1.5 A @ 120 V est. (110–175 W class; A-series spec unverified)Rack / mounting19" EIA rack via MB kitWeight (approx)57 lb (26 kg, Sony spec)Production era2006–c.2009MarketDesirabilityVery high — last-generation 14" multiformat BVMNotable quirksBeam landing correction + digital uniformity; setup portable via Memory StickRole in the fleetSD+HD reference; AMS-100 stack Trinitron Fleet · Vol.1 · Aug 2026 LMD support fleet Page 14 05 / 05
 
 ## The Confidence Wall
- LMD support fleet · four models, eleven units
+ LMD support fleet · four models, ten units
 
 [Photo: The Confidence Wall]
 
 *LMD-9030 — the 8.4″ chassis family*
 
-Behind the tubes stands mission control. Four LMD models, eleven units, one job: keep every signal honest before it touches the glass that matters. Five 9030s form the wall, four 9050s extend it into HD, a 9020 holds the analog corner, and a lone 940W speaks every modern format down to HDMI.
+Behind the tubes stands mission control. Four LMD models, ten units, one job: keep every signal honest before it touches the glass that matters. Five 9030s form the wall, three 9050s extend it into HD, a 9020 holds the analog corner, and a lone 940W speaks every modern format down to HDMI.
 
-Flip the wall on and the appeal is immediate — identical faces lighting in sequence, one instrument with eleven eyes. The 8.4-inch family shares a chassis, a menu system and a single manual, so the whole array behaves like one machine with three signal grades. Run all eleven at once and the wall draws about 300 watts, less than the two 20-inch tubes draw together.
-Eleven screens, one job: keep the signal honest before it reaches a tube.
+Flip the wall on and the appeal is immediate — identical faces lighting in sequence, one instrument with ten eyes. The 8.4-inch family shares a chassis, a menu system and a single manual, so the whole array behaves like one machine with three signal grades. Run all ten at once and the wall draws about 270 watts, less than the two 20-inch tubes draw together.
+Ten screens, one job: keep the signal honest before it reaches a tube.
 
 The 940W is the future-proofing move: ChromaTRU color in 10-bit, one BNC that auto-detects everything from SD through 3G, HDMI for anything made this decade, waveform and audio meters built in, and a tally lamp up top — a broadcast truck condensed into four and a half pounds. In a collection built around glass, this is the crew that keeps the show running.
- ModelsLMD-940W · 9020 · 9030 ×5 · 9050 ×4Panels8.4″ VGA/XGA · 9″ wide WVGASignal reachAnalog SD → SD-SDI → HD-SDI → 3G + HDMIPower per unit25–30 W · AC / DC / batteryWeight per unit4.4–7.1 lbRack formatHalf-rack, two side by sideManualsOne covers the 8.4″ familyRoleConfidence wall · modern-source bridge Picture**6Rarity**4Versatility**9Livability**10 THE CREW. The four models, side by side LMD-940W — 9" wide 3G LCDResolution800×480 WVGASD-SDIStandard (shared BNC)HD-SDI / 3G3G-SDI standard, auto-detectHDMIYesWeight (approx)~4.4 lbRole in the fleetModern-source bridge (HDMI/3G)LMD-9020 — 8.4" LCDResolution640×480 VGASD-SDI—HD-SDI / 3G—HDMI—Weight (approx)~6.6 lbRole in the fleetUtility/rack fill, analog confidenceLMD-9030 — 8.4" LCD + SDIResolution640×480 VGASD-SDIStandard, in/outHD-SDI / 3G—HDMI—Weight (approx)~6.8 lbRole in the fleetSD-SDI confidence wall (5 units)LMD-9050 — 8.4" LCD + HD-SDIResolution1024×768 XGASD-SDIStandardHD-SDI / 3GHD-SDI standardHDMI—Weight (approx)~7.1 lbRole in the fleetHD-SDI confidence monitors (4 units) Trinitron Fleet · Vol.1 · Aug 2026 Departments Page 16
+ ModelsLMD-940W · 9020 · 9030 ×5 · 9050 ×3Panels8.4″ VGA/XGA · 9″ wide WVGASignal reachAnalog SD → SD-SDI → HD-SDI → 3G + HDMIPower per unit25–30 W · AC / DC / batteryWeight per unit4.4–7.1 lbRack formatHalf-rack, two side by sideManualsOne covers the 8.4″ familyRoleConfidence wall · modern-source bridge Picture**6Rarity**4Versatility**9Livability**10 THE CREW. The four models, side by side LMD-940W — 9" wide 3G LCDResolution800×480 WVGASD-SDIStandard (shared BNC)HD-SDI / 3G3G-SDI standard, auto-detectHDMIYesWeight (approx)~4.4 lbRole in the fleetModern-source bridge (HDMI/3G)LMD-9020 — 8.4" LCDResolution640×480 VGASD-SDI—HD-SDI / 3G—HDMI—Weight (approx)~6.6 lbRole in the fleetUtility/rack fill, analog confidenceLMD-9030 — 8.4" LCD + SDIResolution640×480 VGASD-SDIStandard, in/outHD-SDI / 3G—HDMI—Weight (approx)~6.8 lbRole in the fleetSD-SDI confidence wall (5 units)LMD-9050 — 8.4" LCD + HD-SDIResolution1024×768 XGASD-SDIStandardHD-SDI / 3GHD-SDI standardHDMI—Weight (approx)~7.1 lbRole in the fleetHD-SDI confidence monitors (3 units) Trinitron Fleet · Vol.1 · Aug 2026 Departments Page 16
 
 ## Ask the bay
 ** “Why does 240p look sharper than 480i on the same monitor? Shouldn’t more lines win?” — Counting Lines in Louisville **The bay says**240p paints the same lines every pass, so each scanline sits still, fully lit, with black gaps that read as definition. 480i alternates half-frames sixty times a second — more information, but shimmering between two combs. Progressive stability beats interlaced quantity, which is why the sharpest thing a grail does is stand still. “What does TVL actually measure? Is 1000 TVL like 1000p?” — Static in Sacramento **The bay says**Not pixels — discernment. TVL counts how many alternating vertical lines the tube can keep separate across a width equal to the picture height. It is a measure of the glass and the grille, not the signal: feed two monitors the same 240p and the higher-TVL tube simply draws it with a finer pen. “Is composite video really that bad? It was good enough for my childhood.” — Yellow Cable Guy, Yuma **The bay says**Composite crams brightness and color down one wire and asks the monitor to untangle them — that shimmer on fine patterns is the untangling failing politely. S-Video separates the two; RGB never mixes anything at all. Your childhood was fine. Your childhood on RGB would have been a religious experience. “My PVM makes a loud THUNK when it powers on. Should I be worried?” — First-Time Tuber, Tucson **The bay says**That is the degauss coil firing — a deliberate magnetic pulse that wipes the shadow mask clean of stray fields so the colors land pure. It is not a fault; it is the monitor clearing its throat. Worry on the day it stops.
@@ -5335,7 +5474,7 @@ The full 28-line comparison table is omitted from the printed issue to keep it t
  Set in Orbitron and Rajdhani · Compiled August 2026 · An Orange County production · Best viewed at 15 kHz
 
 ##
-** 01 / 08 PVM-2950Q 29" production crtDisplayTechnologySuper Trinitron CRTSize (viewable)29" (27" viewable)Grade / seriesPVM productionNative aspect4:3 (16:9 mode)Resolution600 TVLTube / panel detailAG pitch 0.7–0.85 mm, 110° deflectionPhosphors / color scienceStandard P22Color temperature3200K / 6500K / 9300KFormats & syncSupported formatsNTSC / PAL / SECAM / NTSC 4.43, auto-selectHorizontal sync range15 kHz onlyHD capableNo240p handlingNative scan, soft scanlines at 600 TVLInputs & modularityComposite2× with loop-throughY/C (S-Video)YesAnalog RGB / componentRGB (BNC)SD-SDI—HD-SDI / 3G—HDMI—Option slotsNone — fixed inputsControl, power, physicalControl systemFront panel + OSD; full digital geometry/convergence in service menuPowerAC onlyCurrent draw3.7 A max @ 100–120 V (165 W typ ≈ 1.4 A)Rack / mountingDesktop cube, stackableWeight (approx)115 lb (52 kg, Sony spec)Production era1994–c.2000MarketDesirabilityVery high — largest common PVM, "the cube," freight is the barrierNotable quirksCorner bracket screws back out into the cube chassis; all-digital convergence is best-in-PVM-classRole in the fleetBig-screen 240p/consumer-era display 02 / 08 PVM-20L5 20" multiformat crtDisplayTechnologyHR Trinitron CRTSize (viewable)20" (19" viewable)Grade / seriesPVM production (top of line)Native aspect4:3 (16:9 switch)Resolution800 TVLTube / panel detailFine-pitch HR tube (shared flyback with 14L5 / BVM-D14H5)Phosphors / color scienceSMPTE-CColor temperature6500K / 9300K / user 3200–10000KFormats & syncSupported formats240p, 480i/p, 576i/p, 1035i, 1080i, 720pHorizontal sync range15–45 kHz class multiscanHD capableYes (analog + optional digital)240p handlingNative scan, pronounced scanlinesInputs & modularityComposite2× with loop-throughY/C (S-Video)Yes, loop-throughAnalog RGB / component1× RGB/component switchable, loop-throughSD-SDIOptional (BKM-120D)HD-SDI / 3GOptional (BKM-142HD)HDMI—Option slots1 — BKM-129X installed (also takes BKM-120D / 142HD / 150CP / 155DV)Control, power, physicalControl systemFront panel + OSD; parallel remotePowerAC onlyCurrent draw≈1.5 A @ 120 V (180 W per Sony catalog)Rack / mountingOptional rack mountWeight (approx)68 lb (31 kg, Sony spec)Production era2002–c.2007MarketDesirabilityVery high — often called the king of PVMs; multiformat + 20"Notable quirksEarly-serial D2 boards have 15 kHz H-linearity defectRole in the fleetAMS-100 stack; multiformat bridge SD→HD 03 / 08 BVM-20E1U 20" 1000 TVL flagship crtDisplayTechnologyHR Trinitron CRT (E-grade tube)Size (viewable)20" (19" viewable)Grade / seriesBVM broadcast, E/F series — highest-resolution gradeNative aspect4:3 (16:9 switch)Resolution1000 TVL — highest 4:3 Sony ever made at 20"Tube / panel detailM49LCB22X tube, ~0.25 mm AG pitch (finer than 20F1U's tube)Phosphors / color scienceSMPTE-C (U spec)Color temperatureD65 + user, auto white balance via probeFormats & syncSupported formats240p, 480i, 576i only — strictly SD by designHorizontal sync range15 kHz onlyHD capableNo — never; no HD path exists240p handlingNative scan — the definitive large-format 240p display; razor scanline definition at 1000 TVLInputs & modularityCompositeVia E/F BKM decoder boards — owned BKM-21D covers itY/C (S-Video)Via BKM-24N (owned, on the shelf) or BKM-27TAnalog RGB / component1 fixed RGB/component + slots (fixed input block with loop-through)SD-SDIOptional (BKM-20D/21D — both owned)HD-SDI / 3G—HDMI—Option slots4 + fixed RGB input — full E/F 8-card familyControl, power, physicalControl systemNo controls on the chassis; BKM-10R Monitor Control Unit over D-sub 9; IC memory card; RS-485 loopPowerAC onlyCurrent draw200 W max ≈ 1.7 A @ 120 V (per rear label, AC 100–120 V)Rack / mounting19" EIA rack via MB kit (20" size — not shared with 14" kits)Weight (approx)82 lb (37 kg, Sony spec)Production era1996–c.2001 (E/F generation; low-volume E-tube)MarketDesirabilityGrail tier — only 20" 4:3 1000 TVL Sony ever built; extremely infrequent listingsNotable quirksStrictly SD forever; M49LCB22X tube irreplaceable — protect the glass above all elseRole in the fleetFlagship SD reference — maximum-resolution 240p/RGB display; sole E/F-series chassis; full eight-card adaptor family compatible 04 / 08 BVM-A14F5U 14" master grade crtDisplayTechnologyHR Trinitron CRTSize (viewable)14" (13" viewable)Grade / seriesBVM-A broadcast, final CRT generationNative aspect4:3 (16:9 switch)Resolution800 TVLTube / panel detail0.25 mm-class AG pitchPhosphors / color scienceSMPTE-C (U spec; EBU on A14F5M)Color temperatureD65 + user, BKM-14L auto probe, digital uniformityFormats & syncSupported formats240p, 480i/p, 576i/p, 720p, 1080i, 1080/24PsFHorizontal sync range15–45 kHzHD capableYes240p handlingNative scanInputs & modularityCompositeVia option boardsY/C (S-Video)Via BKM-61D (slot open)Analog RGB / componentVia BKM-68X (clone installed)SD-SDIVia BKM-61D (slot open)HD-SDI / 3GVia BKM-62HS (installed)HDMI—Option slots3 (68X clone + 62HS installed; one open)Control, power, physicalControl systemBuilt-in panel; Ethernet remote; Memory Stick setup save; RS-485 (32 monitors)PowerAC onlyCurrent draw≈1.0–1.5 A @ 120 V est. (110–175 W class; A-series spec unverified)Rack / mounting19" EIA rack via MB kitWeight (approx)57 lb (26 kg, Sony spec)Production era2006–c.2009MarketDesirabilityVery high — last-generation 14" multiformat BVMNotable quirksBeam landing correction + digital uniformity; setup portable via Memory StickRole in the fleetSD+HD reference; AMS-100 stack 05 / 08 LMD-940W 9" wide 3G LCD lcdDisplayTechnologyTFT LCD (super-wide aperture)Size (viewable)9" widescreenGrade / seriesLMD high gradeNative aspect16:9-class WVGAResolution800×480 WVGATube / panel detailAR-coated, removable protection panelPhosphors / color scienceChromaTRU (SMPTE/EBU/ITU emulation), 10-bit processingColor temperature9300K / 6500K / userFormats & syncSupported formatsNearly all SD/HD incl. 1080/50p-60p via 3GHorizontal sync rangeFixed-pixel, native scan modeHD capableYes (3G/HD-SDI, HDMI)240p handlingMotion-adaptive I/P conversionInputs & modularityCompositeYes, in/outY/C (S-Video)NoAnalog RGB / componentNo analog componentSD-SDIStandard (shared BNC)HD-SDI / 3G3G-SDI standard, auto-detectHDMIYesOption slotsNone — all standardControl, power, physicalControl systemFront panel; Ethernet + parallel remote; tally lamp; built-in WFM/audio meterPowerAC 100V / DC 12V / battery adapterCurrent draw≈0.25 A AC (27 W max); ~2.3 A at DC 12 VRack / mounting4U half-rack, MB-531 tilt bracket; 1/4" + 3/8" camera threadsWeight (approx)~4.4 lbProduction era~2011–2010sMarketDesirabilityModerate — 3G + HDMI keeps it in working useNotable quirksSD/HD/3G share one auto-detecting BNC; camera-focus aperture assistRole in the fleetModern-source bridge (HDMI/3G) 06 / 08 LMD-9020 8.4" LCD lcdDisplayTechnologyTFT LCDSize (viewable)8.4"Grade / seriesLMD field/utilityNative aspect4:3 (16:9 letterbox)Resolution640×480 VGATube / panel detailAR-coated protective panelPhosphors / color scienceFactory LCD calibrationColor temperatureHigh / low / userFormats & syncSupported formatsSD analog: 480i/576i, 480p/576p componentHorizontal sync rangeFixed-pixel scalerHD capableNo (SD only)240p handlingScaled/deinterlacedInputs & modularityCompositeYesY/C (S-Video)YesAnalog RGB / componentComponent + RGB (525/625)SD-SDI—HD-SDI / 3G—HDMI—Option slotsNoneControl, power, physicalControl systemFront panel; parallel remotePowerAC / DC / battery adapterCurrent draw≈0.25 A AC est. (~25 W class); ~2 A at DC 12 VRack / mountingHalf-rack, two side-by-sideWeight (approx)~6.6 lbProduction era~2005–2011MarketDesirabilityLow — utility LCDNotable quirksNo SDI at all — verify before deploying in a digital chainRole in the fleetUtility/rack fill, analog confidence 07 / 08 LMD-9030 8.4" LCD + SDI lcdDisplayTechnologyTFT LCDSize (viewable)8.4"Grade / seriesLMD field/utilityNative aspect4:3 (16:9 letterbox)Resolution640×480 VGATube / panel detailAR-coated protective panelPhosphors / color scienceFactory LCD calibrationColor temperatureHigh / low / userFormats & syncSupported formatsSD as 9020 + SD-SDI 480i/576i; HD over analog componentHorizontal sync rangeFixed-pixel scalerHD capableYes (analog component)240p handlingScaled/deinterlacedInputs & modularityCompositeYesY/C (S-Video)YesAnalog RGB / componentComponent + RGB (525/625)SD-SDIStandard, in/outHD-SDI / 3G—HDMI—Option slotsNoneControl, power, physicalControl systemFront panel; parallel remotePowerAC / DC / battery adapterCurrent draw≈0.25 A AC est. (~25 W class); ~2 A at DC 12 VRack / mountingHalf-rack, two side-by-sideWeight (approx)~6.8 lbProduction era~2005–2011MarketDesirabilityLow-moderate — SDI adds field valueNotable quirksSD-SDI only; will not lock to HD feedsRole in the fleetSD-SDI confidence wall (5 units) 08 / 08 LMD-9050 8.4" LCD + HD-SDI lcdDisplayTechnologyTFT LCDSize (viewable)8.4"Grade / seriesLMD field/utilityNative aspect4:3 (16:9 letterbox)Resolution1024×768 XGATube / panel detailAR-coated protective panelPhosphors / color scienceFactory LCD calibrationColor temperatureHigh / low / userFormats & syncSupported formatsSD + HD via HD-SDI (720p, 1080i, PsF)Horizontal sync rangeFixed-pixel scalerHD capableYes (HD-SDI)240p handlingScaled/deinterlacedInputs & modularityCompositeYesY/C (S-Video)YesAnalog RGB / componentComponent + RGB (525/625)SD-SDIStandardHD-SDI / 3GHD-SDI standardHDMI—Option slotsNoneControl, power, physicalControl systemFront panel; parallel remotePowerAC / DC / battery adapterCurrent draw≈0.3 A AC est. (~30 W class); ~2.5 A at DC 12 VRack / mountingHalf-rack, two side-by-sideWeight (approx)~7.1 lbProduction era~2005–2011MarketDesirabilityModerate — cheapest small Sony HD-SDI confidence monitorNotable quirksSame chassis family as 9020/9030 — manual covers all threeRole in the fleetHD-SDI confidence monitors (4 units)
+** 01 / 08 PVM-2950Q 29" production crtDisplayTechnologySuper Trinitron CRTSize (viewable)29" (27" viewable)Grade / seriesPVM productionNative aspect4:3 (16:9 mode)Resolution600 TVLTube / panel detailAG pitch 0.7–0.85 mm, 110° deflectionPhosphors / color scienceStandard P22Color temperature3200K / 6500K / 9300KFormats & syncSupported formatsNTSC / PAL / SECAM / NTSC 4.43, auto-selectHorizontal sync range15 kHz onlyHD capableNo240p handlingNative scan, soft scanlines at 600 TVLInputs & modularityComposite2× with loop-throughY/C (S-Video)YesAnalog RGB / componentRGB (BNC)SD-SDI—HD-SDI / 3G—HDMI—Option slotsNone — fixed inputsControl, power, physicalControl systemFront panel + OSD; full digital geometry/convergence in service menuPowerAC onlyCurrent draw3.7 A max @ 100–120 V (165 W typ ≈ 1.4 A)Rack / mountingDesktop cube, stackableWeight (approx)115 lb (52 kg, Sony spec)Production era1994–c.2000MarketDesirabilityVery high — largest common PVM, "the cube," freight is the barrierNotable quirksCorner bracket screws back out into the cube chassis; all-digital convergence is best-in-PVM-classRole in the fleetBig-screen 240p/consumer-era display 02 / 08 PVM-20L5 20" multiformat crtDisplayTechnologyHR Trinitron CRTSize (viewable)20" (19" viewable)Grade / seriesPVM production (top of line)Native aspect4:3 (16:9 switch)Resolution800 TVLTube / panel detailFine-pitch HR tube (shared flyback with 14L5 / BVM-D14H5)Phosphors / color scienceSMPTE-CColor temperature6500K / 9300K / user 3200–10000KFormats & syncSupported formats240p, 480i/p, 576i/p, 1035i, 1080i, 720pHorizontal sync range15–45 kHz class multiscanHD capableYes (analog + optional digital)240p handlingNative scan, pronounced scanlinesInputs & modularityComposite2× with loop-throughY/C (S-Video)Yes, loop-throughAnalog RGB / component1× RGB/component switchable, loop-throughSD-SDIOptional (BKM-120D)HD-SDI / 3GOptional (BKM-142HD)HDMI—Option slots1 — BKM-129X installed (also takes BKM-120D / 142HD / 150CP / 155DV)Control, power, physicalControl systemFront panel + OSD; parallel remotePowerAC onlyCurrent draw≈1.5 A @ 120 V (180 W per Sony catalog)Rack / mountingOptional rack mountWeight (approx)68 lb (31 kg, Sony spec)Production era2002–c.2007MarketDesirabilityVery high — often called the king of PVMs; multiformat + 20"Notable quirksEarly-serial D2 boards have 15 kHz H-linearity defectRole in the fleetAMS-100 stack; multiformat bridge SD→HD 03 / 08 BVM-20E1U 20" 1000 TVL flagship crtDisplayTechnologyHR Trinitron CRT (E-grade tube)Size (viewable)20" (19" viewable)Grade / seriesBVM broadcast, E/F series — highest-resolution gradeNative aspect4:3 (16:9 switch)Resolution1000 TVL — highest 4:3 Sony ever made at 20"Tube / panel detailM49LCB22X tube, ~0.25 mm AG pitch (finer than 20F1U's tube)Phosphors / color scienceSMPTE-C (U spec)Color temperatureD65 + user, auto white balance via probeFormats & syncSupported formats240p, 480i, 576i only — strictly SD by designHorizontal sync range15 kHz onlyHD capableNo — never; no HD path exists240p handlingNative scan — the definitive large-format 240p display; razor scanline definition at 1000 TVLInputs & modularityCompositeVia E/F BKM decoder boards — owned BKM-21D covers itY/C (S-Video)Via BKM-24N (owned, on the shelf) or BKM-27TAnalog RGB / component1 fixed RGB/component + slots (fixed input block with loop-through)SD-SDIOptional (BKM-20D/21D — both owned)HD-SDI / 3G—HDMI—Option slots4 + fixed RGB input — full E/F 8-card familyControl, power, physicalControl systemNo controls on the chassis; BKM-10R Monitor Control Unit over D-sub 9; IC memory card; RS-485 loopPowerAC onlyCurrent draw200 W max ≈ 1.7 A @ 120 V (per rear label, AC 100–120 V)Rack / mounting19" EIA rack via MB kit (20" size — not shared with 14" kits)Weight (approx)82 lb (37 kg, Sony spec)Production era1996–c.2001 (E/F generation; low-volume E-tube)MarketDesirabilityGrail tier — only 20" 4:3 1000 TVL Sony ever built; extremely infrequent listingsNotable quirksStrictly SD forever; M49LCB22X tube irreplaceable — protect the glass above all elseRole in the fleetFlagship SD reference — maximum-resolution 240p/RGB display; sole E/F-series chassis; full eight-card adaptor family compatible 04 / 08 BVM-A14F5U 14" master grade crtDisplayTechnologyHR Trinitron CRTSize (viewable)14" (13" viewable)Grade / seriesBVM-A broadcast, final CRT generationNative aspect4:3 (16:9 switch)Resolution800 TVLTube / panel detail0.25 mm-class AG pitchPhosphors / color scienceSMPTE-C (U spec; EBU on A14F5M)Color temperatureD65 + user, BKM-14L auto probe, digital uniformityFormats & syncSupported formats240p, 480i/p, 576i/p, 720p, 1080i, 1080/24PsFHorizontal sync range15–45 kHzHD capableYes240p handlingNative scanInputs & modularityCompositeVia option boardsY/C (S-Video)Via BKM-61D (slot open)Analog RGB / componentVia BKM-68X (clone installed)SD-SDIVia BKM-61D (slot open)HD-SDI / 3GVia BKM-62HS (installed)HDMI—Option slots3 (68X clone + 62HS installed; one open)Control, power, physicalControl systemBuilt-in panel; Ethernet remote; Memory Stick setup save; RS-485 (32 monitors)PowerAC onlyCurrent draw≈1.0–1.5 A @ 120 V est. (110–175 W class; A-series spec unverified)Rack / mounting19" EIA rack via MB kitWeight (approx)57 lb (26 kg, Sony spec)Production era2006–c.2009MarketDesirabilityVery high — last-generation 14" multiformat BVMNotable quirksBeam landing correction + digital uniformity; setup portable via Memory StickRole in the fleetSD+HD reference; AMS-100 stack 05 / 08 LMD-940W 9" wide 3G LCD lcdDisplayTechnologyTFT LCD (super-wide aperture)Size (viewable)9" widescreenGrade / seriesLMD high gradeNative aspect16:9-class WVGAResolution800×480 WVGATube / panel detailAR-coated, removable protection panelPhosphors / color scienceChromaTRU (SMPTE/EBU/ITU emulation), 10-bit processingColor temperature9300K / 6500K / userFormats & syncSupported formatsNearly all SD/HD incl. 1080/50p-60p via 3GHorizontal sync rangeFixed-pixel, native scan modeHD capableYes (3G/HD-SDI, HDMI)240p handlingMotion-adaptive I/P conversionInputs & modularityCompositeYes, in/outY/C (S-Video)NoAnalog RGB / componentNo analog componentSD-SDIStandard (shared BNC)HD-SDI / 3G3G-SDI standard, auto-detectHDMIYesOption slotsNone — all standardControl, power, physicalControl systemFront panel; Ethernet + parallel remote; tally lamp; built-in WFM/audio meterPowerAC 100V / DC 12V / battery adapterCurrent draw≈0.25 A AC (27 W max); ~2.3 A at DC 12 VRack / mounting4U half-rack, MB-531 tilt bracket; 1/4" + 3/8" camera threadsWeight (approx)~4.4 lbProduction era~2011–2010sMarketDesirabilityModerate — 3G + HDMI keeps it in working useNotable quirksSD/HD/3G share one auto-detecting BNC; camera-focus aperture assistRole in the fleetModern-source bridge (HDMI/3G) 06 / 08 LMD-9020 8.4" LCD lcdDisplayTechnologyTFT LCDSize (viewable)8.4"Grade / seriesLMD field/utilityNative aspect4:3 (16:9 letterbox)Resolution640×480 VGATube / panel detailAR-coated protective panelPhosphors / color scienceFactory LCD calibrationColor temperatureHigh / low / userFormats & syncSupported formatsSD analog: 480i/576i, 480p/576p componentHorizontal sync rangeFixed-pixel scalerHD capableNo (SD only)240p handlingScaled/deinterlacedInputs & modularityCompositeYesY/C (S-Video)YesAnalog RGB / componentComponent + RGB (525/625)SD-SDI—HD-SDI / 3G—HDMI—Option slotsNoneControl, power, physicalControl systemFront panel; parallel remotePowerAC / DC / battery adapterCurrent draw≈0.25 A AC est. (~25 W class); ~2 A at DC 12 VRack / mountingHalf-rack, two side-by-sideWeight (approx)~6.6 lbProduction era~2005–2011MarketDesirabilityLow — utility LCDNotable quirksNo SDI at all — verify before deploying in a digital chainRole in the fleetUtility/rack fill, analog confidence 07 / 08 LMD-9030 8.4" LCD + SDI lcdDisplayTechnologyTFT LCDSize (viewable)8.4"Grade / seriesLMD field/utilityNative aspect4:3 (16:9 letterbox)Resolution640×480 VGATube / panel detailAR-coated protective panelPhosphors / color scienceFactory LCD calibrationColor temperatureHigh / low / userFormats & syncSupported formatsSD as 9020 + SD-SDI 480i/576i; HD over analog componentHorizontal sync rangeFixed-pixel scalerHD capableYes (analog component)240p handlingScaled/deinterlacedInputs & modularityCompositeYesY/C (S-Video)YesAnalog RGB / componentComponent + RGB (525/625)SD-SDIStandard, in/outHD-SDI / 3G—HDMI—Option slotsNoneControl, power, physicalControl systemFront panel; parallel remotePowerAC / DC / battery adapterCurrent draw≈0.25 A AC est. (~25 W class); ~2 A at DC 12 VRack / mountingHalf-rack, two side-by-sideWeight (approx)~6.8 lbProduction era~2005–2011MarketDesirabilityLow-moderate — SDI adds field valueNotable quirksSD-SDI only; will not lock to HD feedsRole in the fleetSD-SDI confidence wall (5 units) 08 / 08 LMD-9050 8.4" LCD + HD-SDI lcdDisplayTechnologyTFT LCDSize (viewable)8.4"Grade / seriesLMD field/utilityNative aspect4:3 (16:9 letterbox)Resolution1024×768 XGATube / panel detailAR-coated protective panelPhosphors / color scienceFactory LCD calibrationColor temperatureHigh / low / userFormats & syncSupported formatsSD + HD via HD-SDI (720p, 1080i, PsF)Horizontal sync rangeFixed-pixel scalerHD capableYes (HD-SDI)240p handlingScaled/deinterlacedInputs & modularityCompositeYesY/C (S-Video)YesAnalog RGB / componentComponent + RGB (525/625)SD-SDIStandardHD-SDI / 3GHD-SDI standardHDMI—Option slotsNoneControl, power, physicalControl systemFront panel; parallel remotePowerAC / DC / battery adapterCurrent draw≈0.3 A AC est. (~30 W class); ~2.5 A at DC 12 VRack / mountingHalf-rack, two side-by-sideWeight (approx)~7.1 lbProduction era~2005–2011MarketDesirabilityModerate — cheapest small Sony HD-SDI confidence monitorNotable quirksSame chassis family as 9020/9030 — manual covers all threeRole in the fleetHD-SDI confidence monitors (3 units)
 
 | | PVM-2950Q29" production | PVM-20L520" multiformat | BVM-20E1U20" 1000 TVL flagship | BVM-A14F5U14" master grade | LMD-940W9" wide 3G LCD | LMD-90208.4" LCD | LMD-90308.4" LCD + SDI | LMD-90508.4" LCD + HD-SDI |
 |---|---|---|---|---|---|---|---|---|
@@ -5371,7 +5510,7 @@ The full 28-line comparison table is omitted from the printed issue to keep it t
 | Market | | | | | | | | |
 | Desirability | Very high — largest common PVM, "the cube," freight is the barrier | Very high — often called the king of PVMs; multiformat + 20" | Grail tier — only 20" 4:3 1000 TVL Sony ever built; extremely infrequent listings | Very high — last-generation 14" multiformat BVM | Moderate — 3G + HDMI keeps it in working use | Low — utility LCD | Low-moderate — SDI adds field value | Moderate — cheapest small Sony HD-SDI confidence monitor |
 | Notable quirks | Corner bracket screws back out into the cube chassis; all-digital convergence is best-in-PVM-class | Early-serial D2 boards have 15 kHz H-linearity defect | Strictly SD forever; M49LCB22X tube irreplaceable — protect the glass above all else | Beam landing correction + digital uniformity; setup portable via Memory Stick | SD/HD/3G share one auto-detecting BNC; camera-focus aperture assist | No SDI at all — verify before deploying in a digital chain | SD-SDI only; will not lock to HD feeds | Same chassis family as 9020/9030 — manual covers all three |
-| Role in the fleet | Big-screen 240p/consumer-era display | AMS-100 stack; multiformat bridge SD→HD | Flagship SD reference — maximum-resolution 240p/RGB display; sole E/F-series chassis; full eight-card adaptor family compatible | SD+HD reference; AMS-100 stack | Modern-source bridge (HDMI/3G) | Utility/rack fill, analog confidence | SD-SDI confidence wall (5 units) | HD-SDI confidence monitors (4 units) |
+| Role in the fleet | Big-screen 240p/consumer-era display | AMS-100 stack; multiformat bridge SD→HD | Flagship SD reference — maximum-resolution 240p/RGB display; sole E/F-series chassis; full eight-card adaptor family compatible | SD+HD reference; AMS-100 stack | Modern-source bridge (HDMI/3G) | Utility/rack fill, analog confidence | SD-SDI confidence wall (5 units) | HD-SDI confidence monitors (3 units) |
 
 ---
 
@@ -5514,7 +5653,7 @@ A PVM has no SCART socket, no HDMI, and no interest in making this easy. Here is
 
 [Photo: Two Sony professional monitors side by side running Paper Mario and Super Mario World]
 
-Every article about professional monitors, this site's included, spends its time on why. This one is the how, written from a setup that runs eight consoles into fifteen Sony monitors with no scaler anywhere in the path. Nothing in it is exotic. The whole trick is four cables and one switch.
+Every article about professional monitors, this site's included, spends its time on why. This one is the how, written from a setup that runs eight consoles into fourteen Sony monitors with no scaler anywhere in the path. Nothing in it is exotic. The whole trick is four cables and one switch.
 
 ## 1. Start with RGB out of the console
 
@@ -5662,7 +5801,7 @@ The BVM was something else entirely: Sony's reference grade, the monitors broadc
 | Weight | PVM-20L5 68 lb; PVM-2950Q 115 lb | BVM-20E1U 82 lb; BVM-A14F5U 57 lb |
 | For a game collector | The right answer for most — the picture gap to a BVM is small | The sharpest 240p ever rendered (the 20E1U), or reference work |
 
-The fleet here — fifteen units across eight models, documented in Trinitron Fleet, Vol. 1 (https://www.orlandu.com/trinitron-fleet-vol1.html) — grew out of a single purchase more than a decade ago: a 13-inch PVM-1354Q. One good monitor is a slippery slope; that first PVM has since moved on, the way first monitors do, but it opened the door to everything on the Monitor Fleet page (https://www.orlandu.com/monitors.html).
+The fleet here — fourteen units across eight models, documented in Trinitron Fleet, Vol. 1 (https://www.orlandu.com/trinitron-fleet-vol1.html) — grew out of a single purchase more than a decade ago: a 13-inch PVM-1354Q. One good monitor is a slippery slope; that first PVM has since moved on, the way first monitors do, but it opened the door to everything on the Monitor Fleet page (https://www.orlandu.com/monitors.html).
 
 One good monitor is a slippery slope.
 
@@ -8134,6 +8273,11 @@ Everything here gets worked on, not just displayed. What is on the bench now, an
 The primary E/F-series broadcast monitor has four option slots and three of them are open. A BKM-21D decoder is fitted, and a BKM-24N and a BKM-20D are on the shelf ready to go in. Five cards are still out there: the BKM-22X, 25P, 26M, 27T and 28X. The wanted list (https://www.orlandu.com/wanted.html#bkm) · what each card does → (https://www.orlandu.com/bkm-cards.html)
 
 ## Completed
+ Fixed
+
+### LMD-9050 — a donor’s boards
+
+One of the 8.4-inch HD-SDI monitors stopped starting: backlight on, screen gray, tally lamp flashing. The external supply and the power board were ruled out, and the main board and SDI board from a donor fixed it. The story, with the bench photos → (https://www.orlandu.com/lmd-9050-repair.html)
  Completed
 
 ### Big Blue — two boards, one Q-Sound amp
@@ -8974,7 +9118,7 @@ Everything on this site is readable by an AI assistant, and now callable by one.
 ## Three ways in
 
 - **llms.txt** — a one-page index of the site for agents: https://www.orlandu.com/llms.txt (https://www.orlandu.com/llms.txt)
-- **llms-full.txt** — the whole site's text in one Markdown file, about 120,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
+- **llms-full.txt** — the whole site's text in one Markdown file, about 122,000 words, for an agent that wants to read everything at once: https://www.orlandu.com/llms-full.txt (https://www.orlandu.com/llms-full.txt)
 - **The MCP server** — tools an agent can call: https://www.orlandu.com/api/mcp
 
 ## The MCP server

@@ -19,6 +19,7 @@ NEXT = {
  "why-old-games-look-wrong": ["pvm-vs-bvm", "connect-console-to-pvm", "crt-field-guide"],
  "reading-a-sony-plate": ["bvm-20e1u-service", "crt-field-guide", "pvm-20l5-buying-guide"],
  "bvm-20e1u-service": ["reading-a-sony-plate", "pvm-vs-bvm", "jvc-xeye"],
+ "lmd-9050-repair": ["bvm-20e1u-service", "reading-a-sony-plate", "jvc-xeye"],
  "connect-console-to-pvm": ["why-old-games-look-wrong", "pvm-vs-bvm", "pvm-20l5-buying-guide"],
  "crt-field-guide": ["pvm-20l5-buying-guide", "reading-a-sony-plate", "pvm-vs-bvm"],
  "pvm-20l5-buying-guide": ["crt-field-guide", "reading-a-sony-plate", "connect-console-to-pvm"],

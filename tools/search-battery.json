@@ -6484,6 +6484,31 @@
    "target": [
     "vs-system-library"
    ]
+  },
+  {
+   "q": "lmd-9050 gray screen",
+   "cat": "stories",
+   "target": "lmd-9050-repair"
+  },
+  {
+   "q": "flashing tally lamp",
+   "cat": "stories",
+   "target": "lmd-9050-repair"
+  },
+  {
+   "q": "lmd 9050 won't start",
+   "cat": "stories",
+   "target": "lmd-9050-repair"
+  },
+  {
+   "q": "lmd-9050 repair",
+   "cat": "stories",
+   "target": "lmd-9050-repair"
+  },
+  {
+   "q": "lmd 9050 main board swap",
+   "cat": "stories",
+   "target": "lmd-9050-repair"
   }
  ]
 }
