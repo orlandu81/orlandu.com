@@ -15,6 +15,12 @@ import { readFileSync } from "node:fs";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const require = createRequire(import.meta.url);
 const handler = require(path.join(here, "..", "api", "mcp.js"));
+// The call counter writes to the database after an answer. Here it is replaced by a list, so the suite needs no database
+// and stays quiet; the "call counter" section at the end puts the real one back to prove a dead database costs nothing.
+const Stats = require(path.join(here, "..", "lib", "connector-stats.js"));
+const realRecord = Stats.record, realBackground = Stats.background;
+let counted = [];
+Stats.record = calls => { counted.push(...calls); return Promise.resolve(true); };
 
 let failures = 0, checks = 0;
 function ok(cond, msg) { checks++; if (!cond) { failures++; console.log("  FAIL  " + msg); } }
@@ -496,6 +502,85 @@ section("protocol 2026-07-28");
   const rd = await call("POST", rpc("resources/read", { uri: "https://www.orlandu.com/data/bkm-cards.json" })); ok(JSON.parse(rd.parsed.result.contents[0].text).rows.length === 34, "resources/read a dataset, older protocol");
   const rl = await call("POST", rpc("resources/read", { uri: "https://www.orlandu.com/nope.html" })); ok(rl.parsed.error.code === -32002, "unknown resource keeps the old code for older clients");
   const old = await call("POST", rpc("tools/list"), { headers: { "mcp-protocol-version": "2025-11-25" } }); ok(old.res.code === 200 && old.parsed.result.resultType === undefined, "a 2025-11-25 client is served as before");
+}
+
+// ── call counter (lib/connector-stats.js): what is counted, under which names, and that it can never cost an answer ──
+section("call counter");
+{
+  const K = "io.modelcontextprotocol/", V = "2026-07-28";
+  const names = () => counted.map(c => c.tool + "|" + c.client).join(" ");
+  counted = [];
+  await call("POST", rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "t", version: "0" } }));
+  await call("POST", rpc("tools/list")); await call("POST", rpc("ping")); await call("POST", rpc("resources/list"));
+  await call("POST", rpc("resources/read", { uri: "https://www.orlandu.com/data/bkm-cards.json" }));
+  await call("POST", { jsonrpc: "2.0", method: "notifications/initialized" });
+  ok(counted.length === 0, "initialize, lists, ping, resources and notifications are not counted (got " + names() + ")");
+  await tool("bkm_cards", { query: "BKM-129X" });
+  await tool("search", {});                         // a bad argument is still an answered call
+  await tool("search_orlandu", { query: "pvm" });   // a version 1 name, still answered
+  await tool("definitely_not_a_tool", { secret: "x" });
+  await tool(undefined, {});
+  ok(names() === "bkm_cards|unknown search|unknown search_orlandu|unknown", "only this server's own tool names are counted, each under the name called (got " + names() + ")");
+  ok(counted.every(c => Object.keys(c).sort().join() === "client,tool"), "a counted call is a tool name and a client name, nothing else");
+
+  // older protocol: the client's name rides in the session id handed out at initialize
+  counted = [];
+  const init = await call("POST", rpc("initialize", { protocolVersion: "2025-11-25", capabilities: {}, clientInfo: { name: "claude-ai", version: "1.0" } }));
+  const sid = init.res.headers["mcp-session-id"];
+  ok(typeof sid === "string" && /^[\x21-\x7e]{38,160}$/.test(sid) && !/claude/.test(sid), "initialize returns an Mcp-Session-Id of visible ASCII");
+  ok(/Mcp-Session-Id/i.test(init.res.headers["access-control-expose-headers"] || ""), "browsers may read Mcp-Session-Id");
+  ok(init.parsed.result.serverInfo.name === "com.orlandu/arcade" && init.parsed.result.protocolVersion === "2025-11-25", "the initialize answer itself is unchanged");
+  const sid2 = (await call("POST", rpc("initialize", { protocolVersion: "2025-11-25", capabilities: {}, clientInfo: { name: "claude-ai", version: "1.0" } }))).res.headers["mcp-session-id"];
+  ok(sid2 !== sid, "two sessions never share an id");
+  for (const ci of [undefined, {}, { name: "" }, { name: 7 }, { name: "\u0000\u2028" }]) {
+    const x = await call("POST", rpc("initialize", { protocolVersion: "2025-11-25", capabilities: {}, ...(ci ? { clientInfo: ci } : {}) }));
+    ok(x.res.code === 200 && x.parsed.result && x.res.headers["mcp-session-id"] === undefined, "initialize with clientInfo " + JSON.stringify(ci) + " → answered, no session id");
+  }
+  const hostile = await call("POST", rpc("initialize", { protocolVersion: "2025-11-25", capabilities: {}, clientInfo: { name: "<b>x</b>\r\nSet-Cookie: a=b; " + "z".repeat(300) } }));
+  ok(/^[\x21-\x7e]{38,160}$/.test(hostile.res.headers["mcp-session-id"]), "a hostile client name cannot put anything but a short ASCII token in the header");
+  const withSid = (name, h) => call("POST", rpc("tools/call", { name, arguments: {} }), { headers: h });
+  await withSid("bkm_cards", { "mcp-session-id": sid });
+  await withSid("bkm_cards", { "mcp-session-id": hostile.res.headers["mcp-session-id"] });
+  for (const junk of ["", "x", "not-a-session", sid.slice(0, 36), sid.slice(0, 37) + "!!!", "a".repeat(5000)]) { const x = await withSid("bkm_cards", { "mcp-session-id": junk }); ok(x.res.code === 200 && x.parsed.result && !x.parsed.result.isError, "a session id of " + JSON.stringify(junk.slice(0, 20)) + " is answered like any other request"); }
+  ok(counted[0].client === "claude-ai" && /^b x b Set-Cookie a b z+$/.test(counted[1].client) && counted[1].client.length === 40 && counted.slice(2).every(c => c.client === "unknown"), "the client name comes back out of the session id, cleaned and capped at 40 (got " + counted.slice(0, 2).map(c => c.client).join(" / ") + ")");
+
+  // current protocol: clientInfo rides on the request itself
+  counted = [];
+  const modern = (name, ci) => call("POST", { jsonrpc: "2.0", id: 5, method: "tools/call", params: { name, arguments: {}, _meta: { [K + "protocolVersion"]: V, [K + "clientCapabilities"]: {}, ...(ci !== undefined ? { [K + "clientInfo"]: ci } : {}) } } }, { headers: { "mcp-protocol-version": V, "mcp-method": "tools/call", "mcp-name": name, "mcp-session-id": sid } });
+  await modern("vs_system_library", { name: "ChatGPT", version: "2" }); await modern("vs_system_library"); await modern("vs_system_library", "ChatGPT"); await modern("vs_system_library", { name: ["x"] });
+  await modern("nope", { name: "ChatGPT" });
+  ok(names() === "vs_system_library|ChatGPT vs_system_library|unknown vs_system_library|unknown vs_system_library|unknown", "2026-07-28: the name is _meta clientInfo.name, never the session header (got " + names() + ")");
+
+  // batches (older clients): every answered call in the batch is counted once
+  counted = [];
+  await call("POST", [rpc("tools/call", { name: "bkm_cards", arguments: {} }), rpc("tools/list"), rpc("tools/call", { name: "fetch", arguments: { id: "big-blue" } }), rpc("tools/call", { name: "nope", arguments: {} })]);
+  ok(names() === "bkm_cards|unknown fetch|unknown", "a batch counts its answered tool calls (got " + names() + ")");
+
+  // the counter can fail in every way and the answer is the same bytes
+  const ask = () => call("POST", { jsonrpc: "2.0", id: 77, method: "tools/call", params: { name: "sony_monitor_specs", arguments: { model: "PVM-20L5" } } });
+  const good = (await ask()).res.body;
+  const quiet = console.error, logged = []; console.error = (...a) => logged.push(a.join(" "));
+  const ways = {
+    "record throws at once": () => { Stats.record = () => { throw new Error("boom"); }; },
+    "record rejects later": () => { Stats.record = () => Promise.reject(new Error("boom")).catch(() => false); },
+    "record never settles": () => { Stats.record = () => new Promise(() => {}); },
+    "background throws": () => { Stats.record = () => Promise.resolve(true); Stats.background = () => { throw new Error("boom"); }; },
+    "no database configured (the real counter)": () => { Stats.record = realRecord; Stats.background = realBackground; },
+  };
+  const hadUrl = process.env.DATABASE_URL; delete process.env.DATABASE_URL;
+  for (const [label, set] of Object.entries(ways)) { set(); const t0 = Date.now(), x = await ask(); ok(x.res.code === 200 && x.res.body === good && Date.now() - t0 < 500, label + " → the tool answer is unchanged"); Stats.background = realBackground; }
+  ok(await realRecord([{ tool: "search", client: "x" }]) === false, "the real counter reports false, and does not throw, without a database");
+  await new Promise(r => setTimeout(r, 20));
+  console.error = quiet; if (hadUrl) process.env.DATABASE_URL = hadUrl;
+  ok(logged.length >= 1 && logged.every(l => /^connector-stats [A-Za-z0-9_-]{1,40}$/.test(l)), "a counter failure logs its error code and nothing else (got " + JSON.stringify(logged.slice(0, 2)) + ")");
+  Stats.record = calls => { counted.push(...calls); return Promise.resolve(true); };
+
+  // the helpers
+  ok(Stats.dayOf(new Date("2026-12-25T07:59:59Z")) === "2026-12-24" && Stats.dayOf(new Date("2026-12-25T08:00:00Z")) === "2026-12-25", "a day turns over at Pacific midnight in winter");
+  ok(Stats.dayOf(new Date("2026-07-05T06:59:59Z")) === "2026-07-04" && Stats.dayOf(new Date("2026-07-05T07:00:00Z")) === "2026-07-05", "and in summer");
+  ok(Stats.KEEP_DAYS === 35 && Stats.TZ === "America/Los_Angeles" && /max-age=300\b/.test(Stats.CACHE), "35 days, Pacific time, five minutes for the reader");
+  const page = readFileSync(path.join(here, "..", "mcp.html"), "utf8"), priv = page.slice(page.indexOf('id="privacy"'));
+  ok(/count/i.test(priv) && /35 days/.test(priv) && /api\/connector-stats/.test(priv), "mcp.html#privacy describes the call count (35 days, where to read it)");
 }
 
 console.log("\n" + checks + " checks, " + failures + " failed");

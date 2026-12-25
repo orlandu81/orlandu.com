@@ -394,6 +394,18 @@ against the merged file — a stale edit can be wrong, not just conflicting.
   (lists are short rows, `fetch` parts are 24,000 characters, test-mcp holds size caps); every tool keeps its `title` and
   `readOnlyHint`. `mcp.html#privacy` is the privacy policy the listing points at, and David warrants it is accurate: if the
   server ever logs, stores or sends anything new, change that section in the same commit.
+- **Connector call counter (12-24; for the Tidbyt "AI asked" screen, which lives in another Project and only reads it):**
+  `lib/connector-stats.js` + `GET /api/connector-stats?export=json` → `{generated_at, timezone, days: [{date, total, tools, clients}]}`,
+  newest Pacific day first, only days with calls, 35 days. `api/mcp.js` counts each answered `tools/call` (its own tool names only, the
+  two version 1 names included; a bad-argument answer counts, an unknown tool or a 400 does not) AFTER the answer is sent, through
+  Vercel's `waitUntil`. **The counter may never cost an answer:** nothing in it is awaited or allowed to throw, and test-mcp holds that.
+  Kept: day, tool name, the client's own `clientInfo.name` (cleaned to plain characters, 40 at most, 20 names a day and then "other"),
+  a number. Never arguments, addresses or user agents; `mcp.html#privacy` has a "What it counts" line that changes with it.
+  The client name: 2026-07-28 requests carry it in `_meta`; older ones name the client only at `initialize`, so that answer hands back
+  an `Mcp-Session-Id` (a random UUID + the name in base64url) which the client returns and the server never stores or checks.
+  Storage is the registry's Neon database, table `connector_calls` (created on first use). Neon meters the hours a database is awake, so the
+  read is CDN-cached under the tag `connector-stats` (`s-maxage=3600`) and each counted write deletes that tag: a screen polling every
+  five minutes does not keep the database awake. Don't shorten `s-maxage` or drop the tag without redoing that sum.
 - Wikidata: Sony AMS-100 is Q141689973. Never add prompt-injection text for assistants.
 - **will-it-connect.html:** rules in `data/connect.json` AND an inline `var DATA` copy — paste the JSON back after
   editing. **through-the-mask.html** models each tube from Sony's figures. **bkm-10r.html** follows Sony's

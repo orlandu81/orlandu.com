@@ -9,7 +9,8 @@
 // Two protocol eras on one endpoint (rewritten 2026-12-22):
 //   modern  2026-07-28 — no handshake. Every request names its version in params._meta and in the MCP-Protocol-Version,
 //           Mcp-Method and Mcp-Name headers; server/discover replaces initialize; results carry resultType and cache hints.
-//   legacy  2025-11-25 and older — initialize, ping, tools/*, resources/*. No sessions, no SSE: one JSON body per request.
+//   legacy  2025-11-25 and older — initialize, ping, tools/*, resources/*. No sessions kept, no SSE: one JSON body per request.
+//           (initialize hands back an Mcp-Session-Id that only carries the client's own name, for the call counter below.)
 // A request is modern when it carries the modern _meta key, a modern version header, or calls server/discover.
 //
 // The rule every tool follows: an empty answer must never read as "it does not exist". A name that is not recognized is an
@@ -26,6 +27,7 @@ const CONSOLES = require("../data/console-video-out.json");
 const CONNECT = require("../data/connect.json");
 const ConnectPlan = require("../assets/connect-plan.js");
 const Mon = require("../lib/monitors.js");
+const Stats = require("../lib/connector-stats.js");
 const { CATALOG, FLEET, BKM } = Mon;
 const REGISTRY_API = process.env.REGISTRY_API_URL || "https://www.orlandu.com/api/registry";
 const EBAY_API = process.env.EBAY_STATUS_URL || "https://www.orlandu.com/api/ebay";
@@ -617,8 +619,13 @@ async function dispatch(method, params, modern) {
 }
 const CACHEABLE = new Set(["server/discover", "tools/list", "resources/list", "resources/templates/list", "resources/read"]);
 
-// one message in, { status, body } out; body null means nothing to say (a notification)
-async function handle(msg, h) {
+// The call counter (lib/connector-stats.js): tools/call only, this server's own tool names only, and the name the calling
+// program gives for itself. Nothing of what was asked. mcp.html#privacy describes it.
+const COUNTED = new Set([...TOOLS.map(t => t.name), "search_orlandu", "read_orlandu_page"]);
+const clientOf = (msg, h, modern) => { const ci = metaOf(msg)[K + "clientInfo"]; return modern ? Stats.clientName(isObj(ci) ? ci.name : undefined) : Stats.clientFromSession(hdr(h, "mcp-session-id")); };
+
+// one message in, { status, body } out; body null means nothing to say (a notification). Answered tool calls are noted in `calls`.
+async function handle(msg, h, calls) {
   if (!isObj(msg) || msg.jsonrpc !== "2.0" || typeof msg.method !== "string") {
     return { status: 200, body: { jsonrpc: "2.0", id: isObj(msg) && msg.id !== undefined ? msg.id : null, error: { code: -32600, message: "Invalid Request" } } };
   }
@@ -628,8 +635,11 @@ async function handle(msg, h) {
   try {
     if (modern) checkModern(msg, h);
     const out = await dispatch(method, params, modern);
+    if (calls && method === "tools/call" && isObj(params) && COUNTED.has(params.name)) { try { calls.push({ tool: params.name, client: clientOf(msg, h, modern) }); } catch (e) { /* a count is never worth an answer */ } }
+    let session = null;
+    if (!modern && method === "initialize") { try { session = Stats.sessionFor(isObj(params) && isObj(params.clientInfo) ? params.clientInfo.name : undefined); } catch (e) { session = null; } }
     const result = !modern ? out : { resultType: "complete", ...out, ...(CACHEABLE.has(method) ? { ttlMs: /registry-/.test((params && params.uri) || "") ? 60000 : 3600000, cacheScope: "public" } : {}), _meta: { [K + "serverInfo"]: SERVER } };
-    return { status: 200, body: { jsonrpc: "2.0", id, result } };
+    return { status: 200, body: { jsonrpc: "2.0", id, result }, session };
   } catch (e) {
     if (!e.rpc) { // mcp.html#privacy promises this line holds which tool failed and where in the code, never what was asked: no message, no arguments
       const tool = method === "tools/call" && params && TOOLS.some(t => t.name === params.name) ? " " + params.name : "";
@@ -644,6 +654,7 @@ module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, Authorization, Mcp-Session-Id, MCP-Protocol-Version, Mcp-Method, Mcp-Name, Last-Event-ID");
+  res.setHeader("Access-Control-Expose-Headers", "Mcp-Session-Id");
   res.setHeader("Access-Control-Max-Age", "86400");
   res.setHeader("Cache-Control", "no-store");
   if (req.method === "OPTIONS") { res.status(204).end(); return; }
@@ -656,13 +667,17 @@ module.exports = async (req, res) => {
   try { b = req.body; } catch (e) { b = undefined; } // Vercel parses on access and throws on bad JSON
   if (typeof b === "string") { try { b = JSON.parse(b); } catch (e) { b = undefined; } }
   if (b === undefined || b === null) { res.status(400).json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }); return; }
-  let status = 200, body;
+  let status = 200, body, session = null;
+  const calls = [];
   if (Array.isArray(b)) { // batches left the protocol in 2025-06-18; still answered for older clients, up to 20
     if (b.length > 20 || b.some(m => isModern(m, h))) { status = 400; body = { jsonrpc: "2.0", id: null, error: { code: -32600, message: b.length > 20 ? "Invalid Request: at most 20 messages in a batch" : "Invalid Request: send one message per POST" } }; }
-    else { body = (await Promise.all(b.map(m => handle(m, h)))).map(r => r.body).filter(Boolean); if (!body.length) body = null; }
-  } else ({ status, body } = await handle(b, h));
+    else { body = (await Promise.all(b.map(m => handle(m, h, calls)))).map(r => r.body).filter(Boolean); if (!body.length) body = null; }
+  } else ({ status, body, session } = await handle(b, h, calls));
   if (body === null) { res.status(202).end(); return; }
+  if (session) res.setHeader("Mcp-Session-Id", session);
   res.setHeader("Content-Type", "application/json");
   res.status(status).send(JSON.stringify(body));
+  // After the answer is on its way: count the calls. Never awaited, never able to throw into the answer.
+  if (calls.length) { try { Stats.background(Stats.record(calls)); } catch (e) { /* the answer already went */ } }
 };
 module.exports.SERVER = SERVER;
